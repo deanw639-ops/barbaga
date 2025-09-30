@@ -1,0 +1,41 @@
+{
+	"anims":{
+		"nodes":["_clip/text_value"],
+		"data":[
+			{
+				"anims":[
+					{
+						"prop":"scale_x",
+						"value":{
+							"_v":{
+								"timelineValue":{
+									"keys":[
+										{"t":1,"e":0.15,"lf":1,"lt":1.2},
+										{"t":1,"s":0.15,"e":0.3,"lf":1.2,"lt":1},
+										{"s":0.3,"e":0.3,"c":1}
+									]
+								}
+							}
+						}
+					},
+					{
+						"prop":"scale_y",
+						"value":{
+							"_v":{
+								"timelineValue":{
+									"keys":[
+										{"t":1,"e":0.15,"lf":1,"lt":1.2},
+										{"t":1,"s":0.15,"e":0.3,"lf":1.2,"lt":1},
+										{"s":0.3,"e":0.3,"c":1}
+									]
+								}
+							}
+						}
+					}
+				],
+				"events":[{"_t":"PlaySound","Sound":"soundbanks/merge_tactics_ui/ui_merge_tactics_gain_elixir | 0e32651a-4b22-3c9a-0baf-c52e1689a60d"}]
+			}
+		]
+	},
+	"total_time":0.3
+}

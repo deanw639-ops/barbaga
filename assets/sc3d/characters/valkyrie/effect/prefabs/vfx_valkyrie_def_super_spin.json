@@ -1,0 +1,33 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_spin_03",
+				"pos":[0,0,0.8],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/valkyrie/effect/particles/ps_valkyrie_def_super_slash_03 | 21fb952f-27d0-a4ac-47f2-1e6551ac9b9e","Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_spin",
+				"pos":[0,0,1],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/valkyrie/effect/particles/ps_valkyrie_def_super_slash_01_temp | 21fb952f-1e4c-a0a6-3e6b-c017c811c6bb","Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_spin_02",
+				"pos":[0,0,1],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/valkyrie/effect/particles/ps_valkyrie_def_super_slash_02 | 21fb952f-b942-3a4f-5909-83075c11c40e","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

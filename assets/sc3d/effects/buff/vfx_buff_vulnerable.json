@@ -1,0 +1,19 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"glow",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/buff/particles/ps_buff_vulnerable_glow | 21fb952f-fca5-7793-5c49-cb4e228bd629","GroundBasis":true,"Layer":1}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

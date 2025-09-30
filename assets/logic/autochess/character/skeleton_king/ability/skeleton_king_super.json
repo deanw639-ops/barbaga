@@ -1,0 +1,14 @@
+{
+	"description":"TID_SUPER_SET_1_SKELETON_KING_DES",
+	"GrowthTitles":["TID_AUTOCHESS_SUPER_ATTR_DMG_TITLE","TID_AUTOCHESS_SUPER_ATTR_STUN_TITLE"],
+	"GrowthAttrNames":["percentdmg","stun"],
+	"InheritedTarget":true,
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/skeleton_king/ability/skeleton_king_super_flow | d88fcdc1-65ef-6817-853c-d010b0b9d67c",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"Attributes":[{"Name":"percentdmg","FormatTID":"TID_AUTOCHESS_CUSTOMFORMAT_AD_TITLE","Value":[500,600,900,2000],"Unit":10}],
+	"AttributeOverrides":[{"Name":"energycost","Value":[90]}],
+	"AttackEffect":"sc3d/characters/skeletonking/effects/prefabs/vfx_skeletonking_def_super_slash | 28de9f14-f2d9-7a35-f2df-8f135c6d0199",
+	"HitEffect":"sc3d/characters/skeletonking/effects/prefabs/vfx_skeletonking_def_super_hit | 28de9f14-6319-2793-e367-4cc933377eb6",
+	"TargetNotPlayDeathVfx":true
+}

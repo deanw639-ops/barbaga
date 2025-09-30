@@ -1,0 +1,32 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.9,0.9,0.9],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/characters/barbarian/models/chr_barbarian_rig_lod1 | ec79f249-5869-6b19-d8c5-5f2020cd5594"},{"objectType":5003,"AsmAsset":"sc3d/characters/barbarian/animations/asm_barbarian | defe63bc-66f7-abbc-e6f3-97ebfec3ad02"}]
+			},
+			{
+				"name":"Node",
+				"pos":[0,0,0],
+				"rot":[-48.599983,-178,17.80001],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":3,
+						"Color":{"r":128,"g":128,"b":128,"a":255},
+						"Ambient":{"r":108,"g":94,"b":87,"a":25}
+					}
+				]
+			}
+		]
+	}
+}

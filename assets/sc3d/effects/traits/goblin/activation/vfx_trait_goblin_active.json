@@ -1,0 +1,33 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_impact",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/goblin/particles/ps_trait_goblin_active_impact | 21fb952f-2345-660b-e3bb-bc229ad87c5b","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_leaf_01",
+				"pos":[-0.5,0,1],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/traits/goblin/particles/ps_trait_goblin_active_leaf | 21fb952f-d37d-f149-539c-fad713096312","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_leaf_02",
+				"pos":[0.5,0,1],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/traits/goblin/particles/ps_trait_goblin_active_leaf | 21fb952f-d37d-f149-539c-fad713096312","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

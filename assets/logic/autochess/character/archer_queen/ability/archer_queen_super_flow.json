@@ -1,0 +1,68 @@
+{
+	"r":{
+		"name":"archer_queen_super_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[150,420],"m_nextNodeID":1001}},
+			{
+				"obj":{
+					"name":"windup",
+					"id":1001,
+					"pos":[390,420],
+					"m_duration":300,
+					"m_nextNodeID":1002,
+					"node_actions":[{"node_action_type":2,"node_action_obj":{"m_duration":300,"m_track":1,"AnimName":"Skill"}},{"node_action_type":39,"node_action_obj":{"m_track":2,"ability_phase":"PHASE_WINDUP"}}]
+				}
+			},
+			{
+				"obj":{
+					"name":"loop",
+					"id":1002,
+					"pos":[640,420],
+					"m_nextNodeID":1004,
+					"node_actions":[{"node_action_type":39,"node_action_obj":{"m_track":2,"ability_phase":"PHASE_LOOP"}}]
+				}
+			},
+			{
+				"obj":{
+					"name":"winddown",
+					"id":1003,
+					"pos":[1160,420],
+					"m_duration":1200,
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":2,"node_action_obj":{"m_duration":1200,"m_track":1,"AnimName":"SkillLoop"}},
+						{"node_action_type":4,"node_action_obj":{"m_duration":1200,"m_track":2,"BuffAsset":"logic/autochess/character/archer_queen/buff/archer_queen_invisible_buff | f5fa09ea-5501-2744-75c6-1e752edd249a","BuffDuration":1200,"CustomTargetVar":{}}},
+						{"node_action_type":8,"node_action_obj":{"m_duration":1200,"m_track":3,"ProjectileAsset":"logic/autochess/character/archer_queen/projectile/archer_queen_super_projectile | 4d60853b-885c-2002-6828-8191e2d202c2","CanOverlap":true,"Interval":100,"CustomProjectileCount":{"Value":12}}},
+						{"node_action_type":39,"node_action_obj":{"m_track":4,"ability_phase":"PHASE_WINDDOWN"}}
+					]
+				}
+			},
+			{
+				"type":1,
+				"obj":{
+					"name":"star1-3",
+					"id":1004,
+					"pos":[880,420],
+					"m_trueNodeID":1003,
+					"m_falseNodeID":1005,
+					"conditions":[{"type":9,"obj":{"Op":4,"Value":3}}]
+				}
+			},
+			{
+				"obj":{
+					"name":"winddown",
+					"id":1005,
+					"pos":[1170,520],
+					"m_duration":3000,
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":2,"node_action_obj":{"m_duration":3000,"m_track":1,"AnimName":"SkillLoop"}},
+						{"node_action_type":4,"node_action_obj":{"m_duration":3000,"m_track":2,"BuffAsset":"logic/autochess/character/archer_queen/buff/archer_queen_invisible_buff | f5fa09ea-5501-2744-75c6-1e752edd249a","BuffDuration":3000,"CustomTargetVar":{}}},
+						{"node_action_type":8,"node_action_obj":{"m_duration":3000,"m_track":3,"ProjectileAsset":"logic/autochess/character/archer_queen/projectile/archer_queen_super_projectile | 4d60853b-885c-2002-6828-8191e2d202c2","CanOverlap":true,"Interval":100,"CustomProjectileCount":{"Value":30}}},
+						{"node_action_type":39,"node_action_obj":{"m_track":4,"ability_phase":"PHASE_WINDDOWN"}}
+					]
+				}
+			}
+		]
+	}
+}

@@ -1,0 +1,7 @@
+{
+	"components":[
+		{"_c":"Transform"},
+		{"_c":"Projectile","ProjFlowRef":"logic/autochess/character/wizard/projectile/wizard_attack_projectile_flow | d88fcdc1-9322-e2fe-93a2-08b4dfc193ab","FilterRef":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef","MoveSpeed":1000,"Gravity":200,"ArcHeight":3},
+		{"_c":"Display","Prefab":"sc3d/characters/wizard/pjt_prefab_wizard | 28de9f14-cf3d-2930-af8c-0a7a3236d6c0"}
+	]
+}

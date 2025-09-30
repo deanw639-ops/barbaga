@@ -1,0 +1,26 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_impact",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/goldenknight/effects/particles/ps_golden_knight_def_atk_hit | 21fb952f-0a90-7401-0aab-57840b099e8b","Layer":1}]
+			},
+			{
+				"name":"vfx_frag",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/goldenknight/effects/particles/ps_golden_knight_def_super_hit_frag | 21fb952f-1b97-6d22-7b2b-e3e4d7415204","Layer":1}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

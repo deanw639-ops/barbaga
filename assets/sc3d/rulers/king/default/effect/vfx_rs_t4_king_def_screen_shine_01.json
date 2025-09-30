@@ -1,0 +1,44 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"root_vfx",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"children":[
+					{
+						"name":"Spine2",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"children":[
+							{
+								"name":"vfx_shine_02",
+								"pos":[0,0,0],
+								"rot":[0,0,0],
+								"scl":[1,1,1],
+								"components":[{"objectType":5004,"Particle":"sc3d/rulers/king/default/effect/particles/ps_rs_t4_king_def_shine_02 | 21fb952f-22a4-bbe8-c203-44a972f67041","Layer":1,"SimulationSpace":1,"Offset":[0.18,-0.13,0.15]}]
+							}
+						],
+						"components":[{"objectType":5012,"BoneName":"Spine2"}]
+					},
+					{
+						"name":"forehead.L.001",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"children":[{"name":"vfx_shine_01","pos":[0,0,0],"rot":[0,0,0],"scl":[1,1,1]}],
+						"components":[{"objectType":5012,"BoneName":"forehead.L.001"}]
+					}
+				]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

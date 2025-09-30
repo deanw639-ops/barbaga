@@ -1,0 +1,59 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"AttackWaveup",
+			"Animation":"sc3d/characters/valkyrie/animation/chr_valkyrie_skill | ec79f249-9c78-21d6-9cf6-f310ac424eae",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":0,
+			"EndFrame":30,
+			"Events":[{"Event":"Effect","Effect":"sc3d/characters/valkyrie/effect/prefabs/vfx_valkyrie_def_super_spin | 28de9f14-aa13-7bda-2a60-2af07ddedc45","Frame":17},{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_valkyrie/unit_merge_tactics_valkyrie_atk_cast | 0e32651a-9ea2-617c-febe-1d212b3cb587"},{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_valkyrie/unit_merge_tactics_valkyrie_atk_hit | 0e32651a-3a3c-b478-1a30-ac8676975e14","Frame":16}]
+		},
+		{"Type":"AnimClip","Name":"AttackWavedown","Animation":"sc3d/characters/valkyrie/animation/chr_valkyrie_skill | ec79f249-9c78-21d6-9cf6-f310ac424eae","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":31,"EndFrame":60},
+		{"Type":"AnimClip","Name":"BasicIdle","Animation":"sc3d/characters/valkyrie/animation/chr_valkyrie_basic_idle | ec79f249-7e39-ac57-3eac-643cf7e60f75","TransInTime":0.2,"TransOutTime":0.2},
+		{"Type":"AnimClip","Name":"Walk","Loop":true,"Animation":"sc3d/characters/valkyrie/animation/chr_valkyrie_run | ec79f249-4b7a-730d-ebbc-0e0b631ac123","BaseSpeed":1.2,"TransInTime":0.2,"TransOutTime":1},
+		{"Type":"AnimClip","Name":"DizzyStart","Animation":"sc3d/characters/valkyrie/animation/chr_valkyrie_dizzy | ec79f249-1298-3fd2-923f-61a419f9a9ca","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":15},
+		{
+			"Type":"AnimClip",
+			"Name":"VictoryStart",
+			"Animation":"sc3d/characters/valkyrie/animation/chr_valkyrie_victory | ec79f249-d15f-7a3c-91fc-644f28ca0421",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":0,
+			"EndFrame":69,
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/victory/vfx_general_victory | 28de9f14-4b74-b619-0b3e-9c56a51ba46d","NotLooped":true}]
+		},
+		{"Type":"AnimClip","Name":"SkillWaveup","Animation":"sc3d/characters/valkyrie/animation/chr_valkyrie_skill | ec79f249-9c78-21d6-9cf6-f310ac424eae","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":17},
+		{"Type":"AnimClip","Name":"SkillWavedown","Animation":"sc3d/characters/valkyrie/animation/chr_valkyrie_skill | ec79f249-9c78-21d6-9cf6-f310ac424eae","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":25,"EndFrame":60},
+		{"Type":"AnimClip","Name":"SkillLoop","Animation":"sc3d/characters/valkyrie/animation/chr_valkyrie_skill | ec79f249-9c78-21d6-9cf6-f310ac424eae","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":18,"EndFrame":24},
+		{"Type":"AnimClip","Name":"IdleBreak","Animation":"sc3d/characters/valkyrie/animation/chr_valkyrie_idle_break | ec79f249-aa60-31d3-6a9a-013ef2959609","TransInTime":0.1,"TransOutTime":0.1},
+		{"Type":"AnimClip","Name":"InAir","Loop":true,"Animation":"sc3d/characters/valkyrie/animation/chr_valkyrie_drop | ec79f249-7990-664b-193b-27b4d8892974","StartFrame":0,"EndFrame":0},
+		{"Type":"Random","Name":"Idle","Loop":true,"SubStates":["BasicIdle"]},
+		{"Type":"Random","Name":"Prepare","Loop":true,"SubStates":["BasicIdle","BasicIdle","BasicIdle","IdleBreak"]},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop",
+			"Animation":"sc3d/characters/valkyrie/animation/chr_valkyrie_drop | ec79f249-7990-664b-193b-27b4d8892974",
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/buy/vfx_general_buy | 28de9f14-8f86-6fe5-4f32-c48bf8deb2d8","NotLooped":true},{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_valkyrie/unit_merge_tactics_valkyrie_drop | 0e32651a-eb8e-318c-cb36-46d8e6834686"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"DizzyLoop",
+			"Loop":true,
+			"Animation":"sc3d/characters/valkyrie/animation/chr_valkyrie_dizzy | ec79f249-1298-3fd2-923f-61a419f9a9ca",
+			"BaseSpeed":0.6,
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":16,
+			"EndFrame":40
+		},
+		{"Type":"AnimClip","Name":"VictoryLoop","Loop":true,"Animation":"sc3d/characters/valkyrie/animation/chr_valkyrie_victory | ec79f249-d15f-7a3c-91fc-644f28ca0421","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":70,"EndFrame":110},
+		{"Type":"Sequence","Name":"Attack","SubStates":["AttackWaveup","AttackWavedown"]},
+		{"Type":"Sequence","Name":"Skill","SubStates":["SkillWaveup","SkillLoop","SkillWavedown"]},
+		{"Type":"Sequence","Name":"Dizzy","SubStates":["DizzyStart","DizzyLoop"]},
+		{"Type":"Sequence","Name":"Victory","SubStates":["VictoryStart","VictoryLoop"]},
+		{"Type":"AnimClip","Name":"Run","Loop":true,"Animation":"sc3d/characters/valkyrie/animation/chr_valkyrie_run | ec79f249-4b7a-730d-ebbc-0e0b631ac123","TransInTime":0.2,"TransOutTime":0.2}
+	],
+	"DefaultState":"Prepare"
+}

@@ -1,0 +1,20 @@
+{
+	"Tags":["logic/autochess/ability_tag/invisible | b520a106-942c-31a1-9481-56be5c470706"],
+	"description":"TID_SKILL_SET_1_ARCHER_QUEEN_DES",
+	"GrowthTitles":["TID_AUTOCHESS_SKILL_ATTR_TARGET_TITLE","TID_AUTOCHESS_SKILL_ATTR_DMG_TITLE"],
+	"GrowthAttrNames":["target","passivedmg"],
+	"InheritedTarget":true,
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/archer_queen/ability/archer_queen_attack_flow | d88fcdc1-fe65-eff2-fe4a-22e038c14e10",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"Attributes":[{"Name":"target","Value":[2,3,4,6]},{"Name":"passivedmg","Value":[50,80,150,500],"Unit":9}],
+	"AttributeOverrides":[
+		{"Name":"damage","Value":[75],"LevelUpFactor":140},
+		{"Name":"speed","Value":[80]},
+		{"Name":"range","Value":[4]},
+		{"Name":"criticalrate","Value":[15]},
+		{"Name":"criticalvalue","Value":[50]},
+		{"Name":"targetcount","Value":[2,3,4,6]}
+	],
+	"HitEffect":"sc3d/characters/archerqueen/effect/prefabs/vfx_archerqueen_def_super_hit | 28de9f14-764d-61ca-f64d-f61188d8fba1"
+}

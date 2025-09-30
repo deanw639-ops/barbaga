@@ -1,0 +1,20 @@
+{
+	"r":{
+		"name":"elixir_loong_passive_1_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[360,440],"m_nextNodeID":-1}},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1001,
+					"pos":[640,560],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":8,"node_action_obj":{"m_duration":1000,"m_track":1,"ResourceNum":1,"DataGainedSource":2,"CustomResNum":{}}}
+					]
+				}
+			},
+			{"type":11,"obj":{"name":"OnPreparing","id":3200,"pos":[360,560],"m_nextNodeID":1001}}
+		]
+	}
+}

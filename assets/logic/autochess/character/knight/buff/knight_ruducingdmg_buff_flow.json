@@ -1,0 +1,33 @@
+{
+	"r":{
+		"name":"knight_ruducingDMG_buff",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[360,280],"m_nextNodeID":1003}},
+			{
+				"obj":{
+					"name":"energylock",
+					"id":1002,
+					"pos":[1010,280],
+					"m_nextNodeID":-1,
+					"node_actions":[{"node_action_type":11,"node_action_obj":{"m_duration":5000,"m_track":1,"ResetOnReset":true,"FlagType":7}}]
+				}
+			},
+			{
+				"obj":{
+					"name":"reducingdmg",
+					"id":1003,
+					"pos":[760,280],
+					"m_duration":1000,
+					"m_nextNodeID":1002,
+					"node_actions":[
+						{
+							"node_action_type":3,
+							"node_action_obj":{"m_duration":1000,"m_track":1,"ModifyAttrName":"attr_reducedmgpct","ResetOnReset":true,"modifyvalue":{"VariableName":"abi_super_superreducedmg"},"modifierId":{},"ModifyValueType":"RawValue"}
+						},
+						{"node_action_type":4,"node_action_obj":{"m_duration":1000,"m_track":2,"BuffDuration":1000,"CustomTargetVar":{}}}
+					]
+				}
+			}
+		]
+	}
+}

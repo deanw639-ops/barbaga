@@ -1,0 +1,6 @@
+{
+	"TID":"TID_TRAIT_ACE",
+	"DescTID":"TID_TRAIT_ACE_DES",
+	"Icon":"sc/ui_trait_icon/trait_icon_ace | 49e9c85e-04e9-4d31-be82-59a0094f2ba1",
+	"Tiers":[{"DescTid":"TID_TRAIT_ACE_DES_A","MinUnits":2,"PlayerEffects":["logic/autochess/traits/ace/trait_ace_player_effect_1 | 7c56ba3f-0c64-7461-cc82-efbb614fa593"],"ActivationVfx":"sc3d/effects/traits/ace/activation/vfx_trait_ace_active | 28de9f14-b27d-ea71-32bc-54e0ee1e8bb6"},{"DescTid":"TID_TRAIT_ACE_DES_B","MinUnits":4,"PlayerEffects":["logic/autochess/traits/ace/trait_ace_player_effect_2 | 7c56ba3f-b6c6-e1b5-367c-0e3d91142db1"],"ActivationVfx":"sc3d/effects/traits/ace/activation/vfx_trait_ace_active | 28de9f14-b27d-ea71-32bc-54e0ee1e8bb6"}]
+}

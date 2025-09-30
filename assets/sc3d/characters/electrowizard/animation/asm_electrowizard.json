@@ -1,0 +1,48 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"AttackWaveup","Animation":"sc3d/characters/electrowizard/animation/chr_electrowizard_attack | ec79f249-6e6b-a259-2ebd-1c7d4a03a674","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":17},
+		{
+			"Type":"AnimClip",
+			"Name":"AttackWavedown",
+			"Animation":"sc3d/characters/electrowizard/animation/chr_electrowizard_attack | ec79f249-6e6b-a259-2ebd-1c7d4a03a674",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":18,
+			"EndFrame":45,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_electro_wizard/unit_merge_tactics_electro_wizard_atk | 0e32651a-0fce-7ef0-0ff9-d6ba33312fcd"}]
+		},
+		{"Type":"AnimClip","Name":"BasicIdle","Animation":"sc3d/characters/electrowizard/animation/chr_electrowizard_basic_idle | ec79f249-9f22-6f1d-3f09-8a51ef8f5391","TransInTime":0.2,"TransOutTime":0.2},
+		{"Type":"AnimClip","Name":"Walk","Loop":true,"Animation":"sc3d/characters/electrowizard/animation/chr_electrowizard_run | ec79f249-3ebb-f86a-be2b-eee07008dfa0","TransInTime":0.2,"TransOutTime":0.7},
+		{"Type":"AnimClip","Name":"DizzyStart","Animation":"sc3d/characters/electrowizard/animation/chr_electrowizard_dizzy | ec79f249-3b4b-245a-bb85-ce96b886118e","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":18},
+		{
+			"Type":"AnimClip",
+			"Name":"VictoryStart",
+			"Animation":"sc3d/characters/electrowizard/animation/chr_electrowizard_victory | ec79f249-9791-e457-77bb-0a18bfc5d429",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":0,
+			"EndFrame":77,
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/victory/vfx_general_victory | 28de9f14-4b74-b619-0b3e-9c56a51ba46d","NotLooped":true}]
+		},
+		{"Type":"AnimClip","Name":"DizzyLoop","Loop":true,"Animation":"sc3d/characters/electrowizard/animation/chr_electrowizard_dizzy | ec79f249-3b4b-245a-bb85-ce96b886118e","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":19,"EndFrame":43},
+		{"Type":"AnimClip","Name":"SkillWaveup","Animation":"sc3d/characters/electrowizard/animation/chr_electrowizard_skill | ec79f249-2032-aaec-003d-74f603b77e17","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":21},
+		{"Type":"AnimClip","Name":"SkillWavedown","Animation":"sc3d/characters/electrowizard/animation/chr_electrowizard_skill | ec79f249-2032-aaec-003d-74f603b77e17","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":22,"EndFrame":63},
+		{"Type":"AnimClip","Name":"IdleBreak","Animation":"sc3d/characters/electrowizard/animation/chr_electrowizard_idle_break | ec79f249-e537-76a8-c542-503947130999","TransInTime":0.1,"TransOutTime":0.1},
+		{"Type":"AnimClip","Name":"InAir","Loop":true,"Animation":"sc3d/characters/electrowizard/animation/chr_electrowizard_drop | ec79f249-7118-f099-5120-f61535b04f86","StartFrame":0,"EndFrame":0},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop",
+			"Animation":"sc3d/characters/electrowizard/animation/chr_electrowizard_drop | ec79f249-7118-f099-5120-f61535b04f86",
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/buy/vfx_general_buy | 28de9f14-8f86-6fe5-4f32-c48bf8deb2d8","NotLooped":true},{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_electro_wizard/unit_merge_tactics_electro_wizard_drop | 0e32651a-1261-693d-b256-bf4710ac00d2"}]
+		},
+		{"Type":"Random","Name":"Idle","Loop":true,"SubStates":["BasicIdle"]},
+		{"Type":"Random","Name":"Prepare","Loop":true,"SubStates":["BasicIdle","BasicIdle","BasicIdle","IdleBreak","BasicIdle","BasicIdle"]},
+		{"Type":"AnimClip","Name":"Run","Loop":true,"Animation":"sc3d/characters/electrowizard/animation/chr_electrowizard_run | ec79f249-3ebb-f86a-be2b-eee07008dfa0","TransInTime":0.2,"TransOutTime":0.2},
+		{"Type":"Sequence","Name":"Attack","SubStates":["AttackWaveup","AttackWavedown"]},
+		{"Type":"Sequence","Name":"Skill","SubStates":["SkillWaveup","SkillWavedown"]},
+		{"Type":"Sequence","Name":"Dizzy","SubStates":["DizzyStart","DizzyLoop"]},
+		{"Type":"AnimClip","Name":"VictoryLoop","Loop":true,"Animation":"sc3d/characters/electrowizard/animation/chr_electrowizard_victory | ec79f249-9791-e457-77bb-0a18bfc5d429","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":78,"EndFrame":137},
+		{"Type":"Sequence","Name":"Victory","SubStates":["VictoryStart","VictoryLoop"]}
+	],
+	"DefaultState":"Prepare"
+}

@@ -1,0 +1,19 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_slash",
+				"pos":[0,0,0.5],
+				"rot":[10,-30,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Delay":0.1,"Particle":"sc3d/characters/royalghost/effect/particles/ps_royalghost_def_super_slash | 21fb952f-3547-ef15-755f-2335d3efaa39","FollowScale":true,"Basis":2,"SimulationSpace":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

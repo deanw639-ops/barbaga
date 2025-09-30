@@ -1,0 +1,57 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"AttackWaveup","Animation":"sc3d/characters/musketeer/animation/chr_musketeer_attack | ec79f249-e4d1-3c0f-a4a3-2f27f43a3051","TransInTime":0.2,"StartFrame":0,"EndFrame":11},
+		{
+			"Type":"AnimClip",
+			"Name":"AttackWavedown",
+			"Animation":"sc3d/characters/musketeer/animation/chr_musketeer_attack | ec79f249-e4d1-3c0f-a4a3-2f27f43a3051",
+			"TransOutTime":0.2,
+			"StartFrame":12,
+			"EndFrame":42,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_musketeer/unit_merge_tactics_musketeer_atk | 0e32651a-eaad-6c3d-6a17-81923ee67e13"}]
+		},
+		{"Type":"AnimClip","Name":"BasicIdle","Animation":"sc3d/characters/musketeer/animation/chr_musketeer_basic_idle | ec79f249-46c3-3cfa-46dc-c5395f51071d","TransInTime":0.2,"TransOutTime":0.2},
+		{"Type":"AnimClip","Name":"DizzyStart","Animation":"sc3d/characters/musketeer/animation/chr_musketeer_dizzy | ec79f249-069d-347d-a647-a78ad1379771","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":12},
+		{
+			"Type":"AnimClip",
+			"Name":"VictoryStart",
+			"Animation":"sc3d/characters/musketeer/animation/chr_musketeer_victory | ec79f249-153e-2427-956d-648681d4b995",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":0,
+			"EndFrame":56,
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/victory/vfx_general_victory | 28de9f14-4b74-b619-0b3e-9c56a51ba46d","NotLooped":true}]
+		},
+		{"Type":"AnimClip","Name":"Walk","Loop":true,"Animation":"sc3d/characters/musketeer/animation/chr_musketeer_run | ec79f249-c142-63c2-e127-690b2b5d7ede","BaseSpeed":1.5,"TransInTime":0.2,"TransOutTime":1},
+		{"Type":"AnimClip","Name":"SkillWaveup","Animation":"sc3d/characters/musketeer/animation/chr_musketeer_skill | ec79f249-5b30-2460-5be4-3a636a916ab1","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":19},
+		{"Type":"AnimClip","Name":"SkillWavedown","Animation":"sc3d/characters/musketeer/animation/chr_musketeer_skill | ec79f249-5b30-2460-5be4-3a636a916ab1","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":20,"EndFrame":60},
+		{
+			"Type":"AnimClip",
+			"Name":"DizzyLoop",
+			"Loop":true,
+			"Animation":"sc3d/characters/musketeer/animation/chr_musketeer_dizzy | ec79f249-069d-347d-a647-a78ad1379771",
+			"BaseSpeed":0.5,
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":13,
+			"EndFrame":30
+		},
+		{"Type":"AnimClip","Name":"IdleBreak","Animation":"sc3d/characters/musketeer/animation/chr_musketeer_idle_break | ec79f249-955d-f8d3-f592-8f8ce9409659","TransInTime":0.1,"TransOutTime":0.1},
+		{"Type":"AnimClip","Name":"InAir","Loop":true,"Animation":"sc3d/characters/musketeer/animation/chr_musketeer_drop | ec79f249-dde5-b983-dd02-aa41d1012cca","StartFrame":0,"EndFrame":0},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop",
+			"Animation":"sc3d/characters/musketeer/animation/chr_musketeer_drop | ec79f249-dde5-b983-dd02-aa41d1012cca",
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/buy/vfx_general_buy | 28de9f14-8f86-6fe5-4f32-c48bf8deb2d8","NotLooped":true},{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_musketeer/unit_merge_tactics_musketeer_drop | 0e32651a-2db1-65a2-ad6d-4a4c6bf01c5a"}]
+		},
+		{"Type":"Random","Name":"Idle","Loop":true,"SubStates":["BasicIdle"]},
+		{"Type":"Random","Name":"Prepare","Loop":true,"SubStates":["BasicIdle","BasicIdle","BasicIdle","IdleBreak","BasicIdle","BasicIdle"]},
+		{"Type":"Sequence","Name":"Attack","SubStates":["AttackWaveup","AttackWavedown"]},
+		{"Type":"Sequence","Name":"Skill","SubStates":["SkillWaveup","SkillWavedown"]},
+		{"Type":"Sequence","Name":"Dizzy","SubStates":["DizzyStart","DizzyLoop"]},
+		{"Type":"AnimClip","Name":"VictoryLoop","Loop":true,"Animation":"sc3d/characters/musketeer/animation/chr_musketeer_victory | ec79f249-153e-2427-956d-648681d4b995","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":57,"EndFrame":97},
+		{"Type":"Sequence","Name":"Victory","SubStates":["VictoryStart","VictoryLoop"]},
+		{"Type":"AnimClip","Name":"Run","Loop":true,"Animation":"sc3d/characters/musketeer/animation/chr_musketeer_run | ec79f249-c142-63c2-e127-690b2b5d7ede","TransInTime":0.2,"TransOutTime":0.2}
+	],
+	"DefaultState":"Prepare"
+}

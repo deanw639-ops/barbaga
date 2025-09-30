@@ -1,0 +1,18 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/characters/wizard/model/chr_wizard_rig_lod1 | ec79f249-7661-f535-f61b-920ff2166ff4"},{"objectType":5003,"AsmAsset":"sc3d/characters/wizard/animation/asm_wizard | defe63bc-48b0-e0da-68f5-df75a242e89f"}]
+			}
+		]
+	}
+}

@@ -1,0 +1,7 @@
+{
+	"components":[
+		{"_c":"Transform"},
+		{"_c":"Projectile","ProjFlowRef":"logic/autochess/character/princess/projectile/princess_super_projectile_flow | d88fcdc1-7ee8-a819-7e1b-4e491edacc70","MoveSpeed":500,"Gravity":200,"ArcHeight":10000,"ConstantHeight":1000},
+		{"_c":"Display","Prefab":"sc3d/characters/princess/pjt_prefab_princess | 28de9f14-5949-21d2-39bd-50292c4f8261"}
+	]
+}

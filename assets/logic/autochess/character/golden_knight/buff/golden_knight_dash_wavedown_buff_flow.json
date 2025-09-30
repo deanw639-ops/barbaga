@@ -1,0 +1,17 @@
+{
+	"r":{
+		"name":"golden_knight_dash_wavedown_buff_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[307,263],"m_nextNodeID":-1}},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1001,
+					"pos":[530,260],
+					"m_nextNodeID":-1,
+					"node_actions":[{"node_action_type":19,"node_action_obj":{"m_duration":100,"m_track":1,"BuffAsset":"logic/autochess/character/golden_knight/buff/golden_knight_dashvfx_buff | f5fa09ea-e863-b91a-280c-9ec8cb7e44f0","FlagTyupe":-1}}]
+				}
+			}
+		]
+	}
+}

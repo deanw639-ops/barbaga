@@ -1,0 +1,37 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_head",
+				"pos":[0,0,0],
+				"rot":[0,0,-90],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/prince/effect/particles/ps_prince_def_super_head_end | 21fb952f-50da-a532-d077-21a566790929","FollowScale":true,"Layer":1,"Basis":2,"SimulationSpace":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_speedline",
+				"pos":[0,0,0],
+				"rot":[0,0,-90],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5004,
+						"MinDeviceCap":1,
+						"Particle":"sc3d/characters/prince/effect/particles/ps_prince_def_super_speedline_end | 21fb952f-a7ca-f2c9-e761-2b4b23bc47f8",
+						"FollowScale":true,
+						"Layer":1,
+						"Basis":2,
+						"SimulationSpace":1,
+						"Offset":[0,0,0]
+					}
+				]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

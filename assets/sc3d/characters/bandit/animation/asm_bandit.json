@@ -1,0 +1,93 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"AttackWaveup",
+			"Animation":"sc3d/characters/bandit/animation/chr_bandit_attack01 | ec79f249-331c-2e27-f3cf-067e40546357",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":0,
+			"EndFrame":16,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_bandit/unit_merge_tactics_bandit_atk_cast | 0e32651a-a365-f0e6-634c-5efba2a70e36"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"AttackWavedown",
+			"Animation":"sc3d/characters/bandit/animation/chr_bandit_attack01 | ec79f249-331c-2e27-f3cf-067e40546357",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":17,
+			"EndFrame":42,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_bandit/unit_merge_tactics_bandit_atk_hit | 0e32651a-9103-6b29-71a6-9687169c79f3"}]
+		},
+		{"Type":"AnimClip","Name":"BasicIdle","Animation":"sc3d/characters/bandit/animation/chr_bandit_basic_idle | ec79f249-30e6-64b8-b00c-ca43dd3f6c99","TransInTime":0.2,"TransOutTime":0.2},
+		{"Type":"AnimClip","Name":"DizzyStart","Animation":"sc3d/characters/bandit/animation/chr_bandit_dizzy | ec79f249-8987-f3f3-c90f-3dff7b9b47da","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":15},
+		{"Type":"AnimClip","Name":"Walk","Loop":true,"Animation":"sc3d/characters/bandit/animation/chr_bandit_run | ec79f249-96ce-2366-1643-ff24e141d1bb","TransInTime":0.2,"TransOutTime":1},
+		{
+			"Type":"AnimClip",
+			"Name":"VictoryStart",
+			"Animation":"sc3d/characters/bandit/animation/chr_bandit_victory | ec79f249-f4c5-f8cb-948d-0426840c91af",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":0,
+			"EndFrame":51,
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/victory/vfx_general_victory | 28de9f14-4b74-b619-0b3e-9c56a51ba46d","NotLooped":true}]
+		},
+		{"Type":"Random","Name":"Idle","Loop":true,"SubStates":["BasicIdle"]},
+		{"Type":"Random","Name":"Prepare","Loop":true,"SubStates":["BasicIdle","BasicIdle","BasicIdle","IdleBreak","BasicIdle","BasicIdle","BasicIdle"]},
+		{
+			"Type":"AnimClip",
+			"Name":"DizzyLoop",
+			"Loop":true,
+			"Animation":"sc3d/characters/bandit/animation/chr_bandit_dizzy | ec79f249-8987-f3f3-c90f-3dff7b9b47da",
+			"BaseSpeed":0.6,
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":16,
+			"EndFrame":32
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SkillWaveup",
+			"Animation":"sc3d/characters/bandit/animation/chr_bandit_skill | ec79f249-a641-aeb2-6644-9e676d53695e",
+			"TransInTime":0.2,
+			"StartFrame":0,
+			"EndFrame":23,
+			"Events":[{"Event":"Effect","Effect":"sc3d/characters/bandit/effect/prefabs/vfx_bandit_def_super | 28de9f14-25a4-b070-0595-1a36987ba4cc","EndFrame":60},{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_bandit/unit_merge_tactics_bandit_skill | 0e32651a-ec6f-7c43-4c27-6538464b9836"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SkillWavedown",
+			"Animation":"sc3d/characters/bandit/animation/chr_bandit_skill | ec79f249-a641-aeb2-6644-9e676d53695e",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":35,
+			"EndFrame":85,
+			"Events":[{"Event":"Effect","Effect":"sc3d/characters/bandit/effect/prefabs/vfx_bandit_def_super_end | 28de9f14-eae1-af75-ea7c-1c9585fbc39b","NotLooped":true},{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_bandit/unit_merge_tactics_bandit_skill_hit | 0e32651a-6e61-7bfc-8e8e-d5efd896e045"}]
+		},
+		{"Type":"AnimClip","Name":"IdleBreak","Animation":"sc3d/characters/bandit/animation/chr_bandit_idle_break | ec79f249-73b2-6de2-d3d8-c96106a96d41"},
+		{"Type":"AnimClip","Name":"InAir","Loop":true,"Animation":"sc3d/characters/bandit/animation/chr_bandit_drop | ec79f249-b11e-f954-f19c-18e8a2be8cba","StartFrame":0,"EndFrame":0},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop",
+			"Animation":"sc3d/characters/bandit/animation/chr_bandit_drop | ec79f249-b11e-f954-f19c-18e8a2be8cba",
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/buy/vfx_general_buy | 28de9f14-8f86-6fe5-4f32-c48bf8deb2d8","NotLooped":true},{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_bandit/unit_merge_tactics_bandit_drop | 0e32651a-7e8b-229f-3e52-4a91e50b0114"}]
+		},
+		{"Type":"Sequence","Name":"Attack","SubStates":["AttackWaveup","AttackWavedown"]},
+		{"Type":"AnimClip","Name":"VictoryLoop","Loop":true,"Animation":"sc3d/characters/bandit/animation/chr_bandit_victory | ec79f249-f4c5-f8cb-948d-0426840c91af","TransInTime":0.1,"TransOutTime":0.1,"StartFrame":52,"EndFrame":92},
+		{
+			"Type":"AnimClip",
+			"Name":"SkillLoop",
+			"Loop":true,
+			"Animation":"sc3d/characters/bandit/animation/chr_bandit_skill | ec79f249-a641-aeb2-6644-9e676d53695e",
+			"StartFrame":24,
+			"EndFrame":34,
+			"Events":[{"Event":"Effect","Effect":"sc3d/characters/bandit/effect/prefabs/vfx_bandit_def_super | 28de9f14-25a4-b070-0595-1a36987ba4cc"}]
+		},
+		{"Type":"AnimClip","Name":"Run","Loop":true,"Animation":"sc3d/characters/bandit/animation/chr_bandit_run | ec79f249-96ce-2366-1643-ff24e141d1bb","TransInTime":0.2,"TransOutTime":0.2},
+		{"Type":"Sequence","Name":"Skill","SubStates":["SkillWaveup","SkillLoop","SkillWavedown"]},
+		{"Type":"Sequence","Name":"Dizzy","SubStates":["DizzyStart","DizzyLoop"]},
+		{"Type":"Sequence","Name":"Victory","SubStates":["VictoryStart","VictoryLoop"]}
+	],
+	"DefaultState":"Prepare"
+}

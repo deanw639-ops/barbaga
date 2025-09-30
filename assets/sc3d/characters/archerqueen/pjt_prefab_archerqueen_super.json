@@ -1,0 +1,56 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/characters/archerqueen/model/pjt_archerqueen_rig | ec79f249-e2f4-6d65-0274-9532aed54d55"}]
+			},
+			{
+				"name":"Node",
+				"pos":[0,0,0],
+				"rot":[-84.8,0,0],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":2,
+						"Color":{"r":255,"g":255,"b":255,"a":255},
+						"Ambient":{"r":25,"g":25,"b":25,"a":25}
+					}
+				]
+			},
+			{
+				"name":"vfx_pjt_normal",
+				"pos":[0,0,0],
+				"rot":[0,0,-90],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/archerqueen/effect/particles/ps_archerqueen_def_super_projectile_normal | 21fb952f-b1d0-7803-d112-46a8ca8e870d","Basis":2,"SimulationSpace":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_pjt_add",
+				"pos":[0,0,0],
+				"rot":[0,0,-90],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/archerqueen/effect/particles/ps_archerqueen_def_super_projectile_add | 21fb952f-10ea-65ca-70f5-b3c7aa84687f","Basis":2,"SimulationSpace":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_pjt_particle",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/archerqueen/effect/particles/ps_archerqueen_def_super_projectile_particle | 21fb952f-1bf4-6500-dbcb-c7ec79b97e0d","FollowAngle":true,"Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[
+			{"objectType":5013,"DelayEntries":[{"NodePath":"vfx_pjt_particle","DelayTime":0.2}]}
+		]
+	}
+}

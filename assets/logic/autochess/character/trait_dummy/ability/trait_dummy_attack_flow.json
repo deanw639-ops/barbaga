@@ -1,0 +1,9 @@
+{
+	"r":{
+		"name":"trait_dummy_attack_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[260,140],"m_nextNodeID":1001}},
+			{"obj":{"name":"DurationNode","id":1001,"pos":[480,150],"m_duration":30000,"m_nextNodeID":-1}}
+		]
+	}
+}

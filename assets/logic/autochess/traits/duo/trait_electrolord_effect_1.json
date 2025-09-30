@@ -1,0 +1,11 @@
+{
+	"r":{
+		"name":"trait_electrolord_effect_1",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[110,170],"m_nextNodeID":-1}},
+			{"obj":{"name":"8s","id":1001,"pos":[340,260],"m_duration":8000,"m_nextNodeID":1002}},
+			{"type":20,"obj":{"name":"ForEachUnit","id":1002,"pos":[510,260],"ExecNodeID":-1,"EndNodeID":-1,"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-8d8f-ab35-ade3-6ae12ef9620b"}},
+			{"type":4,"obj":{"name":"OnBattleStartNode","id":4000,"pos":[110,260],"m_nextNodeID":1001}}
+		]
+	}
+}

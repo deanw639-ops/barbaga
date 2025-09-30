@@ -1,0 +1,19 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_shield",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.9,0.9,0.9],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/royal/particles/ps_trait_royal_buff_shield_end | 21fb952f-fd91-bbe9-5d2a-1a8d17660054","FollowScale":true,"Layer":1,"Offset":[0,0,1.2]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

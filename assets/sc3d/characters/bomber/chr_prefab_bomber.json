@@ -1,0 +1,32 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.85,0.85,0.85],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/characters/bomber/model/chr_bomber_rig_lod1 | ec79f249-6d13-7da0-ed35-fe081056ac75"},{"objectType":5003,"AsmAsset":"sc3d/characters/bomber/animation/asm_bomber | defe63bc-654b-fea3-c511-44f9b0f5ad1d"}]
+			},
+			{
+				"name":"Node",
+				"pos":[0,0,0],
+				"rot":[-58.00001,-179.99998,3.9999733],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":3,
+						"Color":{"r":109,"g":109,"b":109,"a":255},
+						"Ambient":{"r":6,"g":18,"b":61,"a":25}
+					}
+				]
+			}
+		]
+	}
+}

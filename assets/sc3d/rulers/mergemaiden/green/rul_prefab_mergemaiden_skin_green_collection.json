@@ -1,0 +1,50 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[-90,180,-180],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5001,
+						"MatLODCap":-1,
+						"MinDeviceCap":-1,
+						"ShadowVisible":true,
+						"Model":"sc3d/rulers/mergemaiden/default/model/chr_mergemaiden_rig | ec79f249-79ea-2dd8-5918-d32037534444",
+						"Geometries":[{"Name":"Arm_LOD0","MaterialOverride":"sc3d/shared/materials/base_pbr | c0cd0c6d-c443-a875-4429-bb622326c4c8"},{"Name":"MergeMaiden__LOD0","MaterialOverride":"sc3d/rulers/mergemaiden/green/materials/mat_mergemaiden_skin_green | c0cd0c6d-6bfe-b039-0b0d-0aae0eb74fc0","GeomIndex":3},{"Name":"gem_LOD0.001","MaterialOverride":"sc3d/maps/ruler_stand/mergemaiden/materials/mat_gem_green | c0cd0c6d-dd80-e41b-3da1-f0351f0a41ed","GeomIndex":2}]
+					},
+					{"objectType":5003,"AsmAsset":"sc3d/rulers/mergemaiden/green/animation/asm_mergemaiden_skin_green_collection | defe63bc-390e-69db-990d-50a2bf7db88b"}
+				]
+			},
+			{
+				"name":"camera",
+				"pos":[0,1.6500001,6.514351],
+				"rot":[-84.699615,-179.99991,179.99991],
+				"scl":[1,1,1],
+				"components":[{"objectType":5011,"Fov":37.7341,"Near":2,"Far":1000}]
+			},
+			{
+				"name":"light",
+				"pos":[0,0,0],
+				"rot":[-23.307737,-160.51775,130.627],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":5,
+						"MainLight":true,
+						"Color":{"r":135,"g":155,"b":157,"a":255},
+						"Ambient":{"r":124,"g":107,"b":120,"a":25}
+					}
+				]
+			}
+		]
+	}
+}

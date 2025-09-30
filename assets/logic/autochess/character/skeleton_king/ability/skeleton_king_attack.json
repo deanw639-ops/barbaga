@@ -1,0 +1,19 @@
+{
+	"description":"TID_SKILL_SET_1_SKELETON_KING_DES",
+	"GrowthTitles":["TID_AUTOCHESS_SKILL_ATTR_SKSTAR_TITLE"],
+	"GrowthAttrNames":["skstar"],
+	"InheritedTarget":true,
+	"TerminateOnTargetLost":false,
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/skeleton_king/ability/skeleton_king_attack_flow | d88fcdc1-1a01-ab4a-5a69-10c77f5f6ffb",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"Attributes":[{"Name":"skstar","Value":[1,2,3,4]}],
+	"AttributeOverrides":[
+		{"Name":"damage","Value":[150],"LevelUpFactor":200},
+		{"Name":"speed","Value":[50]},
+		{"Name":"criticalrate","Value":[15]},
+		{"Name":"criticalvalue","Value":[50]}
+	],
+	"HitEffect":"sc3d/characters/skeletonking/effects/prefabs/vfx_skeletonking_def_atk_hit | 28de9f14-b421-2400-54f3-b2d269addc26",
+	"TargetNotPlayDeathVfx":true
+}

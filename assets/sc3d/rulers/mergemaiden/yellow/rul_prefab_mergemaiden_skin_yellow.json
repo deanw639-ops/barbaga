@@ -1,0 +1,88 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"children":[
+					{
+						"name":"vfx_gem",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5006,"Prefab":"sc3d/rulers/mergemaiden/yellow/effect/vfx_rs_t3_mergemaiden_yellow_screen_gem_idle | 28de9f14-77c5-f437-9717-2a94e1935523"}]
+					}
+				],
+				"components":[
+					{
+						"objectType":5001,
+						"ShadowVisible":true,
+						"Model":"sc3d/rulers/mergemaiden/default/model/chr_mergemaiden_rig_lod1 | ec79f249-6d99-3e5a-2de3-edbedcde6b63",
+						"Geometries":[
+							{"Name":"gem_LOD1.002","MaterialOverride":"sc3d/maps/ruler_stand/mergemaiden/materials/mat_gem_yellow | c0cd0c6d-0d60-3489-ad23-062486fe5b7e","GeomIndex":1},
+							{"Name":"MergeMaiden__LOD1.001","MaterialOverride":"sc3d/rulers/mergemaiden/yellow/materials/mat_mergemaiden_skin_yellow | c0cd0c6d-1312-7564-b368-628be25cdb2a","GeomIndex":2},
+							{"Name":"weapon_LOD1.001","MaterialOverride":"sc3d/rulers/mergemaiden/yellow/materials/mat_mergemaiden_skin_yellow | c0cd0c6d-1312-7564-b368-628be25cdb2a","GeomIndex":3}
+						]
+					},
+					{"objectType":5003,"AsmAsset":"sc3d/rulers/mergemaiden/yellow/animation/asm_mergemaiden_skin_yellow | defe63bc-1c3d-280e-9cef-aa49f6f18f27"}
+				]
+			},
+			{
+				"name":"light",
+				"pos":[0,0,0],
+				"rot":[-23.99998,-112.19987,67.00002],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":2,
+						"Color":{"r":174,"g":174,"b":174,"a":255},
+						"Ambient":{"r":85,"g":85,"b":85,"a":25}
+					}
+				]
+			},
+			{
+				"name":"cam.000",
+				"pos":[-7.4654713,-9.8805895,18.746523],
+				"rot":[-52.86696,-1.9721925,-37.05397],
+				"scl":[1,1,1],
+				"components":[{"objectType":5011,"Fov":45,"Near":0.83269,"Far":1000}]
+			},
+			{
+				"name":"RulerAttack",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"children":[
+					{
+						"name":"Shoot_Pos",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"children":[
+							{"name":"Shooting_Player","pos":[0,-1.4,1],"rot":[0,0,0],"scl":[1,1,1]},
+							{"name":"Shooting_Enemy","pos":[0,-1.4,1],"rot":[0,0,0],"scl":[1,1,1]}
+						]
+					},
+					{
+						"name":"Hit_Pos",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"children":[
+							{"name":"Hit_Player","pos":[0,0,1],"rot":[0,0,0],"scl":[1,1,1]},
+							{"name":"Hit_Enemy","pos":[0,0,1],"rot":[0,0,0],"scl":[1,1,1]}
+						]
+					}
+				]
+			}
+		]
+	}
+}

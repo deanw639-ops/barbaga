@@ -1,0 +1,22 @@
+{
+	"r":{
+		"name":"valkyrie_super_reducedmg_buff",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[300,340],"m_nextNodeID":1001}},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1001,
+					"pos":[480,360],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{
+							"node_action_type":3,
+							"node_action_obj":{"m_duration":1000,"m_track":1,"ModifyAttrName":"attr_reducedmgpct","ResetOnReset":true,"modifyvalue":{"Value":30},"modifierId":{},"ModifyValueType":"RawValue"}
+						}
+					]
+				}
+			}
+		]
+	}
+}

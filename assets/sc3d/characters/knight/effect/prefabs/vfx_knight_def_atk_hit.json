@@ -1,0 +1,19 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_slash",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.8,0.8,0.8],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/knight/effect/particles/ps_knight_def_atk_hit_impact | 21fb952f-ff1d-395f-7f64-39a828a00d53","FollowScale":true,"Layer":1,"SimulationSpace":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

@@ -1,0 +1,19 @@
+{
+	"r":{
+		"name":"gold_dummy_born_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[260,140],"m_nextNodeID":1001}},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1001,
+					"pos":[490,140],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":4,"node_action_obj":{"m_duration":1000,"m_track":1,"BuffAsset":"logic/autochess/character/gold_dummy/buff/gold_dummy_born_buff | f5fa09ea-ddd6-3f44-ddaa-2ca6ae2c11b2","BuffDuration":-1,"CustomTargetVar":{}}}
+					]
+				}
+			}
+		]
+	}
+}

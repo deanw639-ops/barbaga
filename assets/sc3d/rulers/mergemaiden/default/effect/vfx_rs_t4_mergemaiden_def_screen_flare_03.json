@@ -1,0 +1,42 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"Weapon_02",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"children":[
+					{
+						"name":"vfx_3_wind",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"Particle":"sc3d/rulers/mergemaiden/default/effect/particles/ps_rs_t4_mergemaiden_def_wind | 21fb952f-3dbe-b7eb-bd09-ab99bc658fec","Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_3_wind_add",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"Particle":"sc3d/rulers/mergemaiden/default/effect/particles/ps_rs_t4_mergemaiden_def_wind_add | 21fb952f-cf78-b013-cf11-8c980f144711","Layer":1,"Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_3_wind_star",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/rulers/mergemaiden/default/effect/particles/ps_rs_t4_mergemaiden_def_wind_twinkles | 21fb952f-b6a6-3c35-f604-e54c59eb1852","Layer":1,"Offset":[0,0,0]}]
+					}
+				],
+				"components":[{"objectType":5012,"BoneName":"Weapon_02"}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

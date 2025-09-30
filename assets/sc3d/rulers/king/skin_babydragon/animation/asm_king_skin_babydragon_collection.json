@@ -1,0 +1,13 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"CollectionIdle","Animation":"sc3d/rulers/king/skin_babydragon/animation/rul_king_skin_dragon_collectionidle | ec79f249-432a-2284-231e-bafe895b07e1"},
+		{"Type":"AnimClip","Name":"IdleBreak01","Animation":"sc3d/rulers/king/skin_babydragon/animation/rul_king_skin_dragon_collection_idlebreak01 | ec79f249-a37e-f024-2352-72656b370a2e"},
+		{"Type":"AnimClip","Name":"IdleBreak02","Animation":"sc3d/rulers/king/skin_babydragon/animation/rul_king_skin_dragon_collection_idlebreak02 | ec79f249-c632-e06b-8673-a07fa939565f"},
+		{"Type":"AnimClip","Name":"IdleBreak03","Animation":"sc3d/rulers/king/skin_babydragon/animation/rul_king_skin_dragon_collection_idlebreak03 | ec79f249-56eb-30b2-f62a-3171ca75cd98"},
+		{"Type":"Random","Name":"Prepare","Loop":true,"SubStates":["CollectionIdle","IdleBreak01","CollectionIdle","IdleBreak02","CollectionIdle","CollectionIdle","IdleBreak03","CollectionIdle","CollectionIdle"]},
+		{"Type":"AnimClip","Name":"Intro","Animation":"sc3d/rulers/king/skin_babydragon/animation/rul_king_skin_dragon_collection_intro01 | ec79f249-c206-6de3-228f-28fc922a84b7"},
+		{"Type":"AnimClip","Name":"Intro02","Animation":"sc3d/rulers/king/skin_babydragon/animation/rul_king_skin_dragon_collection_intro02 | ec79f249-0152-ab76-0146-d2ab5e98a51b"},
+		{"Type":"AnimClip","Name":"Intro03","Animation":"sc3d/rulers/king/skin_babydragon/animation/rul_king_skin_dragon_collection_intro03 | ec79f249-b001-f9f6-d0e9-036a3a428808"}
+	],
+	"DefaultState":"Prepare"
+}

@@ -1,0 +1,58 @@
+{
+	"r":{
+		"name":"prince_born_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[140,250],"m_nextNodeID":1002}},
+			{
+				"obj":{
+					"name":"loop",
+					"id":1001,
+					"pos":[520,250],
+					"m_duration":1000,
+					"m_stopAfterAllActionDone":true,
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{
+							"node_action_type":18,
+							"node_action_obj":{"m_duration":1000,"m_track":1,"JumpDuration":800,"JumpSpeed":500,"JumpOffset":-1000,"JumpCount":1,"FilterAsset":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef"}
+						},
+						{"node_action_type":11,"node_action_obj":{"m_duration":800,"m_track":3,"ResetOnExit":true,"ResetOnReset":true,"FlagType":12}},
+						{"node_action_type":2,"node_action_obj":{"m_duration":300,"m_track":4,"AnimName":"SkillLoop"}},
+						{"node_action_type":39,"node_action_obj":{"m_track":5,"ability_phase":"PHASE_LOOP"}},
+						{"node_action_type":8,"node_action_obj":{"m_duration":1000,"m_track":2,"ProjectileAsset":"logic/autochess/character/prince/projectile/prince_born_projectile | 4d60853b-7d90-bc78-5dbe-89af2ff8c74b","AttachToOwner":true,"CustomProjectileCount":{"Value":1}}}
+					]
+				}
+			},
+			{
+				"obj":{
+					"name":"Windup",
+					"id":1002,
+					"pos":[340,250],
+					"m_duration":300,
+					"m_nextNodeID":1001,
+					"node_actions":[
+						{"node_action_type":2,"node_action_obj":{"m_duration":300,"m_track":1,"AnimName":"SkillWaveup"}},
+						{"node_action_type":4,"node_action_obj":{"m_duration":300,"m_track":2,"BuffAsset":"logic/autochess/character/prince/buff/prince_born_buff | f5fa09ea-7a4b-31f8-baa2-5b002dbca625","BuffDuration":-1,"CustomTargetVar":{}}},
+						{"node_action_type":39,"node_action_obj":{"m_track":3,"ability_phase":"PHASE_WINDUP"}}
+					]
+				}
+			},
+			{
+				"obj":{
+					"name":"WindDown",
+					"id":1003,
+					"pos":[390,350],
+					"m_duration":300,
+					"m_nextNodeID":1004,
+					"node_actions":[
+						{"node_action_type":2,"node_action_obj":{"m_duration":300,"m_track":1,"AnimName":"SkillWavedown"}},
+						{"node_action_type":19,"node_action_obj":{"m_duration":300,"m_track":2,"BuffAsset":"logic/autochess/character/prince/buff/prince_born_buff | f5fa09ea-7a4b-31f8-baa2-5b002dbca625","FlagTyupe":-1}},
+						{"node_action_type":39,"node_action_obj":{"m_track":3,"ability_phase":"PHASE_WINDDOWN"}}
+					]
+				}
+			},
+			{"obj":{"name":"CoolDown","id":1004,"pos":[600,350],"m_nextNodeID":-1}},
+			{"type":18,"obj":{"name":"OnForceMoveEnd","id":15000,"pos":[140,350],"m_nextNodeID":1003}}
+		]
+	}
+}

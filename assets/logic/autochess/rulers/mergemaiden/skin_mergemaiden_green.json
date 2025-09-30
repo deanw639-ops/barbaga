@@ -1,0 +1,5 @@
+{
+	"SkinName":"mergemaiden_green",
+	"NameTID":"mergemaiden_green",
+	"Entries":[{"FeatureName":"model","Asset":"sc3d/rulers/mergemaiden/green/rul_prefab_mergemaiden_skin_green | 28de9f14-069f-a2f1-4622-e00e95ad209d"},{"FeatureName":"collection","Asset":"sc3d/rulers/mergemaiden/green/rul_prefab_mergemaiden_skin_green_collection | 28de9f14-8bdf-b022-0bec-97b013744090"},{"FeatureName":"ingame_icon","Asset":"sc/ui_autochess_icons/ac_ruler_ingame_merge_maiden_recolor_green | 49e9c85e-8efb-43cf-9ac8-c825349f5ae6"}]
+}

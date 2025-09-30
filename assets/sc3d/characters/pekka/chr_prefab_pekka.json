@@ -1,0 +1,32 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.9,0.9,0.9],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/characters/pekka/model/chr_pekka_rig_lod1 | ec79f249-ffc5-a267-df28-2b89be53df8e"},{"objectType":5003,"AsmAsset":"sc3d/characters/pekka/animation/asm_pekka | defe63bc-e323-f732-83a1-9ca9ef6dbd73"}]
+			},
+			{
+				"name":"Node",
+				"pos":[0,0,0],
+				"rot":[-42.80004,0,-117.80006],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":4,
+						"Color":{"r":255,"g":255,"b":255,"a":255},
+						"Ambient":{"r":52,"g":52,"b":52,"a":25}
+					}
+				]
+			}
+		]
+	}
+}

@@ -1,0 +1,32 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.85,0.85,0.85],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/characters/archer/models/chr_archer_rig_lod1 | ec79f249-7bab-a6f5-bb92-32372709b67a"},{"objectType":5003,"AsmAsset":"sc3d/characters/archer/animations/asm_archer | defe63bc-ad8a-61d7-6dc3-046cd6191dbe"}]
+			},
+			{
+				"name":"Node",
+				"pos":[0,0,0],
+				"rot":[-30.999994,0,60.59999],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":3,
+						"Color":{"r":134,"g":134,"b":134,"a":255},
+						"Ambient":{"r":74,"g":74,"b":74,"a":25}
+					}
+				]
+			}
+		]
+	}
+}

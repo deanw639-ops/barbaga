@@ -1,0 +1,14 @@
+{
+	"description":"TID_SKILL_SET_1_BARBARIAN_DES",
+	"InheritedTarget":true,
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/barbarian/ability/barbarian_attack_flow | d88fcdc1-375e-6b95-d7ba-3e20351d9304",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"AttributeOverrides":[
+		{"Name":"damage","Value":[80],"LevelUpFactor":160},
+		{"Name":"speed","Value":[100]},
+		{"Name":"criticalrate","Value":[15]},
+		{"Name":"criticalvalue","Value":[50]}
+	],
+	"HitEffect":"sc3d/characters/barbarian/effect/prefabs/vfx_barbarian_def_atk_hit | 28de9f14-730a-353c-f385-b5c8ca7bcfa8"
+}

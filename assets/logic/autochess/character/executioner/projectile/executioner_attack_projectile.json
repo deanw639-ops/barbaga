@@ -1,0 +1,19 @@
+{
+	"components":[
+		{"_c":"Transform"},
+		{
+			"_c":"Projectile",
+			"ProjType":4,
+			"ProjFlowRef":"logic/autochess/character/executioner/projectile/executioner_attack_projectile_flow | d88fcdc1-c2d2-ad6f-62a2-58601976d052",
+			"FilterRef":"logic/autochess/filter/enemy_with_invisible | 3508bc9a-9e58-a5f6-5e4b-8e7dcaf3da2c",
+			"MoveSpeed":800,
+			"MoveDuration":1000,
+			"Radius":1500,
+			"ArcHeight":3,
+			"MaxRange":7500,
+			"CheckCollision":true
+		},
+		{"_c":"Display","Prefab":"sc3d/characters/executioner/pjt_prefab_executioner_super | 28de9f14-68fa-6231-2821-d7f82e62b1e0"},
+		{"_c":"CircleCollision","Radius":1}
+	]
+}

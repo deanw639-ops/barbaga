@@ -1,0 +1,26 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_sparks",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/general/levelup/particles/ps_general_levelup_sparks | 21fb952f-a5e8-ee26-c523-f7b7f104b705","Layer":1,"Offset":[0,0,0.75]}]
+			},
+			{
+				"name":"vfx_impact",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/general/levelup/particles/ps_general_levelup_impact | 21fb952f-7e52-6561-fe32-77e6e8dd58e6","Layer":1,"Offset":[0,0,0.6]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

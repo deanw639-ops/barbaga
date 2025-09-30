@@ -1,0 +1,23 @@
+{
+	"Attributes":[
+		{"Name":"curhp","InitAttrName":"maxhp","MaxAttrName":"maxhp","MetaGrowthAttrName":"hpmetagrowth","Value":[0],"LevelUpFactor":240},
+		{"Name":"maxhp","NameTID":"TID_SPELL_ATTRIBUTE_HEALTH","MetaGrowthAttrName":"hpmetagrowth","Icon":"sc/ui_autochess_ingame/stats_hp | 49e9c85e-0022-419c-8726-17deec11d7de","Value":[0],"LevelUpFactor":240},
+		{"Name":"curenergy","InitAttrName":"maxenergy","MaxAttrName":"maxenergy","Value":[0]},
+		{"Name":"initenergy","Value":[0]},
+		{"Name":"maxenergy","Value":[0]},
+		{"Name":"energyperhurt","Value":[0]},
+		{"Name":"energyperattack","Value":[0]},
+		{"Name":"curshield","InitAttrName":"initshield","Value":[0]},
+		{"Name":"initshield","Value":[0]},
+		{"Name":"reducedmgpct","Value":[0]},
+		{"Name":"healpct","Value":[0]},
+		{"Name":"hpabsorbpct","Value":[0]},
+		{"Name":"dodgerate","Value":[0]},
+		{"Name":"flydodgerate","Value":[0]},
+		{"Name":"reflectionpct","Value":[0]},
+		{"Name":"executehppct","Value":[0]},
+		{"Name":"cost","Value":[0]},
+		{"Name":"movespeed","NameTID":"TID_SPELL_ATTRIBUTE_SPEED","Icon":"sc/ui/icons_stats_speed | 49e9c85e-ef99-4d70-9825-a804ab22ca87","Value":[4000],"Unit":18},
+		{"Name":"hpmetagrowth","Value":[2],"Unit":9}
+	]
+}

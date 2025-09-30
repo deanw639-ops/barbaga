@@ -1,0 +1,33 @@
+{
+	"r":{
+		"name":"trait_l_squad_effect_discard",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[328,584],"m_nextNodeID":-1}},
+			{
+				"type":1,
+				"obj":{
+					"name":"Condition",
+					"id":1001,
+					"pos":[530,710],
+					"m_trueNodeID":1002,
+					"m_falseNodeID":-1,
+					"conditions":[
+						{"type":4,"obj":{"TraitReq":"logic/autochess/traits/l_squad/trait_l_squad | cac04ecf-28ca-202f-88f8-8cc8c129ec55","CustomTargetVar":{}}}
+					]
+				}
+			},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1002,
+					"pos":[790,710],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":4,"node_action_obj":{"m_duration":1000,"m_track":1,"BuffAsset":"logic/autochess/traits/l_squad/l_squad_discard/l_squad_healonkill_buff | f5fa09ea-f604-3e95-96b1-38bb86105d6c","BuffDuration":1000,"CustomTargetVar":{}}}
+					]
+				}
+			},
+			{"type":8,"obj":{"name":"OnKill","id":6000,"pos":[350,710],"m_nextNodeID":1001}}
+		]
+	}
+}

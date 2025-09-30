@@ -1,0 +1,36 @@
+{
+	"r":{
+		"version":1,
+		"name":"sub_behavior_augment_specific",
+		"root":"5ffb22f5-4108-4c31-ed2b-9dcf090121a7",
+		"nodes":[
+			{"type":"LogicBTSelector","id":"5ffb22f5-4108-4c31-ed2b-9dcf090121a7","name":"LogicBTSelector","posX":-10,"children":["7ac1d431-f0a5-4230-d75c-e41c21f48efd","b0b6252e-0e19-1206-196a-90f1536d0d75","57763689-b90d-40ec-7324-bdf460f1050e","2ac710fd-af7b-c293-d4f9-72f70448eceb"]},
+			{"type":"LogicAutoChessBTCheckAbility","id":"7ac1d431-f0a5-4230-d75c-e41c21f48efd","name":"LogicAutoChessBTCheckAbility","posX":570,"posY":-250,"ability":1,"refs":["logic/autochess/augments/augment_basic/bigger_pool/augment_bigger_pool | 8f8887e2-266f-3764-2660-0c8f8a14cd7e"],"children":["1a3cce5e-e4fe-0c18-c723-2bf8fb0e7967"]},
+			{"type":"LogicAutoChessBTTaskSetBlackboard","id":"1a3cce5e-e4fe-0c18-c723-2bf8fb0e7967","name":"LogicAutoChessBTTaskSetBlackboard","posX":1010,"posY":-250,"key":7,"value":{"Value":4}},
+			{
+				"type":"LogicAutoChessBTCheckAbility",
+				"id":"b0b6252e-0e19-1206-196a-90f1536d0d75",
+				"name":"LogicAutoChessBTCheckAbility",
+				"posX":570,
+				"posY":-100,
+				"ability":1,
+				"refs":["logic/autochess/augments/augment_basic/echo_bench/augment_echo_bench | 8f8887e2-0731-7589-87e1-13f46892d701","logic/autochess/augments/augment_basic/ascended_star/augment_ascended_star | 8f8887e2-7186-2b63-1145-ad10eb8978f4"],
+				"children":["e12cad12-aed0-018d-20eb-7e8b973564f6"]
+			},
+			{"type":"LogicAutoChessBTTaskSetBlackboard","id":"e12cad12-aed0-018d-20eb-7e8b973564f6","name":"LogicAutoChessBTTaskSetBlackboard","posX":1010,"posY":-100,"key":15,"value":{"Value":1}},
+			{
+				"type":"LogicAutoChessBTCheckAbility",
+				"id":"57763689-b90d-40ec-7324-bdf460f1050e",
+				"name":"LogicAutoChessBTCheckAbility",
+				"posX":570,
+				"posY":70,
+				"ability":1,
+				"refs":["logic/autochess/augments/augment_basic/pandora_bench/augment_pandora_bench | 8f8887e2-21a2-aff9-c197-289a19db486d","logic/autochess/augments/augment_basic/ascension/augment_ascension | 8f8887e2-0526-f437-2506-9f1439ab2eba"],
+				"children":["b953cd70-99fc-c014-9898-c39ccceee334"]
+			},
+			{"type":"LogicAutoChessBTTaskSetBlackboard","id":"b953cd70-99fc-c014-9898-c39ccceee334","name":"LogicAutoChessBTTaskSetBlackboard","posX":1010,"posY":70,"key":15,"value":{"Value":3}},
+			{"type":"LogicBTTaskSuccess","id":"2ac710fd-af7b-c293-d4f9-72f70448eceb","name":"LogicBTTaskSuccess","posX":540,"posY":290}
+		],
+		"posX":-280
+	}
+}

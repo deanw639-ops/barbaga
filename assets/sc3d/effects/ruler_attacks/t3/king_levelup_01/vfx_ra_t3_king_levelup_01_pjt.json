@@ -1,0 +1,257 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"pos",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.8,0.8,0.8],
+				"children":[
+					{
+						"name":"vfx_backglow",
+						"pos":[21921114e-15,-0.5014969,0],
+						"rot":[0,0,90],
+						"scl":[1,1,1],
+						"components":[
+							{
+								"objectType":5004,
+								"MinDeviceCap":1,
+								"Particle":"sc3d/effects/ruler_attacks/t3/king_levelup_01/particles/ps_ra_t3_king_levelup_01_pjt_backglow | 21fb952f-bc2c-38b7-bc38-20c2d1b6e049",
+								"FollowAngle":true,
+								"FollowScale":true,
+								"Basis":2,
+								"SimulationSpace":1,
+								"Offset":[0,0,0]
+							}
+						]
+					},
+					{
+						"name":"vfx_trail_pivot",
+						"pos":[0.2,0,0],
+						"rot":[0,0,0],
+						"scl":[1,0.9,1],
+						"children":[
+							{
+								"name":"vfx_trail",
+								"pos":[0,-1.1111112,0],
+								"rot":[0,0,90],
+								"scl":[1.1111112,1.35,1],
+								"components":[
+									{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_02 | ec79f249-6d2c-fb21-0d41-dd61ff59b1c6","Geometries":[{"Name":"sm_plane_02","MaterialOverride":"sc3d/effects/ruler_attacks/t3/king_levelup_01/materials/mat_ra_t3_king_levelup_01_pjt_trail | c0cd0c6d-252d-b793-e537-f13dfa7cdab4"}]}
+								]
+							},
+							{
+								"name":"vfx_trail_add",
+								"pos":[0,-2.5,0],
+								"rot":[0,0,90],
+								"scl":[2.2222223,1.1,1],
+								"components":[
+									{"objectType":5001,"MinDeviceCap":1,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_02 | ec79f249-6d2c-fb21-0d41-dd61ff59b1c6","Geometries":[{"Name":"sm_plane_02","MaterialOverride":"sc3d/effects/ruler_attacks/t3/king_levelup_01/materials/mat_ra_t3_king_levelup_01_pjt_trail_add | c0cd0c6d-90ed-61e8-704b-e576d89fce3a"}]}
+								]
+							}
+						]
+					},
+					{
+						"name":"vfx_ball",
+						"pos":[0,-1.00001,-2455082e-14],
+						"rot":[90,0,0],
+						"scl":[0.7,0.7,1.5],
+						"components":[
+							{"objectType":5001,"MinDeviceCap":1,"ShadowVisible":true,"Model":"sc3d/effects/mesh/shockwave/sm_sphere_01 | ec79f249-0858-63f2-a86b-4d75e1c9b0ef","Geometries":[{"Name":"sm_sphere_01","MaterialOverride":"sc3d/effects/ruler_attacks/t3/king_levelup_01/materials/mat_ra_t3_king_levelup_01_pjt_ball | c0cd0c6d-d1b9-b275-51b4-c206f6d17ea1"}]}
+						]
+					},
+					{
+						"name":"vfx_ball_add",
+						"pos":[0,-1.0000007,1391896e-13],
+						"rot":[90,180,-180],
+						"scl":[0.7,0.7,1.5],
+						"components":[
+							{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/effects/mesh/shockwave/sm_sphere_01 | ec79f249-0858-63f2-a86b-4d75e1c9b0ef","Geometries":[{"Name":"sm_sphere_01","MaterialOverride":"sc3d/effects/ruler_attacks/t3/king_levelup_01/materials/mat_ra_t3_king_levelup_01_pjt_ball_add | c0cd0c6d-c689-7a6d-a600-212b3248fb26"}]}
+						]
+					},
+					{
+						"name":"vfx_flame_01",
+						"pos":[-1.37,4,0],
+						"rot":[0,0,10.79999],
+						"scl":[0.9,1.75,1],
+						"children":[
+							{
+								"name":"vfx_flame_normal",
+								"pos":[0,-3,0],
+								"rot":[0,0,0],
+								"scl":[1,1,1],
+								"components":[
+									{"objectType":5001,"MinDeviceCap":2,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/ruler_attacks/t3/king_levelup_01/materials/mat_ra_t3_king_levelup_01_pjt_flame | c0cd0c6d-5e70-fee9-7eed-8ec10044bc2f"}]}
+								]
+							},
+							{
+								"name":"vfx_flame_add_01",
+								"pos":[0,-3,0],
+								"rot":[0,0,0],
+								"scl":[1,1,1],
+								"components":[
+									{"objectType":5001,"MinDeviceCap":2,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/ruler_attacks/t3/king_levelup_01/materials/mat_ra_t3_king_levelup_01_pjt_flame_add_01 | c0cd0c6d-b7dc-bff0-d707-a1e95ea5ff17"}]}
+								]
+							},
+							{
+								"name":"vfx_flame_add_02",
+								"pos":[0,-3,0],
+								"rot":[0,0,0],
+								"scl":[1,1,1],
+								"components":[
+									{"objectType":5001,"MinDeviceCap":2,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/ruler_attacks/t3/king_levelup_01/materials/mat_ra_t3_king_levelup_01_pjt_flame_add_02 | c0cd0c6d-3c7e-f39b-5c2d-95e40d284bf1"}]}
+								]
+							}
+						]
+					},
+					{
+						"name":"vfx_flame_02",
+						"pos":[0.97,4.5,49716222e-16],
+						"rot":[0,-179.9999,-9.200003],
+						"scl":[1.8999997,1.4999999,1],
+						"children":[
+							{
+								"name":"vfx_flame_normal",
+								"pos":[29802322e-15,-2.9999473,47274824e-15],
+								"rot":[0,0,0],
+								"scl":[1,1,1],
+								"components":[
+									{"objectType":5001,"MinDeviceCap":2,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/ruler_attacks/t3/king_levelup_01/materials/mat_ra_t3_king_levelup_01_pjt_flame | c0cd0c6d-5e70-fee9-7eed-8ec10044bc2f"}]}
+								]
+							},
+							{
+								"name":"vfx_flame_add_01",
+								"pos":[29802322e-15,-2.9999998,-14210855e-20],
+								"rot":[0,0,0],
+								"scl":[1,1,1],
+								"components":[
+									{"objectType":5001,"MinDeviceCap":2,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/ruler_attacks/t3/king_levelup_01/materials/mat_ra_t3_king_levelup_01_pjt_flame_add_01 | c0cd0c6d-b7dc-bff0-d707-a1e95ea5ff17"}]}
+								]
+							},
+							{
+								"name":"vfx_flame_add_02",
+								"pos":[29802322e-15,-2.9999998,7898393e-17],
+								"rot":[0,0,0],
+								"scl":[1,1,1],
+								"components":[
+									{"objectType":5001,"MinDeviceCap":1,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/ruler_attacks/t3/king_levelup_01/materials/mat_ra_t3_king_levelup_01_pjt_flame_add_02 | c0cd0c6d-3c7e-f39b-5c2d-95e40d284bf1"}]}
+								]
+							}
+						]
+					},
+					{
+						"name":"vfx_wave_01_orange",
+						"pos":[0,-1.55,-0.03050568],
+						"rot":[69.999985,-90,-90],
+						"scl":[0.8,0.8,2.1],
+						"components":[
+							{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/effects/mesh/shockwave/sm_sphere_01 | ec79f249-0858-63f2-a86b-4d75e1c9b0ef","Geometries":[{"Name":"sm_sphere_01","MaterialOverride":"sc3d/effects/ruler_attacks/t3/king_levelup_01/materials/mat_ra_t3_king_levelup_01_pjt_wave_orange | c0cd0c6d-10d3-b7d5-5066-07c0b97f3e16"}]}
+						]
+					},
+					{
+						"name":"vfx_wave_01_orange_add",
+						"pos":[0,-1.55,-0.03050568],
+						"rot":[69.999985,-90,-90],
+						"scl":[0.8,0.8,2.1],
+						"components":[
+							{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/effects/mesh/shockwave/sm_sphere_01 | ec79f249-0858-63f2-a86b-4d75e1c9b0ef","Geometries":[{"Name":"sm_sphere_01","MaterialOverride":"sc3d/effects/ruler_attacks/t3/king_levelup_01/materials/mat_ra_t3_king_levelup_01_pjt_wave_orange_add | c0cd0c6d-1ad4-ac73-3a1c-cac7a9e1ce73"}]}
+						]
+					},
+					{
+						"name":"vfx_wave_01_blue",
+						"pos":[0,-1,-20113147e-19],
+						"rot":[90,180,-180],
+						"scl":[0.7,0.7,1.5],
+						"components":[
+							{"objectType":5001,"MinDeviceCap":1,"ShadowVisible":true,"Model":"sc3d/effects/mesh/shockwave/sm_sphere_01 | ec79f249-0858-63f2-a86b-4d75e1c9b0ef","Geometries":[{"Name":"sm_sphere_01","MaterialOverride":"sc3d/effects/ruler_attacks/t3/king_levelup_01/materials/mat_ra_t3_king_levelup_01_pjt_wave_blue | c0cd0c6d-cdc8-67c9-ed7b-06dcd452862b"}]}
+						]
+					},
+					{
+						"name":"vfx_wave_01_blue_add",
+						"pos":[0,-1,0],
+						"rot":[90,180,-180],
+						"scl":[0.7,0.7,1.5],
+						"components":[
+							{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/effects/mesh/shockwave/sm_sphere_01 | ec79f249-0858-63f2-a86b-4d75e1c9b0ef","Geometries":[{"Name":"sm_sphere_01","MaterialOverride":"sc3d/effects/ruler_attacks/t3/king_levelup_01/materials/mat_ra_t3_king_levelup_01_pjt_wave_blue_add | c0cd0c6d-25da-b15d-c576-9648f270e57c"}]}
+						]
+					},
+					{
+						"name":"vfx_wave_wind",
+						"pos":[0,0.75,-1809222e-15],
+						"rot":[90,0,0],
+						"scl":[2.2,2.2,6],
+						"components":[
+							{"objectType":5001,"MinDeviceCap":2,"ShadowVisible":true,"Model":"sc3d/effects/mesh/shockwave/sm_bowl_02 | ec79f249-cab1-a1a1-eac7-cf59255034f2","Geometries":[{"Name":"sm_bowl_02","MaterialOverride":"sc3d/effects/ruler_attacks/t3/king_levelup_01/materials/mat_ra_t3_king_levelup_01_pjt_wave | c0cd0c6d-302f-e599-10c5-b0a7741d121d"}]}
+						]
+					},
+					{
+						"name":"vfx_h_spark",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/effects/ruler_attacks/t3/king_levelup_01/particles/ps_ra_t3_king_levelup_01_pjt_sparks | 21fb952f-ae76-e418-aeab-62c381dd7b4b","FollowAngle":true,"FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_h_elec",
+						"pos":[0,0.29682797,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/ruler_attacks/t3/king_levelup_01/particles/ps_ra_t3_king_levelup_01_pjt_elec | 21fb952f-61e1-2f6f-614e-1304e508e254","FollowAngle":true,"FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_head",
+						"pos":[0,-1.0000054,-6963917e-14],
+						"rot":[0,90.59857,90],
+						"scl":[0.7,0.7,1.5],
+						"components":[
+							{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/effects/mesh/shockwave/sm_sphere_01 | ec79f249-0858-63f2-a86b-4d75e1c9b0ef","Geometries":[{"Name":"sm_sphere_01","MaterialOverride":"sc3d/effects/ruler_attacks/t3/king_levelup_01/materials/mat_ra_t3_king_levelup_01_pjt_head | c0cd0c6d-6182-e70b-41aa-724d968a7530"}]}
+						]
+					},
+					{
+						"name":"vfx_glow_add_01",
+						"pos":[0,0.23,0],
+						"rot":[0,0,0],
+						"scl":[0.16365203,0.37910357,1],
+						"components":[
+							{
+								"objectType":5004,
+								"MinDeviceCap":2,
+								"Particle":"sc3d/effects/ruler_attacks/t3/king_levelup_01/particles/ps_ra_t3_king_levelup_01_pjt_glow_add | 21fb952f-20d7-bc90-60d8-609bd8c309c3",
+								"FollowAngle":true,
+								"FollowScale":true,
+								"Layer":1,
+								"Basis":1,
+								"SimulationSpace":1,
+								"Offset":[0,0,0]
+							}
+						]
+					},
+					{
+						"name":"vfx_glow_add_02",
+						"pos":[0,-1.5250127,0],
+						"rot":[0,0,0],
+						"scl":[2.2658713,3.6471694,1],
+						"components":[
+							{"objectType":5001,"MinDeviceCap":1,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/ruler_attacks/t3/king_levelup_01/materials/mat_ra_t3_king_levelup_01_pjt_glow_add | c0cd0c6d-9f9f-2677-3f0b-e9280685803a"}]}
+						]
+					}
+				],
+				"components":[
+					{"objectType":5014,"timelines":[{"name":"vfx_ra_t3_king_levelup_01_pjt_timeline","asset":"sc3d/effects/ruler_attacks/t3/king_levelup_01/vfx_ra_t3_king_levelup_01_pjt_timeline | 0644802f-5e51-e6ac-1eb1-acfa4ad9ae85"}]},
+					{"objectType":5016,"TimelineName":"vfx_ra_t3_king_levelup_01_pjt_timeline"}
+				]
+			}
+		],
+		"components":[
+			{"objectType":5005},
+			{"objectType":5010,"LifeTime":0.57},
+			{"objectType":5013,"DelayEntries":[{"NodePath":"vfx_spark","DelayTime":0.2},{"NodePath":"vfx_wave_wind","DelayTime":0.1}]},
+			{"objectType":5002,"Sound":"soundbanks/ruler_common_atk_plasma_cannon/ruler_common_atk_plasma_cannon_cast | 0e32651a-b28f-ec2e-f2e2-64c77593d1bf"}
+		]
+	}
+}

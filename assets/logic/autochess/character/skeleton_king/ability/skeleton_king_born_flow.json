@@ -1,0 +1,19 @@
+{
+	"r":{
+		"name":"skeleton_king_born_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[140,250],"m_nextNodeID":1001}},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1001,
+					"pos":[450,250],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":4,"node_action_obj":{"m_track":1,"BuffAsset":"logic/autochess/character/skeleton_king/buff/skeleton_king_onkill_buff | f5fa09ea-9c37-e638-1c6b-ec146265fe7c","BuffDuration":-1,"CustomTargetVar":{}}}
+					]
+				}
+			}
+		]
+	}
+}

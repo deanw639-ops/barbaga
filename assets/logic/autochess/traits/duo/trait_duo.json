@@ -1,0 +1,6 @@
+{
+	"TID":"TID_TRAIT_DUO",
+	"DescTID":"TID_TRAIT_DUO_DES",
+	"Icon":"sc/ui_trait_icon/trait_icon_duo | 49e9c85e-16aa-4a6e-bc5a-9027152fe746",
+	"Tiers":[{"DescTid":"TID_TRAIT_DUO_DES_A","MinUnits":2,"UnitEffects":["logic/autochess/traits/duo/trait_duo_effect_1 | d88fcdc1-28e7-7f0f-489a-deafb155b225"],"ActivationVfx":"sc3d/effects/traits/duo/activation/vfx_trait_duo_active | 28de9f14-b9bb-fa28-593c-178b2a333c2e"}]
+}

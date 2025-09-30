@@ -1,0 +1,13 @@
+{
+	"description":"TID_SUPER_SET_1_BANDIT_DES",
+	"GrowthTitles":["TID_AUTOCHESS_SUPER_ATTR_ABILITYDMG_TITLE","TID_AUTOCHESS_SUPER_ATTR_ENSTEAL_TITLE"],
+	"GrowthAttrNames":["damage","ensteal"],
+	"TerminateOnTargetLost":false,
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/bandit/ability/bandit_super_flow | d88fcdc1-87e9-fe08-274e-06db179cdbe1",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"Attributes":[{"Name":"ensteal","Value":[5,8,12,20]}],
+	"AttributeOverrides":[{"Name":"damage","Value":[400,500,800,1800]},{"Name":"range","Value":[8]},{"Name":"energycost","Value":[100]}],
+	"HitEffect":"sc3d/characters/bandit/effect/prefabs/vfx_bandit_def_super_hit | 28de9f14-9f6d-be31-7ff0-d0a5ef35f404",
+	"TargetAlgorithm":1
+}

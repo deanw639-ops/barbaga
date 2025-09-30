@@ -1,0 +1,8 @@
+{
+	"r":{
+		"name":"gold_dummy_attack_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[260,140],"m_nextNodeID":-1}}
+		]
+	}
+}

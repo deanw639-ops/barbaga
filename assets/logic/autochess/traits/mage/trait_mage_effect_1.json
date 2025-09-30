@@ -1,0 +1,35 @@
+{
+	"r":{
+		"name":"trait_mage_effect_1",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[110,340],"m_nextNodeID":-1}},
+			{
+				"type":1,
+				"obj":{
+					"name":"ConditionNode",
+					"id":1001,
+					"pos":[690,480],
+					"m_trueNodeID":1002,
+					"m_falseNodeID":-1,
+					"conditions":[
+						{"type":4,"obj":{"TraitReq":"logic/autochess/traits/mage/trait_mage | cac04ecf-5c48-2c87-7c5b-b24752fe017b","CustomTargetVar":{}}}
+					]
+				}
+			},
+			{
+				"obj":{
+					"name":"buff",
+					"id":1002,
+					"pos":[1000,620],
+					"m_duration":50,
+					"m_nextNodeID":1003,
+					"node_actions":[
+						{"node_action_type":4,"node_action_obj":{"m_duration":50,"m_track":1,"BuffAsset":"logic/autochess/traits/mage/trait_mage_buff | f5fa09ea-b808-6da6-9886-a7bab5588fe5","BuffDuration":-1,"CustomTargetVar":{}}}
+					]
+				}
+			},
+			{"obj":{"name":"4s","id":1003,"pos":[470,480],"m_duration":4000,"m_nextNodeID":1001}},
+			{"type":4,"obj":{"name":"OnBattleStart","id":4000,"pos":[110,450],"m_nextNodeID":1003}}
+		]
+	}
+}

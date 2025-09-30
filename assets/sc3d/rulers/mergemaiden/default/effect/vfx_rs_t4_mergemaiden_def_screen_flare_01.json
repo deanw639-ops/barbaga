@@ -1,0 +1,42 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"Weapon_02",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"children":[
+					{
+						"name":"vfx_1_explod",
+						"pos":[0.05,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"Particle":"sc3d/rulers/mergemaiden/default/effect/particles/ps_rs_t4_mergemaiden_def_explode | 21fb952f-1f37-fdc4-ff85-3f26e0281ff3","FollowAngle":true,"FollowScale":true,"SimulationSpace":1,"Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_1_explod_add",
+						"pos":[0.05,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"Particle":"sc3d/rulers/mergemaiden/default/effect/particles/ps_rs_t4_mergemaiden_def_explode_add | 21fb952f-f68b-38e0-363e-99f4d7eef23a","FollowAngle":true,"FollowScale":true,"Layer":1,"SimulationSpace":1,"Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_1_stars",
+						"pos":[0.06,0,-0.03],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/rulers/mergemaiden/default/effect/particles/ps_rs_t4_mergemaiden_def_explode_twinkles | 21fb952f-838c-2fba-4361-119aaeb7fb3c","FollowAngle":true,"FollowScale":true,"Offset":[0,0,0]}]
+					}
+				],
+				"components":[{"objectType":5012,"BoneName":"Weapon_02"}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

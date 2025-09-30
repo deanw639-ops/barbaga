@@ -1,0 +1,7 @@
+{
+	"NameTID":"TID_AUGMENT_CHAMPION_TITLE",
+	"DescTID":"TID_AUGMENT_CHAMPION_DES",
+	"Icon":"sc/ui_autochess_icons/augment_icon_champion | 49e9c85e-5d4e-44c6-b8a3-ec16de634ad8",
+	"Weight":10,
+	"Rules":[{"RuleType":2,"FlowAsset":"logic/autochess/augments/augment_basic/champion_star/augment_champion_star_flow | 7c56ba3f-1f3f-63a9-dfc1-879e9015605f"},{"AttributeName":"StartUnitCount","AttributeValue":{}}]
+}

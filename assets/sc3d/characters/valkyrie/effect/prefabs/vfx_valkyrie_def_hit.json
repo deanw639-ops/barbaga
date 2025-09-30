@@ -1,0 +1,19 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_hit",
+				"pos":[0,0,0.01],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/valkyrie/effect/particles/ps_valkyrie_def_atk_hit_01 | 21fb952f-6f16-b60f-2f16-0a738f0ff269","Layer":1}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

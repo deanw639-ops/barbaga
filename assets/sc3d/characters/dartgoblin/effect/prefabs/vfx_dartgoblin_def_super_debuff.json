@@ -1,0 +1,59 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_glow_normal",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/dartgoblin/effect/particles/ps_dartgoblin_def_super_debuff_glow | 21fb952f-6faa-bfaf-efaf-117a1c17a52a","FollowAngle":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_smoke_normal",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/dartgoblin/effect/particles/ps_dartgoblin_def_super_debuff_smoke_normal | 21fb952f-df52-3604-3f0e-f4d91178807f","FollowAngle":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_smoke",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/dartgoblin/effect/particles/ps_dartgoblin_def_super_debuff_smoke | 21fb952f-8874-6508-887b-014a1432f317","FollowAngle":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_smoke_add",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/dartgoblin/effect/particles/ps_dartgoblin_def_super_debuff_smoke_add | 21fb952f-8a5c-e8a9-2ac8-07a1180e9926","FollowAngle":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_particle",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/dartgoblin/effect/particles/ps_dartgoblin_def_super_debuff_particle | 21fb952f-adc8-eb85-6d13-f5271ff52a6d","FollowAngle":true,"Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[
+			{"objectType":5005},
+			{
+				"objectType":5013,
+				"DelayEntries":[
+					{"NodePath":"vfx_smoke","DelayTime":0.95},
+					{"NodePath":"vfx_smoke_add","DelayTime":0.95},
+					{"NodePath":"vfx_smoke_normal","DelayTime":0.95},
+					{"NodePath":"vfx_particle","DelayTime":0.95},
+					{"NodePath":"vfx_glow_normal","DelayTime":0.95}
+				]
+			}
+		]
+	}
+}

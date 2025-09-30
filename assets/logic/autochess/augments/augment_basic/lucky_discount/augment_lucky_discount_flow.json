@@ -1,0 +1,17 @@
+{
+	"r":{
+		"name":"augment_luck_discount_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[280,200],"m_nextNodeID":1001}},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1001,
+					"pos":[550,200],
+					"m_nextNodeID":-1,
+					"node_actions":[{"node_action_type":12,"node_action_obj":{"m_duration":100,"m_track":1,"ModiferType":3,"Param":1}}]
+				}
+			}
+		]
+	}
+}

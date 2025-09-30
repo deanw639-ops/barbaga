@@ -1,0 +1,32 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1.1,1.1,1.1],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/characters/speargoblin/model/chr_speargoblin_rig_lod1 | ec79f249-fe46-383e-3e73-574338842145"},{"objectType":5003,"AsmAsset":"sc3d/characters/speargoblin/animation/asm_speargoblin | defe63bc-9127-2b2c-918d-d4e96a966ca1"}]
+			},
+			{
+				"name":"Node",
+				"pos":[0,0,0],
+				"rot":[-76.8,0,-100],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":2,
+						"Color":{"r":255,"g":255,"b":255,"a":255},
+						"Ambient":{"r":57,"g":119,"b":68,"a":25}
+					}
+				]
+			}
+		]
+	}
+}

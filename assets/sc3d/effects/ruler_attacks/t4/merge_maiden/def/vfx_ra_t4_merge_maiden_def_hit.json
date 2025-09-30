@@ -1,0 +1,88 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"pos",
+				"pos":[0,0,0.22],
+				"rot":[0,0,0],
+				"scl":[0.9,0.9,0.9],
+				"children":[
+					{
+						"name":"vfx_backglow",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"Particle":"sc3d/effects/ruler_attacks/t4/merge_maiden/def/particles/ps_ra_t4_merge_maiden_def_hit_backglow | 21fb952f-4560-b8ba-8534-79667b48f4c6","FollowScale":true,"Layer":1,"BlendMode":1,"Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_water_01",
+						"pos":[0,0,-0.5],
+						"rot":[0,0,0],
+						"scl":[3,3,3],
+						"components":[
+							{"objectType":5001,"MinDeviceCap":1,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/ruler_attacks/t4/merge_maiden/def/materials/mat_ra_t4_merge_maiden_def_hit_water_01 | c0cd0c6d-cfdd-20d1-8f60-9fbe42aa1e1a"}]}
+						]
+					},
+					{
+						"name":"vfx_water_02",
+						"pos":[0,0,-0.5],
+						"rot":[0,0,-106.599976],
+						"scl":[3.5000823,3.5000005,2.5],
+						"components":[
+							{"objectType":5001,"MinDeviceCap":1,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/ruler_attacks/t4/merge_maiden/def/materials/mat_ra_t4_merge_maiden_def_hit_water_01 | c0cd0c6d-cfdd-20d1-8f60-9fbe42aa1e1a"}]}
+						]
+					},
+					{
+						"name":"vfx_water_01_add",
+						"pos":[0,0,-0.5],
+						"rot":[0,0,0],
+						"scl":[3,3,3],
+						"components":[
+							{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/ruler_attacks/t4/merge_maiden/def/materials/mat_ra_t4_merge_maiden_def_hit_water_01_add | c0cd0c6d-cf00-6ce7-afde-c72fac11742e"}]}
+						]
+					},
+					{
+						"name":"vfx_water_02_add",
+						"pos":[0,0,-0.5],
+						"rot":[0,0,-106.599976],
+						"scl":[3.5000832,3.5000005,2.5],
+						"components":[
+							{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/ruler_attacks/t4/merge_maiden/def/materials/mat_ra_t4_merge_maiden_def_hit_water_01_add | c0cd0c6d-cf00-6ce7-afde-c72fac11742e"}]}
+						]
+					},
+					{
+						"name":"vfx_impact",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"Particle":"sc3d/effects/ruler_attacks/t4/merge_maiden/def/particles/ps_ra_t4_merge_maiden_def_hit_impact | 21fb952f-80b7-6981-a07f-6675ae947de8","FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_bubble",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/effects/ruler_attacks/t4/merge_maiden/def/particles/ps_ra_t4_merge_maiden_def_hit_bubble | 21fb952f-e730-a572-e76b-9e9b5d7da1cb","FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_flash",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"Particle":"sc3d/effects/ruler_attacks/t4/merge_maiden/def/particles/ps_ra_t4_merge_maiden_def_hit_flash | 21fb952f-8e79-2d38-ce90-6f830569efe2","FollowScale":true,"Layer":1,"BlendMode":1,"Offset":[0,0,0]}]
+					}
+				],
+				"components":[
+					{"objectType":5014,"timelines":[{"name":"vfx_ra_t4_merge_maiden_def_hit_timeline","asset":"sc3d/effects/ruler_attacks/t4/merge_maiden/def/vfx_ra_t4_merge_maiden_def_hit_timeline | 0644802f-18a2-f947-5893-e0af8817a5ff"}]},
+					{"objectType":5016,"TimelineName":"vfx_ra_t4_merge_maiden_def_hit_timeline"}
+				]
+			}
+		],
+		"components":[{"objectType":5005},{"objectType":5002,"Sound":"soundbanks/ruler_merge_tactics_spirit_empress_def/ruler_spirit_empress_def_atk_hit | 0e32651a-e9b3-fca1-4956-f51663e5ce7c"}]
+	}
+}

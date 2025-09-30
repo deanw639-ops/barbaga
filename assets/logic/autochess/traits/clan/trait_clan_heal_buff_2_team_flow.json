@@ -1,0 +1,31 @@
+{
+	"r":{
+		"name":"trait_clan_heal_buff_2_team_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[10,140],"m_nextNodeID":1001}},
+			{
+				"obj":{
+					"name":"Math",
+					"id":1001,
+					"pos":[560,150],
+					"m_nextNodeID":1002,
+					"node_actions":[
+						{"node_action_type":6,"node_action_obj":{"m_track":1,"Expression":{"m_raw":"percent(attr_all_maxhp,30)/9"},"Result":{"VariableName":"heal"}}}
+					]
+				}
+			},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1002,
+					"pos":[830,50],
+					"m_duration":301,
+					"m_nextNodeID":1001,
+					"node_actions":[
+						{"node_action_type":16,"node_action_obj":{"m_duration":300,"m_track":1,"HealValue":{"VariableName":"heal"}}}
+					]
+				}
+			}
+		]
+	}
+}

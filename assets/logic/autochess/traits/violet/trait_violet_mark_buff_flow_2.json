@@ -1,0 +1,165 @@
+{
+	"r":{
+		"name":"trait_violet_mark_buff_flow_2",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[30,170],"m_nextNodeID":1001}},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1001,
+					"pos":[170,170],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":6,"node_action_obj":{"m_track":1,"Expression":{"m_raw":"1"},"Result":{"VariableName":"stacks"}}},
+						{"node_action_type":4,"node_action_obj":{"m_track":2,"BuffAsset":"logic/autochess/traits/violet/trait_violet_mark_fx_1_buff | f5fa09ea-aa31-2d82-aadb-238738ace949","BuffDuration":-1,"CustomTargetVar":{}}}
+					]
+				}
+			},
+			{
+				"type":13,
+				"obj":{
+					"name":"ForValueRange",
+					"id":1002,
+					"pos":[200,280],
+					"ExecNodeID":1006,
+					"EndNodeID":1003,
+					"LoopVariable":"cur_stacks",
+					"ExcludeMax":true,
+					"min":{"VariableName":"stacks"},
+					"max":{"VariableName":"new_stacks"}
+				}
+			},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1003,
+					"pos":[200,410],
+					"m_nextNodeID":1004,
+					"node_actions":[
+						{"node_action_type":6,"node_action_obj":{"m_track":1,"BlackboardInputs":["new_stacks"],"Expression":{"m_raw":"input(0)"},"Result":{"VariableName":"stacks"}}}
+					]
+				}
+			},
+			{
+				"type":1,
+				"obj":{
+					"name":"MaxStacksExplode",
+					"id":1004,
+					"pos":[360,410],
+					"m_trueNodeID":1013,
+					"m_falseNodeID":-1,
+					"conditions":[{"type":3,"obj":{"key":"stacks","op":3,"value":4}}]
+				}
+			},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1005,
+					"pos":[710,410],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":1,"node_action_obj":{"m_track":1,"TrueDamage":true,"NoOnHit":true,"UseCustomDamage":true,"Damage":{"VariableName":"true_dmg"}}},
+						{"node_action_type":30,"node_action_obj":{"CustomTargetVar":{},"m_track":2,"EffectPrefab":"sc3d/effects/traits/violet/buff/vfx_trait_violet_buff_explosion | 28de9f14-1ea3-307c-fe2d-d5337b71fd88","CustomLinkToVar":{}}},
+						{"node_action_type":4,"node_action_obj":{"m_duration":100,"m_track":3,"BuffAsset":"logic/autochess/traits/violet/trait_violet_mark_buff_remove | f5fa09ea-42e5-7290-c20b-bd2bfa719c7d","BuffDuration":50,"CustomTargetVar":{}}}
+					]
+				}
+			},
+			{
+				"type":1,
+				"obj":{
+					"name":"stack 2",
+					"id":1006,
+					"pos":[390,90],
+					"m_trueNodeID":1009,
+					"m_falseNodeID":1007,
+					"conditions":[{"type":3,"obj":{"key":"cur_stacks","value":1}}]
+				}
+			},
+			{
+				"type":1,
+				"obj":{
+					"name":"stack 3",
+					"id":1007,
+					"pos":[390,190],
+					"m_trueNodeID":1010,
+					"m_falseNodeID":1008,
+					"conditions":[{"type":3,"obj":{"key":"cur_stacks","value":2}}]
+				}
+			},
+			{
+				"type":1,
+				"obj":{
+					"name":"stack 4",
+					"id":1008,
+					"pos":[390,300],
+					"m_trueNodeID":1011,
+					"m_falseNodeID":-1,
+					"conditions":[{"type":3,"obj":{"key":"cur_stacks","value":3}}]
+				}
+			},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1009,
+					"pos":[510,90],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":19,"node_action_obj":{"m_track":1,"BuffAsset":"logic/autochess/traits/violet/trait_violet_mark_fx_1_buff | f5fa09ea-aa31-2d82-aadb-238738ace949","FlagTyupe":-1}},
+						{"node_action_type":4,"node_action_obj":{"m_track":2,"BuffAsset":"logic/autochess/traits/violet/trait_violet_mark_fx_2_buff | f5fa09ea-360a-74b0-5629-1cc98e66e44a","BuffDuration":-1,"CustomTargetVar":{}}}
+					]
+				}
+			},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1010,
+					"pos":[510,190],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":19,"node_action_obj":{"m_track":1,"BuffAsset":"logic/autochess/traits/violet/trait_violet_mark_fx_2_buff | f5fa09ea-360a-74b0-5629-1cc98e66e44a","FlagTyupe":-1}},
+						{"node_action_type":4,"node_action_obj":{"m_track":2,"BuffAsset":"logic/autochess/traits/violet/trait_violet_mark_fx_3_buff | f5fa09ea-0fb8-7bcd-4fe9-3445ac300f79","BuffDuration":-1,"CustomTargetVar":{}}}
+					]
+				}
+			},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1011,
+					"pos":[510,300],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":19,"node_action_obj":{"m_track":1,"BuffAsset":"logic/autochess/traits/violet/trait_violet_mark_fx_3_buff | f5fa09ea-0fb8-7bcd-4fe9-3445ac300f79","FlagTyupe":-1}},
+						{"node_action_type":4,"node_action_obj":{"m_track":2,"BuffAsset":"logic/autochess/traits/violet/trait_violet_mark_fx_4_buff | f5fa09ea-99e0-6f6f-3900-51d5ba70a918","BuffDuration":-1,"CustomTargetVar":{}}}
+					]
+				}
+			},
+			{
+				"obj":{
+					"name":"SafelyRemoveAllEffectBuffs",
+					"id":1012,
+					"pos":[160,520],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":19,"node_action_obj":{"m_track":1,"BuffAsset":"logic/autochess/traits/violet/trait_violet_mark_fx_1_buff | f5fa09ea-aa31-2d82-aadb-238738ace949","FlagTyupe":-1}},
+						{"node_action_type":19,"node_action_obj":{"m_track":2,"BuffAsset":"logic/autochess/traits/violet/trait_violet_mark_fx_2_buff | f5fa09ea-360a-74b0-5629-1cc98e66e44a","FlagTyupe":-1}},
+						{"node_action_type":19,"node_action_obj":{"m_track":3,"BuffAsset":"logic/autochess/traits/violet/trait_violet_mark_fx_3_buff | f5fa09ea-0fb8-7bcd-4fe9-3445ac300f79","FlagTyupe":-1}},
+						{"node_action_type":19,"node_action_obj":{"m_track":4,"BuffAsset":"logic/autochess/traits/violet/trait_violet_mark_fx_4_buff | f5fa09ea-99e0-6f6f-3900-51d5ba70a918","FlagTyupe":-1}}
+					]
+				}
+			},
+			{
+				"obj":{
+					"name":"CalcDamage",
+					"id":1013,
+					"pos":[560,410],
+					"m_nextNodeID":1005,
+					"node_actions":[
+						{"node_action_type":6,"node_action_obj":{"m_track":1,"Expression":{"m_raw":"percent(attr_maxhp,10)"},"Result":{"VariableName":"true_dmg"}}}
+					]
+				}
+			},
+			{"type":15,"obj":{"name":"OnRemove","id":12000,"pos":[30,520],"m_nextNodeID":1012}},
+			{"type":16,"obj":{"name":"OnStackChanged","id":13000,"pos":[30,280],"m_nextNodeID":1002,"pvar":"new_stacks"}}
+		]
+	}
+}

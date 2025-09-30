@@ -1,0 +1,1 @@
+{"components":[{"_c":"AOE","AoeFlowRef":"logic/autochess/traits/royal/aoe/back_aoe_2_flow | d88fcdc1-5f71-7763-bfd6-80024d0a41d0","Range":"logic/autochess/ranges/horizontal_full | 39ddd5c6-cf79-2746-4fe0-36e0af0bef87","RefreshTargetInterval":200,"TargetFilter":"logic/autochess/filter/ally_all | 3508bc9a-b252-aef3-12c2-73ec29ccda32","TargetCount":-1}]}

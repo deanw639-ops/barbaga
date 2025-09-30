@@ -1,0 +1,44 @@
+{
+	"root":{
+		"uuid":"b21bc4db-684f-5ba3-f2b7-7f2329c6747f",
+		"comps":[
+			{"_t":"Canvas","code_class":"AutoChessDeckTraitIcon","size":{"x":30,"y":30},"pivot":{},"aspect_ratio_limit":{},"padding_horizontal":{},"padding_vertical":{}},
+			{"_t":"TimelineManager","timelines":[{"name":"trait_max_in","asset":"ui/autochess/ingame_hud_items/timelines/item_trait_icon_oncard_timeline_trait_max_in | ea16ff43-d9c8-f205-7982-4c240c44c871"},{"name":"state","asset":"ui/autochess/ingame_hud_items/timelines/item_trait_icon_oncard_timeline_state | ea16ff43-a343-7816-23cb-0ba69d5defc0"}]}
+		],
+		"children":[
+			{
+				"name":"icon",
+				"uuid":"cdbc9e6d-2e49-4902-7f5c-7625941b0a90",
+				"comps":[
+					{"_t":"MovieClip","resource_mc":"sc/ui_trait_icon/trait_icon_noble | 49e9c85e-2d73-4d03-bfe1-9906f58791f8"},
+					{
+						"_t":"Constraint",
+						"rules":[
+							{"_t":"EdgeAlignment"},
+							{"_t":"EdgeAlignment","edge":1,"anchor":1,"pivot":1},
+							{"_t":"EdgeAlignment","edge":2},
+							{"_t":"EdgeAlignment","edge":3,"anchor":1,"pivot":1}
+						]
+					}
+				]
+			},
+			{
+				"name":"vfx_hint",
+				"uuid":"1b326e50-62ab-cc1b-9335-a9a744d1fdb0",
+				"comps":[
+					{"_t":"MovieClip","resource_mc":"sc/ui_autochess_ingame/vfx_trait_hint_anim | 49e9c85e-dafe-482b-9b42-312d6d7df294","hidden":true},
+					{
+						"_t":"Constraint",
+						"rules":[
+							{"_t":"EdgeAlignment","offset":-8},
+							{"_t":"EdgeAlignment","edge":1,"anchor":1,"offset":8,"pivot":1},
+							{"_t":"EdgeAlignment","edge":2,"offset":-8},
+							{"_t":"EdgeAlignment","edge":3,"anchor":1,"offset":8,"pivot":1}
+						]
+					}
+				]
+			}
+		]
+	},
+	"version":2
+}

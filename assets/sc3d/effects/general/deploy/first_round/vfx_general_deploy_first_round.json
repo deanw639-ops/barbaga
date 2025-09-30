@@ -1,0 +1,57 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_aura",
+				"pos":[0,-30184037e-15,2.5],
+				"rot":[90,0,0],
+				"scl":[1,2,1],
+				"components":[
+					{"objectType":5001,"MinDeviceCap":2,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/general/deploy/first_round/materials/mat_general_deploy_first_round_aura | c0cd0c6d-e371-3b02-a39e-540117d7fa99"}]}
+				]
+			},
+			{
+				"name":"vfx_impact",
+				"pos":[0,0,0.7],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/general/deploy/first_round/particles/ps_general_deploy_first_round_impact | 21fb952f-54c7-bf24-9401-772cdf649a2c","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_spark",
+				"pos":[0,0,0.7],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/effects/general/deploy/first_round/particles/ps_general_deploy_first_round_spark | 21fb952f-a2cf-f39a-6220-9c21b2e12c4c","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_ring",
+				"pos":[0,0,0.7],
+				"rot":[0,0,0],
+				"scl":[1.3,1.3,2],
+				"components":[
+					{"objectType":5001,"MinDeviceCap":2,"ShadowVisible":true,"Model":"sc3d/effects/mesh/ring/sm_ring_cy_03 | ec79f249-9222-a45c-125e-c8941e08161a","Geometries":[{"Name":"sm_ring_cy_03","MaterialOverride":"sc3d/effects/general/deploy/first_round/materials/mat_general_deploy_first_round_ring | c0cd0c6d-75e5-fc44-b5fa-81d41c98842e"}]}
+				]
+			},
+			{
+				"name":"vfx_ring_add",
+				"pos":[0,0,0.7],
+				"rot":[0,0,0],
+				"scl":[1.3,1.3,2],
+				"components":[
+					{"objectType":5001,"MinDeviceCap":1,"ShadowVisible":true,"Model":"sc3d/effects/mesh/ring/sm_ring_cy_03 | ec79f249-9222-a45c-125e-c8941e08161a","Geometries":[{"Name":"sm_ring_cy_03","MaterialOverride":"sc3d/effects/general/deploy/first_round/materials/mat_general_deploy_first_round_ring_add | c0cd0c6d-ee90-27a1-2eec-a46eaa6d291a"}]}
+				]
+			}
+		],
+		"components":[
+			{"objectType":5005},
+			{"objectType":5014,"timelines":[{"name":"vfx_general_deploy_timeline","asset":"sc3d/effects/general/deploy/first_round/vfx_general_deploy_first_round_timeline | 0644802f-399b-2875-f905-1b1db3a7417f"}]},
+			{"objectType":5016,"TimelineName":"vfx_general_deploy_timeline"}
+		]
+	}
+}

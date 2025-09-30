@@ -1,0 +1,15 @@
+{
+	"description":"TID_SKILL_SET_1_VALKYRIE_DES",
+	"InheritedTarget":true,
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/valkyrie/ability/valkyrie_attack_flow | d88fcdc1-8a19-2cb7-8a9b-bb227d0c433f",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"Attributes":[{"Name":"addmgpercent","Value":[100,120,150,200]}],
+	"AttributeOverrides":[
+		{"Name":"damage","Value":[106],"LevelUpFactor":140},
+		{"Name":"speed","Value":[60]},
+		{"Name":"criticalrate","Value":[15]},
+		{"Name":"criticalvalue","Value":[50]}
+	],
+	"HitEffect":"sc3d/characters/valkyrie/effect/prefabs/vfx_valkyrie_def_super_hit | 28de9f14-fb39-64ce-5b94-0a569ca2aef3"
+}

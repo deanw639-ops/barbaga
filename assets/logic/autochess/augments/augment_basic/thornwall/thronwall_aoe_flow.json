@@ -1,0 +1,19 @@
+{
+	"r":{
+		"name":"thronwall_aoe_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[810,150],"m_nextNodeID":1001}},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1001,
+					"pos":[1140,160],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":4,"node_action_obj":{"m_track":1,"BuffAsset":"logic/autochess/augments/augment_basic/thornwall/thornwall_buff | f5fa09ea-bd6b-3be2-bd4b-1ae87890b69b","BuffDuration":-1,"TargetType":1,"CustomTargetVar":{}}}
+					]
+				}
+			}
+		]
+	}
+}

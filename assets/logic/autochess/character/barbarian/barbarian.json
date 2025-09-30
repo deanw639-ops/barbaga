@@ -1,0 +1,18 @@
+{
+	"components":[
+		{"_c":"Ability","AbilityBaseRef":"logic/autochess/character/barbarian/ability/barbarian_attack | 9c17865c-c11e-7f75-c10b-972609dafca1","AttackEffect":" | 5819723e-9940-0844-d9e1-7d7aa0f728e9"},
+		{"_c":"AutoChessMovement"},
+		{"_c":"Behavior","FSMData":"logic/autochess/fsm/shared/normal_character | d81930b5-4f30-e469-af4a-636df46a895f"},
+		{"_c":"Hitpoint"},
+		{"_c":"Transform"},
+		{"_c":"AutoChessUnit","Tid":"TID_AUTOCHESS_SET_1_BARBARIAN","Icon":"sc/ui_autochess_icons/ac_barbarian | 49e9c85e-8fcb-4bc6-931b-9967157ca32c","ElixirCost":2,"Traits":["logic/autochess/traits/clan/trait_clan | cac04ecf-b81f-ebd2-f8b7-d21665c82cb1","logic/autochess/traits/brawler/trait_brawler | cac04ecf-df94-f083-ffda-b93656cfbdaa"]},
+		{"_c":"Buff"},
+		{
+			"_c":"Attribute",
+			"AttributeSheet":"logic/autochess/battle_rule/autochess_unit_attributes | ca8ffa0e-668e-7a3b-2682-12f8d3ddf546",
+			"AttributeOverrides":[{"Name":"movespeed","Value":[3000]},{"Name":"curhp","Value":[700]},{"Name":"maxhp","Value":[700],"LevelUpFactor":200}]
+		},
+		{"_c":"CircleCollision","Radius":500},
+		{"_c":"Display","Prefab":"sc3d/characters/barbarian/chr_prefab_barbarian | 28de9f14-f467-ed3f-b4cf-c3f28aeb9a5b"}
+	]
+}

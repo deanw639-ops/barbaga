@@ -1,0 +1,48 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[-90,180,-180],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5001,
+						"ShadowVisible":true,
+						"Model":"sc3d/rulers/king/default/model/rul_king_rig | ec79f249-5cbf-fbfe-5cc3-787b0cc15f61",
+						"Geometries":[{"Name":"main","MaterialOverride":"sc3d/rulers/king/white/materials/mat_king_skin_white | c0cd0c6d-364f-a071-767a-4c0a51b7b8f0","GeomIndex":2},{"Name":"eyes","MaterialOverride":"sc3d/shared/eyes/basic/brown_eyes | c0cd0c6d-6c9a-a832-6c1a-96017aa7da17"}]
+					},
+					{"objectType":5003,"AsmAsset":"sc3d/rulers/king/white/animation/asm_king_white_collection | defe63bc-849e-39e2-e4d0-20ce4cf1a15a"}
+				]
+			},
+			{
+				"name":"camera",
+				"pos":[0,1.6500001,6.514351],
+				"rot":[-84.699615,-179.99995,179.99995],
+				"scl":[1,1,1],
+				"components":[{"objectType":5011,"Fov":37.7341,"Near":2,"Far":1000}]
+			},
+			{
+				"name":"light",
+				"pos":[0,0,0],
+				"rot":[-23.307735,-160.51775,130.627],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":5,
+						"MainLight":true,
+						"Color":{"r":135,"g":155,"b":157,"a":255},
+						"Ambient":{"r":124,"g":107,"b":120,"a":25}
+					}
+				]
+			}
+		]
+	}
+}

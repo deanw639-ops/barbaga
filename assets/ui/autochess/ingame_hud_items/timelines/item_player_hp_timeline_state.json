@@ -1,0 +1,33 @@
+{
+	"anims":{
+		"nodes":["hp/fg_grp/fg_blue","hp/fg_grp/fg_red"],
+		"data":[
+			{
+				"anims":[
+					{
+						"prop":"hidden",
+						"value":{
+							"_v":{
+								"timelineValue":{"keys":[{"e":0.5,"c":1},{"s":0.5,"e":0.5}]}
+							}
+						}
+					}
+				]
+			},
+			{
+				"anims":[
+					{
+						"prop":"hidden",
+						"value":{
+							"_v":{
+								"timelineValue":{"keys":[{"e":0.5},{"s":0.5,"e":0.5,"c":1}]}
+							}
+						}
+					}
+				]
+			}
+		]
+	},
+	"labels":[[0.5,"blue"],[0,"red"]],
+	"total_time":0.5
+}

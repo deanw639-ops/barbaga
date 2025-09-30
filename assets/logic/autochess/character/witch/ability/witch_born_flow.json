@@ -1,0 +1,19 @@
+{
+	"r":{
+		"name":"witch_born_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[140,250],"m_nextNodeID":1001}},
+			{
+				"obj":{
+					"name":"buff",
+					"id":1001,
+					"pos":[390,290],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":4,"node_action_obj":{"m_track":1,"BuffAsset":"logic/autochess/character/witch/buff/summon_override_buff | f5fa09ea-a2d7-ac68-e285-b24375f2f7d2","BuffDuration":-1,"CustomTargetVar":{}}}
+					]
+				}
+			}
+		]
+	}
+}

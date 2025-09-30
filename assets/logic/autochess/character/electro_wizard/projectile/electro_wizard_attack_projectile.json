@@ -1,0 +1,1 @@
+{"components":[{"_c":"Transform"},{"_c":"Projectile","ProjFlowRef":"logic/autochess/character/electro_wizard/projectile/electro_wizard_attack_projectile_flow | d88fcdc1-46d5-6d14-c626-86f5d67f84ae","MoveSpeed":1000,"ArcHeight":3},{"_c":"Display","Prefab":"sc3d/effects/test_bullet/ice_bullet | 28de9f14-2f73-f071-0f8f-8dbd7aefb8db"}]}

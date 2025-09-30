@@ -1,0 +1,33 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_ring.000",
+				"pos":[0,0,-0.065],
+				"rot":[0,0,0],
+				"scl":[0.7,0.7,0.7],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/knight/effect/particles/ps_knight_def_super_ring | 21fb952f-3c27-63bf-bc22-10d248f6b8b7","FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"Shield",
+				"pos":[0,0,0.85],
+				"rot":[0,0,0],
+				"scl":[2.25,2.25,2.25],
+				"components":[{"objectType":5008,"MovieClip":"sc/effects_autochess/knight_def_super_shield | 49e9c85e-3bed-4114-b7cf-83c853057ec1","Layer":1,"FollowScale":true,"Loop":true,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_backglow.000",
+				"pos":[0,0,-0.06],
+				"rot":[0,0,0],
+				"scl":[0.7,0.7,0.7],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/knight/effect/particles/ps_knight_def_super_backglow | 21fb952f-9120-b9fe-f18a-2e23d654db1c","FollowScale":true,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

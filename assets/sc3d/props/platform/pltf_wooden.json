@@ -1,0 +1,32 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"pltf_wooden",
+				"pos":[0,0,0.06],
+				"rot":[0,0,0],
+				"scl":[1.5,1.5,1.5],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/props/platform/model/pltf_wooden | ec79f249-88a2-7d9f-085e-43276bb68335"}]
+			},
+			{
+				"name":"Node",
+				"pos":[0,0,0],
+				"rot":[-72.4,0,173],
+				"scl":[1.2,1.2,1.2],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":4,
+						"Color":{"r":255,"g":255,"b":255,"a":255},
+						"Ambient":{"r":108,"g":77,"b":77,"a":25}
+					}
+				]
+			}
+		]
+	}
+}

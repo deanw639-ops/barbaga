@@ -1,0 +1,11 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[{"name":"vfx_atk","pos":[0,0,1],"rot":[0,0,0],"scl":[1,1,1]}],
+		"components":[{"objectType":5005}]
+	}
+}

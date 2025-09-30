@@ -1,0 +1,32 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.85,0.85,0.85],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/characters/electrogiant/model/chr_electrogiant_rig_lod1 | ec79f249-1efc-6436-1e4b-2eac72fbf479"},{"objectType":5003,"AsmAsset":"sc3d/characters/electrogiant/animation/asm_electrogiant | defe63bc-ad5c-73ad-0d61-3381f2354805"}]
+			},
+			{
+				"name":"Node",
+				"pos":[0,0,0],
+				"rot":[-55.6,0,-46.39999],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":3.5,
+						"Color":{"r":131,"g":114,"b":114,"a":255},
+						"Ambient":{"r":52,"g":37,"b":68,"a":25}
+					}
+				]
+			}
+		]
+	}
+}

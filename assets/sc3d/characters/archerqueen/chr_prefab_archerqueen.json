@@ -1,0 +1,32 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.85,0.85,0.85],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/characters/archerqueen/model/chr_archerqueen_rig_lod1 | ec79f249-713a-6b14-91ab-3ebc5d3939b5"},{"objectType":5003,"AsmAsset":"sc3d/characters/archerqueen/animation/asm_archerqueen | defe63bc-82df-b49f-a2c3-4e21718f0bb5"}]
+			},
+			{
+				"name":"Node",
+				"pos":[0,0,0],
+				"rot":[-58.399967,0,77.00001],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":2,
+						"Color":{"r":255,"g":255,"b":255,"a":255},
+						"Ambient":{"r":25,"g":25,"b":25,"a":25}
+					}
+				]
+			}
+		]
+	}
+}

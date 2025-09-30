@@ -1,0 +1,24 @@
+{
+	"components":[
+		{"_c":"Ability","AbilityBaseRef":"logic/autochess/character/test_character/test_ability | 9c17865c-a697-a7ff-46a8-ee3e0516597c","AttackEffect":" | 5819723e-9940-0844-d9e1-7d7aa0f728e9"},
+		{"_c":"AutoChessMovement"},
+		{"_c":"Behavior","FSMData":"logic/autochess/fsm/shared/normal_character | d81930b5-4f30-e469-af4a-636df46a895f"},
+		{"_c":"Hitpoint"},
+		{"_c":"Transform"},
+		{"_c":"AutoChessUnit","Traits":["logic/autochess/traits/clan/trait_clan | cac04ecf-b81f-ebd2-f8b7-d21665c82cb1","logic/autochess/traits/brawler/trait_brawler | cac04ecf-df94-f083-ffda-b93656cfbdaa"]},
+		{"_c":"Buff"},
+		{
+			"_c":"Attribute",
+			"AttributeSheet":"logic/autochess/battle_rule/autochess_unit_attributes | ca8ffa0e-668e-7a3b-2682-12f8d3ddf546",
+			"AttributeOverrides":[
+				{"Name":"movespeed","Value":[100]},
+				{"Name":"curhp","Value":[20]},
+				{"Name":"maxhp","Value":[20],"LevelUpFactor":240},
+				{"Name":"initenergy","Value":[10]},
+				{"Name":"maxenergy","Value":[100]}
+			]
+		},
+		{"_c":"CircleCollision","Radius":500},
+		{"_c":"Display","Prefab":"sc3d/characters/archer/chr_prefab_archer | 28de9f14-be08-2c57-fe19-f3c0e4881efa"}
+	]
+}

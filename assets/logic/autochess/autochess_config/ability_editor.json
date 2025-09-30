@@ -1,0 +1,13 @@
+{
+	"Location":"logic/autochess/locations/windyplains | 8faa98ec-c7cd-e18f-6794-0300f2565c21",
+	"BattleFSM":"logic/autochess/fsm/battle/abilityeditor_autochess_1v1 | 160c592c-0d70-3d38-0dff-7ce96df64445",
+	"StageFSM":"logic/autochess/fsm/stage/classic_test | fab14ac8-2d2f-3c7b-6d65-de14ca89c7ba",
+	"DraftPool":"logic/autochess/draft_pool/test_pool | 01e8a422-81e0-bac4-61f4-9f8a45cf26c1",
+	"Economy":"logic/autochess/economy/test_economy | 4ab3253e-cf46-bf13-8f95-15f80f99d9e4",
+	"BattleRule":"logic/autochess/battle_rule/battle_rule | 52aa467f-fe91-b2c3-9ef4-7b6bbc4dc950",
+	"AugmentPool":"logic/autochess/augments/debug_augment_pool | e1d0c3d3-6545-3694-8510-45ab1f04825c",
+	"AugmentConfig":"logic/autochess/augments/augment_config_v1 | 254104b0-13fb-2ea8-b378-6a57e5ca81eb",
+	"RulerConfig":"logic/autochess/ruler_config/test_ruler_config | 94af9caf-217b-77bb-4142-548e06980bf3",
+	"Bot":"logic/autochess/bot/bot | ddfd7928-9e86-2d10-3e36-8d2b6cbfc0b4",
+	"DispalyConfig":"logic/autochess/display/autochess_default_display | 4274fc87-5cda-a574-5c56-328879a00451"
+}

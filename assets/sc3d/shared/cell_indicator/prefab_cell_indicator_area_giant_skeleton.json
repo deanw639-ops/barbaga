@@ -1,0 +1,18 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"Sprite",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1.9,1.9,1.9],
+				"components":[{"objectType":5008,"MovieClip":"sc/ui_autochess_ingame_indicator/indicator_area_giant_skeleton | 49e9c85e-d97c-4f5d-befe-f6cf2fbbb4f2","Basis":1,"Loop":true,"Offset":[0,0,0]}]
+			}
+		]
+	}
+}

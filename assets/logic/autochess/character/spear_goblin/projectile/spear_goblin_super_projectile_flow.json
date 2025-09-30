@@ -1,0 +1,31 @@
+{
+	"r":{
+		"name":"spear_goblin_super_projectile_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[370,480],"m_nextNodeID":1002}},
+			{
+				"obj":{
+					"name":"dohurt",
+					"id":1002,
+					"pos":[840,540],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":1,"node_action_obj":{"m_duration":1000,"m_track":1,"Damage":{}}}
+					]
+				}
+			},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1003,
+					"pos":[740,850],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":17,"node_action_obj":{"m_duration":1000,"m_track":1,"HPAbsorbRawValue":{"VariableName":"dmg"}}}
+					]
+				}
+			},
+			{"type":2,"obj":{"name":"OnHitNode","id":2000,"pos":[380,780],"m_nextNodeID":1003,"pvar":"dmg"}}
+		]
+	}
+}

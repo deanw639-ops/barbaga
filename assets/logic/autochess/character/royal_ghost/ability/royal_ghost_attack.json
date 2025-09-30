@@ -1,0 +1,19 @@
+{
+	"Tags":["logic/autochess/ability_tag/invisible | b520a106-942c-31a1-9481-56be5c470706"],
+	"description":"TID_SKILL_SET_1_ROYAL_GHOST_DES",
+	"GrowthTitles":["TID_AUTOCHESS_SKILL_ATTR_INVISIBLE_TITLE"],
+	"GrowthAttrNames":["invisible"],
+	"InheritedTarget":true,
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/royal_ghost/ability/royal_ghost_attack_flow | d88fcdc1-b05f-ec5d-b060-63e5fe1b7de6",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"Attributes":[{"Name":"invisible","Value":[1500,2000,2500,3500],"Unit":1}],
+	"AttributeOverrides":[
+		{"Name":"damage","Value":[112],"LevelUpFactor":140},
+		{"Name":"criticalrate","Value":[15]},
+		{"Name":"criticalvalue","Value":[50]},
+		{"Name":"speed","Value":[100]}
+	],
+	"AttackEffect":"sc3d/characters/royalghost/effect/prefabs/vfx_royalghost_def_super | 28de9f14-0ab7-764e-ea7c-85f31f30cc8c",
+	"HitEffect":"sc3d/characters/royalghost/effect/prefabs/vfx_royalghost_def_super_hit | 28de9f14-61e5-2248-c138-cb22638c4b90"
+}

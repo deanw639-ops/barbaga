@@ -1,0 +1,39 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/characters/archerqueen/model/pjt_archerqueen_rig | ec79f249-e2f4-6d65-0274-9532aed54d55"}]
+			},
+			{
+				"name":"Node",
+				"pos":[0,0,0],
+				"rot":[-84.8,0,0],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":2,
+						"Color":{"r":255,"g":255,"b":255,"a":255},
+						"Ambient":{"r":25,"g":25,"b":25,"a":25}
+					}
+				]
+			},
+			{
+				"name":"vfx_pjt",
+				"pos":[0,0,0],
+				"rot":[0,0,-90],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/archerqueen/effect/particles/ps_archerqueen_def_atk_projectile_trail | 21fb952f-041d-2b81-64af-e1962b001f57","Layer":1,"Basis":2,"SimulationSpace":1,"Offset":[0,0,0]}]
+			}
+		]
+	}
+}

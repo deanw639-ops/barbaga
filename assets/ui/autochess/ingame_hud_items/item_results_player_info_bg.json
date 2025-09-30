@@ -1,0 +1,44 @@
+{
+	"root":{
+		"uuid":"697da484-589a-948a-6f82-5e71531b98d3",
+		"comps":[
+			{"_t":"Canvas","size":{"x":200,"y":100},"pivot":{},"aspect_ratio_limit":{},"padding_horizontal":{},"padding_vertical":{}},
+			{"_t":"TimelineManager","timelines":[{"name":"state","asset":"ui/autochess/ingame_hud_items/timelines/item_results_player_info_bg_timeline_state | ea16ff43-6996-27ac-09d5-2b688faf6abd"}]}
+		],
+		"children":[
+			{
+				"name":"bg_list",
+				"uuid":"9c17478c-ca27-ca65-c037-94687fea92d4",
+				"comps":[
+					{"_t":"MovieClip","resource_mc":"sc/ui_autochess_ingame/bg_list | 49e9c85e-0227-4831-869d-6321d06c6c3e"},
+					{
+						"_t":"Constraint",
+						"rules":[
+							{"_t":"EdgeAlignment"},
+							{"_t":"EdgeAlignment","edge":1,"anchor":1,"pivot":1},
+							{"_t":"EdgeAlignment","edge":2},
+							{"_t":"EdgeAlignment","edge":3,"anchor":1,"pivot":1}
+						]
+					}
+				]
+			},
+			{
+				"name":"bg_list_self",
+				"uuid":"93ee7acc-2905-9ffc-2fac-24a1e8781f14",
+				"comps":[
+					{"_t":"MovieClip","resource_mc":"sc/ui_autochess_ingame/bg_list_self | 49e9c85e-09e3-4028-8e1c-f4bac1df035e","hidden":true},
+					{
+						"_t":"Constraint",
+						"rules":[
+							{"_t":"EdgeAlignment"},
+							{"_t":"EdgeAlignment","edge":1,"anchor":1,"pivot":1},
+							{"_t":"EdgeAlignment","edge":2},
+							{"_t":"EdgeAlignment","edge":3,"anchor":1,"pivot":1}
+						]
+					}
+				]
+			}
+		]
+	},
+	"version":2
+}

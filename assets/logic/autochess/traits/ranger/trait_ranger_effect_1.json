@@ -1,0 +1,34 @@
+{
+	"r":{
+		"name":"trait_ranger_effect_1",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[130,560],"m_nextNodeID":-1}},
+			{
+				"type":1,
+				"obj":{
+					"name":"ConditionNode",
+					"id":1001,
+					"pos":[570,620],
+					"m_trueNodeID":1002,
+					"m_falseNodeID":-1,
+					"conditions":[
+						{"type":4,"obj":{"TraitReq":"logic/autochess/traits/ranger/trait_ranger | cac04ecf-9058-ad17-9083-3fbc32620c00","CustomTargetVar":{}}},
+						{"type":3,"obj":{"key":"slot"}}
+					]
+				}
+			},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1002,
+					"pos":[900,630],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":4,"node_action_obj":{"m_track":1,"BuffAsset":"logic/autochess/traits/ranger/trait_ranger_buff_1 | f5fa09ea-5b75-e485-bb63-daa7d04b230b","BuffDuration":-1,"CustomTargetVar":{}}}
+					]
+				}
+			},
+			{"type":12,"obj":{"name":"OnAbilityUsed","id":10000,"pos":[300,620],"m_nextNodeID":1001,"pvar":"slot"}}
+		]
+	}
+}

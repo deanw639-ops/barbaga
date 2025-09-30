@@ -1,0 +1,7 @@
+{
+	"NameTID":"TID_AUGMENT_RARE_STAR_TITLE",
+	"DescTID":"TID_AUGMENT_RARE_STAR_DES",
+	"Icon":"sc/ui_autochess_icons/augment_icon_rare_star | 49e9c85e-80ff-4871-a3a7-c8406ed1bfaa",
+	"Weight":10,
+	"Rules":[{"RuleType":2,"FlowAsset":"logic/autochess/augments/augment_basic/rare_star/augment_rare_star_flow | 7c56ba3f-8424-7b8d-24ba-2e605e9405d2"},{"AttributeName":"StartUnitCount","AttributeValue":{}}]
+}

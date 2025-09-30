@@ -1,0 +1,271 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"sun.000",
+				"pos":[0,0,0],
+				"rot":[-70.399994,0,-66.39997],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":4.25766,
+						"MainLight":true,
+						"Color":{"r":194,"g":194,"b":194},
+						"Ambient":{"r":126,"g":126,"b":126}
+					}
+				]
+			},
+			{
+				"name":"skeleton",
+				"pos":[6.2236733,-12.407917,0],
+				"rot":[0,0,-179.99997],
+				"scl":[1,1,1],
+				"components":[{"objectType":5006,"Prefab":"sc3d/characters/skeleton/chr_prefab_skeleton | 28de9f14-15a0-ffe4-15d4-5f9a3c72ffe9"}]
+			},
+			{
+				"name":"valkyrie",
+				"pos":[-9.4560995,-3.877759,0],
+				"rot":[0,0,-179.99997],
+				"scl":[1,1,1],
+				"components":[{"objectType":5006,"Prefab":"sc3d/characters/valkyrie/chr_prefab_valkyrie | 28de9f14-840a-e8e5-24c6-a03f66766226"}]
+			},
+			{
+				"name":"archer",
+				"pos":[-7.311865,-7.5476103,0],
+				"rot":[0,0,-179.99997],
+				"scl":[1,1,1],
+				"components":[{"objectType":5006,"Prefab":"sc3d/characters/archer/chr_prefab_archer | 28de9f14-be08-2c57-fe19-f3c0e4881efa"}]
+			},
+			{
+				"name":"barbarian",
+				"pos":[-7.7797937,-3.9715915,0],
+				"rot":[0,0,-179.99997],
+				"scl":[1,1,1],
+				"components":[{"objectType":5006,"Prefab":"sc3d/characters/barbarian/chr_prefab_barbarian | 28de9f14-f467-ed3f-b4cf-c3f28aeb9a5b"}]
+			},
+			{
+				"name":"bomber",
+				"pos":[1.2281172,4.304883,0],
+				"rot":[0,0,-179.99997],
+				"scl":[1,1,1],
+				"components":[{"objectType":5006,"Prefab":"sc3d/characters/bomber/chr_prefab_bomber | 28de9f14-57e2-f364-f7bd-49487c598772"}]
+			},
+			{
+				"name":"goblin",
+				"pos":[3.2849915,4.255559,0],
+				"rot":[0,0,-179.99997],
+				"scl":[1,1,1],
+				"components":[{"objectType":5006,"Prefab":"sc3d/characters/daggergoblin/chr_prefab_daggergoblin | 28de9f14-1735-6573-b78b-f334f3bef570"}]
+			},
+			{
+				"name":"electrowizard",
+				"pos":[-2.2567358,-12.446702,0],
+				"rot":[0,0,-179.99997],
+				"scl":[1,1,1],
+				"components":[{"objectType":5006,"Prefab":"sc3d/characters/electrowizard/chr_prefab_electrowizard | 28de9f14-f82e-66b2-3883-e467aef5269d"}]
+			},
+			{
+				"name":"goblincage",
+				"pos":[1.3279909,-7.6395264,0],
+				"rot":[0,0,-179.99997],
+				"scl":[1,1,1],
+				"components":[{"objectType":5006,"Prefab":"sc3d/characters/goblincage/chr_prefab_goblincage | 28de9f14-5001-abfd-d0ef-3400092ec300"}]
+			},
+			{
+				"name":"goblinmachine",
+				"pos":[6.771726,4.113167,0],
+				"rot":[0,0,-179.99997],
+				"scl":[1,1,1],
+				"components":[{"objectType":5006,"Prefab":"sc3d/characters/goblinmachine/chr_prefab_goblinmachine | 28de9f14-80a3-a295-a0a5-df1fb3346889"}]
+			},
+			{
+				"name":"goldenknight",
+				"pos":[-11.840836,-4.2948914,0],
+				"rot":[0,0,-179.99997],
+				"scl":[1,1,1],
+				"components":[{"objectType":5006,"Prefab":"sc3d/characters/goldenknight/chr_prefab_goldenknight | 28de9f14-68d5-76e5-c852-36be7d801aea"}]
+			},
+			{
+				"name":"megaknight",
+				"pos":[1.5059996,-4.5124598,0],
+				"rot":[0,0,-179.99997],
+				"scl":[1,1,1],
+				"components":[{"objectType":5006,"Prefab":"sc3d/characters/megaknight/chr_prefab_megaknight | 28de9f14-db00-aa26-9bac-57c713f7de43"}]
+			},
+			{
+				"name":"musketeer",
+				"pos":[-1.0062444,-4.1709146,0],
+				"rot":[0,0,-179.99997],
+				"scl":[1,1,1],
+				"components":[{"objectType":5006,"Prefab":"sc3d/characters/musketeer/chr_prefab_musketeer | 28de9f14-8846-b207-68ac-f1be21e623ad"}]
+			},
+			{
+				"name":"princess",
+				"pos":[-2.7348468,-4.2719355,0],
+				"rot":[0,0,-179.99997],
+				"scl":[1,1,1],
+				"components":[{"objectType":5006,"Prefab":"sc3d/characters/princess/chr_prefab_princess | 28de9f14-c0fa-eabc-e087-8b3753c9b564"}]
+			},
+			{
+				"name":"royalghost",
+				"pos":[-3.0988128,4.70364,0],
+				"rot":[0,0,-179.99997],
+				"scl":[1,1,1],
+				"components":[{"objectType":5006,"Prefab":"sc3d/characters/royalghost/chr_prefab_royalghost | 28de9f14-0080-3730-00bd-262d9bd7bfdc"}]
+			},
+			{
+				"name":"speargoblin",
+				"pos":[-5.824941,-7.4189644,0],
+				"rot":[0,0,-179.99997],
+				"scl":[1,1,1],
+				"components":[{"objectType":5006,"Prefab":"sc3d/characters/speargoblin/chr_prefab_speargoblin | 28de9f14-08a9-3cdd-a8ab-05f45edd6018"}]
+			},
+			{
+				"name":"wizard",
+				"pos":[4.000292,-7.721813,0],
+				"rot":[0,0,-179.99997],
+				"scl":[1,1,1],
+				"components":[{"objectType":5006,"Prefab":"sc3d/characters/wizard/chr_prefab_wizard | 28de9f14-5939-39de-f93e-994619a2415c"}]
+			},
+			{
+				"name":"knight",
+				"pos":[12.108184,-4.6217985,0],
+				"rot":[0,0,-179.99997],
+				"scl":[1,1,1],
+				"components":[{"objectType":5006,"Prefab":"sc3d/characters/knight/chr_prefab_knight | 28de9f14-7f2a-2ac6-7f19-1e7bffe9f69c"}]
+			},
+			{
+				"name":"executioner",
+				"pos":[-9.089532,-7.192047,0],
+				"rot":[0,0,-179.99997],
+				"scl":[1,1,1],
+				"components":[{"objectType":5006,"Prefab":"sc3d/characters/executioner/chr_prefab_executioner | 28de9f14-b9ac-313a-398a-4e6a32fef646"}]
+			},
+			{
+				"name":"electrogiant",
+				"pos":[-1.6402231,-7.148351,0],
+				"rot":[0,0,-179.99997],
+				"scl":[1,1,1],
+				"components":[{"objectType":5006,"Prefab":"sc3d/characters/electrogiant/chr_prefab_electrogiant | 28de9f14-c6e9-7bd4-c6a5-6754993ad5dc"}]
+			},
+			{
+				"name":"witch",
+				"pos":[4.752837,-12.407778,0],
+				"rot":[0,0,-179.99997],
+				"scl":[1,1,1],
+				"components":[{"objectType":5006,"Prefab":"sc3d/characters/witch/chr_prefab_witch | 28de9f14-12aa-e8f2-b257-bd94e9215947"}]
+			},
+			{
+				"name":"bandit",
+				"pos":[6.0356255,-7.7221045,69618225e-12],
+				"rot":[0,0,-179.99997],
+				"scl":[1,1,1],
+				"components":[{"objectType":5006,"Prefab":"sc3d/characters/bandit/chr_prefab_bandit | 28de9f14-5bcf-e6db-9b3c-7a2bb2c276b7"}]
+			},
+			{
+				"name":"dartgoblin",
+				"pos":[-0.9681504,4.664734,0],
+				"rot":[0,0,-179.99997],
+				"scl":[1,1,1],
+				"components":[{"objectType":5006,"Prefab":"sc3d/characters/dartgoblin/chr_prefab_dartgoblin | 28de9f14-95c2-2beb-b5d3-c9ce63ec325e"}]
+			},
+			{
+				"name":"giantskeleton",
+				"pos":[4.1492457,-4.009326,0],
+				"rot":[0,0,-179.99997],
+				"scl":[1,1,1],
+				"components":[{"objectType":5006,"Prefab":"sc3d/characters/giantskeleton/chr_prefab_giantskeleton | 28de9f14-3bfb-b963-5b59-803543479ee2"}]
+			},
+			{
+				"name":"icewizard",
+				"pos":[2.3441324,-12.667189,-35858154e-11],
+				"rot":[0,0,-179.99997],
+				"scl":[1,1,1],
+				"components":[{"objectType":5006,"Prefab":"sc3d/characters/icewizard/chr_prefab_icewizard | 28de9f14-59f7-aedc-9954-267c2f5c50ae"}]
+			},
+			{
+				"name":"archerqueen",
+				"pos":[-8.0344715,-12.560226,0],
+				"rot":[0,0,-179.99997],
+				"scl":[1,1,1],
+				"components":[{"objectType":5006,"Prefab":"sc3d/characters/archerqueen/chr_prefab_archerqueen | 28de9f14-500f-7ab7-10a4-ee3d75a3089e"}]
+			},
+			{
+				"name":"ground",
+				"pos":[31.058348,-2.8780663,0.0045981426],
+				"rot":[0,0,0],
+				"scl":[2,2,2],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":" | ec79f249-9132-d391-f199-bb8058d7b3a0"}]
+			},
+			{
+				"name":"ground.000",
+				"pos":[69.36825,0,0],
+				"rot":[0,0,0],
+				"scl":[2.5,2.5,0.9],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":" | ec79f249-9132-d391-f199-bb8058d7b3a0"}]
+			},
+			{
+				"name":"cage",
+				"pos":[0,0,0],
+				"rot":[0,0,-179.99997],
+				"scl":[1,1,1],
+				"components":[{"objectType":5006,"Prefab":"sc3d/characters/goblincage/buff_cage | 28de9f14-c7c6-3ba9-c733-fb3d8d0c71e4"}]
+			},
+			{
+				"name":"skeletonking",
+				"pos":[-3.9469876,-7.3080573,0],
+				"rot":[0,0,-179.99997],
+				"scl":[1,1,1],
+				"components":[{"objectType":5006,"Prefab":"sc3d/characters/skeletonking/chr_prefab_skeletonking | 28de9f14-6458-211c-64a2-eb0a50dc94b9"}]
+			},
+			{
+				"name":"GoblinQueen",
+				"pos":[-6.0120783,0,0],
+				"rot":[0,0,-179.99997],
+				"scl":[1,1,1],
+				"components":[{"objectType":5006,"Prefab":"sc3d/rulers/goblinqueen/rul_prefab_goblinqueen | 28de9f14-d957-fe5b-79cb-4145031672b5"}]
+			},
+			{
+				"name":"King",
+				"pos":[-8.904064,0.10033989,-0.098223686],
+				"rot":[0,0,-179.99997],
+				"scl":[1,1,1],
+				"components":[{"objectType":5006,"Prefab":"sc3d/rulers/king/default/chr_prefab_king_collection | 28de9f14-8f68-7b31-2f4b-a06b4992edfe"}]
+			},
+			{
+				"name":"Node",
+				"pos":[3.7017493,-5951762e-13,0],
+				"rot":[0,0,-179.99997],
+				"scl":[1,1,1],
+				"components":[{"objectType":5006,"Prefab":"sc3d/characters/dummy/chr_prefab_dummy | 28de9f14-08fb-3d45-88ee-2e67874a1404"}]
+			},
+			{
+				"name":"Node.000",
+				"pos":[-3.393393,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5006,"Prefab":"sc3d/characters/pekka/chr_prefab_pekka | 28de9f14-e98b-f482-e9db-b9f3088da790"}]
+			},
+			{
+				"name":"Node.001",
+				"pos":[0,-27.601425,-5.6899934],
+				"rot":[0,0,0],
+				"scl":[8.448754,1,1],
+				"components":[{"objectType":5008,"MovieClip":"sc/level_champion_arena/champion_base_01 | 49e9c85e-c61b-472b-92d9-621e25d733a7","Loop":true,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"2d_exe",
+				"pos":[0.068933636,-10.082827,0],
+				"rot":[0,0,0],
+				"scl":[3.0370245,1,1],
+				"components":[{"objectType":5008,"MovieClip":"sc/chr_executioner_evolution/executioner_evo_run1_9 | 49e9c85e-f03d-401a-b699-6fb17ef15a0c","Layer":1,"Loop":true,"Offset":[0,0,0]}]
+			}
+		]
+	}
+}

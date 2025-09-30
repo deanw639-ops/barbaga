@@ -1,0 +1,11 @@
+{
+	"description":"TID_SUPER_SET_1_EXECUTIONER_DES",
+	"GrowthTitles":["TID_AUTOCHESS_SUPER_ATTR_ABILITYDMG_TITLE"],
+	"GrowthAttrNames":["damage"],
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/executioner/ability/executioner_super_flow | d88fcdc1-67cc-ec21-4796-5d7313b42e54",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"AttributeOverrides":[{"Name":"damage","Value":[400,500,800,1200]},{"Name":"range","Value":[8]},{"Name":"energycost","Value":[75]}],
+	"HitEffect":"sc3d/characters/executioner/effect/prefabs/vfx_executioner_def_super_hit | 28de9f14-3f60-f4b9-bf72-90350b84ea3a",
+	"TargetAlgorithm":1
+}

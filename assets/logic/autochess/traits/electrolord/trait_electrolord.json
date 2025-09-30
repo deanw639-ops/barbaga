@@ -1,0 +1,6 @@
+{
+	"TID":"TID_TRAIT_ELECTROLORD",
+	"DescTID":"TID_TRAIT_ELECTROLORD_DES",
+	"Icon":"sc/ui_trait_icon/trait_icon_electrolord | 49e9c85e-3072-452c-813a-cb2c55886637",
+	"Tiers":[{"DescTid":"TID_TRAIT_ELECTROLORD_DES_A","MinUnits":2,"PlayerEffects":["logic/autochess/traits/electrolord/trait_electrolord_player_effect_1 | 7c56ba3f-f9c9-7fc9-d936-c022abe8898c"],"ActivationVfx":"sc3d/effects/traits/electrolord/activation/vfx_trait_electrolord_active | 28de9f14-a0d0-bf79-a09c-3584bc63c65e"}]
+}

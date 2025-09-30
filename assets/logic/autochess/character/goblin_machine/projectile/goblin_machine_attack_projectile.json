@@ -1,0 +1,17 @@
+{
+	"components":[
+		{"_c":"Transform"},
+		{
+			"_c":"Projectile",
+			"ProjType":6,
+			"ProjFlowRef":"logic/autochess/character/goblin_machine/projectile/goblin_machine_attack_projectile_flow | d88fcdc1-980c-e273-b801-918e68c48ce0",
+			"MoveSpeed":200,
+			"MoveDuration":1000,
+			"Radius":100,
+			"Gravity":400,
+			"ArcHeight":8000,
+			"MaxRange":-1
+		},
+		{"_c":"Display","Prefab":"sc3d/characters/goblinmachine/pjt_prefab_goblinmachine | 28de9f14-a0f2-303e-2024-b86c4b50708f"}
+	]
+}

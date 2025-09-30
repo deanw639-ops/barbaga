@@ -1,0 +1,6 @@
+{
+	"TID":"TID_TRAIT_CLAN",
+	"DescTID":"TID_TRAIT_CLAN_DES",
+	"Icon":"sc/ui_trait_icon/trait_icon_clan | 49e9c85e-8fc4-43b2-ba03-4001909fae27",
+	"Tiers":[{"DescTid":"TID_TRAIT_CLAN_DES_A","MinUnits":2,"UnitEffects":["logic/autochess/traits/clan/trait_clan_effect_1 | d88fcdc1-7284-a5cd-b222-92e6be5a2459"],"ActivationVfx":"sc3d/effects/traits/clan/activation/vfx_trait_clan_active | 28de9f14-0d1a-7b2c-ed68-3ea9a6d4f2fb"},{"DescTid":"TID_TRAIT_CLAN_DES_B","MinUnits":4,"UnitEffects":["logic/autochess/traits/clan/trait_clan_effect_2 | d88fcdc1-3f0f-f606-bf5b-26cca7d21f4c"],"ActivationVfx":"sc3d/effects/traits/clan/activation/vfx_trait_clan_active | 28de9f14-0d1a-7b2c-ed68-3ea9a6d4f2fb"}]
+}

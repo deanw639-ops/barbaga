@@ -1,0 +1,53 @@
+{
+	"r":{
+		"name":"archer_queen_halfhp_buff_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[340,400],"m_nextNodeID":1002}},
+			{
+				"type":1,
+				"obj":{
+					"name":"Condition",
+					"id":1001,
+					"pos":[810,410],
+					"m_trueNodeID":1006,
+					"m_falseNodeID":1004,
+					"conditions":[{"type":3,"obj":{"key":"hpvshalfmax","op":4}}]
+				}
+			},
+			{
+				"obj":{
+					"name":"math",
+					"id":1002,
+					"pos":[650,410],
+					"m_nextNodeID":1001,
+					"node_actions":[
+						{"node_action_type":6,"node_action_obj":{"m_track":1,"Expression":{"m_raw":"attr_all_curhp-attr_all_maxhp/2"},"Result":{"VariableName":"hpvshalfmax"}}}
+					]
+				}
+			},
+			{
+				"obj":{
+					"name":"buff",
+					"id":1003,
+					"pos":[1270,400],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":4,"node_action_obj":{"m_duration":1000,"m_track":1,"BuffAsset":"logic/autochess/character/archer_queen/buff/archer_queen_invisible_buff | f5fa09ea-5501-2744-75c6-1e752edd249a","BuffDuration":2500,"CustomTargetVar":{}}},
+						{"node_action_type":4,"node_action_obj":{"m_duration":1000,"m_track":2,"BuffAsset":"logic/autochess/character/archer_queen/buff/archer_queen_dmg_buff | f5fa09ea-2071-222f-0015-2eeff90fc0cb","BuffDuration":2500,"CustomTargetVar":{}}}
+					]
+				}
+			},
+			{"obj":{"name":"delay","id":1004,"pos":[750,570],"m_duration":50,"m_nextNodeID":1002}},
+			{
+				"obj":{
+					"name":"delay",
+					"id":1006,
+					"pos":[1060,400],
+					"m_duration":800,
+					"m_nextNodeID":1003,
+					"node_actions":[{"node_action_type":2,"node_action_obj":{"m_duration":800,"m_track":1,"AnimName":"Skill"}}]
+				}
+			}
+		]
+	}
+}

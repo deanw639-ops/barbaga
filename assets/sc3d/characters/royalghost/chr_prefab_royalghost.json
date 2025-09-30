@@ -1,0 +1,32 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.85,0.85,0.85],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/characters/royalghost/model/chr_royalghost_rig_lod1 | ec79f249-4ba5-b13d-ab43-b78320ae9533"},{"objectType":5003,"AsmAsset":"sc3d/characters/royalghost/animation/asm_royalghost | defe63bc-0ae2-7e8c-4a5f-1f14a88de34d"}]
+			},
+			{
+				"name":"Node",
+				"pos":[0,0,0],
+				"rot":[-69.80002,0,-35.800003],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":2.5,
+						"Color":{"r":147,"g":147,"b":147,"a":255},
+						"Ambient":{"r":44,"g":93,"b":75,"a":25}
+					}
+				]
+			}
+		]
+	}
+}

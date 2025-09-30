@@ -1,0 +1,56 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"AttackWaveup",
+			"Animation":"sc3d/characters/barbarian/animations/chr_barbarian_attack01 | ec79f249-c199-23c5-a14a-b6d8f792f471",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":0,
+			"EndFrame":16,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_barbarian/unit_merge_tactics_barbarian_atk_cast | 0e32651a-e39e-20d4-c3d6-4f30c23c7ded"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"AttackWavedown",
+			"Animation":"sc3d/characters/barbarian/animations/chr_barbarian_attack01 | ec79f249-c199-23c5-a14a-b6d8f792f471",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":17,
+			"EndFrame":42,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_barbarian/unit_merge_tactics_barbarian_atk_hit | 0e32651a-d115-2dba-5102-6e25387028e1"}]
+		},
+		{"Type":"AnimClip","Name":"SkillWaveup","Animation":"sc3d/characters/barbarian/animations/chr_barbarian_attack02 | ec79f249-4712-6bf9-87c3-2923dd114af5","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":18},
+		{"Type":"AnimClip","Name":"SkillWavedown","Animation":"sc3d/characters/barbarian/animations/chr_barbarian_attack02 | ec79f249-4712-6bf9-87c3-2923dd114af5","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":19,"EndFrame":42},
+		{"Type":"AnimClip","Name":"Skill","Animation":"sc3d/characters/barbarian/animations/chr_barbarian_skill | ec79f249-3fe4-b518-1f61-ecc94d979489","BaseSpeed":0.8,"TransInTime":0.2,"TransOutTime":0.2},
+		{"Type":"AnimClip","Name":"BasicIdle","Animation":"sc3d/characters/barbarian/animations/chr_barbarian_basic_idle | ec79f249-18d8-ed9b-9871-ea2631b27aa8","TransInTime":0.2,"TransOutTime":0.2},
+		{"Type":"AnimClip","Name":"IdleBreak","Animation":"sc3d/characters/barbarian/animations/chr_barbarian_idle_break | ec79f249-955d-f61e-95c6-1146a9aac6c6","TransInTime":0.1,"TransOutTime":0.1},
+		{"Type":"AnimClip","Name":"Walk","Loop":true,"Animation":"sc3d/characters/barbarian/animations/chr_barbarian_run | ec79f249-8085-a5b0-6009-b4ceed0e9306","BaseSpeed":1.5,"TransInTime":0.2,"TransOutTime":1},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop",
+			"Animation":"sc3d/characters/barbarian/animations/chr_barbarian_drop | ec79f249-d64c-ff07-16d8-62f40ad639ce",
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/buy/vfx_general_buy | 28de9f14-8f86-6fe5-4f32-c48bf8deb2d8","NotLooped":true},{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_barbarian/unit_merge_tactics_barbarian_drop | 0e32651a-be6d-e0ab-de7e-5d61d7279e43"}]
+		},
+		{"Type":"AnimClip","Name":"Run","Loop":true,"Animation":"sc3d/characters/barbarian/animations/chr_barbarian_run | ec79f249-8085-a5b0-6009-b4ceed0e9306","BaseSpeed":1.5},
+		{"Type":"AnimClip","Name":"Victory","Loop":true,"Animation":"sc3d/characters/barbarian/animations/chr_barbarian_victory | ec79f249-dd45-72c2-bd71-7993f5cf13fa","Events":[{"Event":"Effect","Effect":"sc3d/effects/general/victory/vfx_general_victory | 28de9f14-4b74-b619-0b3e-9c56a51ba46d","NotLooped":true}]},
+		{"Type":"AnimClip","Name":"DizzyStart","Animation":"sc3d/characters/barbarian/animations/chr_barbarian_dizzy | ec79f249-b8cc-7321-589f-1e0dfd61bf80","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":10},
+		{"Type":"Random","Name":"Prepare","Loop":true,"SubStates":["Idle","Idle","Idle","IdleBreak","Idle","Idle","Idle"]},
+		{"Type":"Random","Name":"Idle","Loop":true,"SubStates":["BasicIdle"]},
+		{
+			"Type":"AnimClip",
+			"Name":"DizzyLoop",
+			"Loop":true,
+			"Animation":"sc3d/characters/barbarian/animations/chr_barbarian_dizzy | ec79f249-b8cc-7321-589f-1e0dfd61bf80",
+			"BaseSpeed":0.8,
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":10,
+			"EndFrame":30
+		},
+		{"Type":"AnimClip","Name":"InAir","Loop":true,"Animation":"sc3d/characters/barbarian/animations/chr_barbarian_drop | ec79f249-d64c-ff07-16d8-62f40ad639ce","StartFrame":0,"EndFrame":0},
+		{"Type":"Sequence","Name":"Attack","SubStates":["AttackWaveup","AttackWavedown"]},
+		{"Type":"Sequence","Name":"Dizzy","SubStates":["DizzyStart","DizzyLoop"]}
+	],
+	"DefaultState":"Prepare"
+}

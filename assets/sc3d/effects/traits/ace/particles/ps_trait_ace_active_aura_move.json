@@ -1,0 +1,22 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"lifetime":1,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"c":1}]}
+		]
+	},
+	"render":{
+		"globalScale":0.1,
+		"scale":0.105,
+		"color":[1,1,1],
+		"alpha":1,
+		"gradient":[{"a":1},{"offset":1,"r":1,"g":1,"b":1,"a":1}],
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/vfx_autochess/vmc_trait_ace_acitve_aura_move_01 | 49e9c85e-a8fc-440d-b760-d9a122f04ea8","sc/vfx_autochess/vmc_trait_ace_acitve_aura_move_02 | 49e9c85e-c614-46d0-87fd-283664603038","sc/vfx_autochess/vmc_trait_ace_acitve_aura_move_03 | 49e9c85e-e3fe-4b4b-ab8a-c02d27c1d797","sc/vfx_autochess/vmc_trait_ace_acitve_aura_move_04 | 49e9c85e-019b-4501-948d-8eeebbf4a2be"]
+}

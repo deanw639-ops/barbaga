@@ -1,0 +1,22 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_fuse_01",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[
+					{"objectType":5012,"BoneName":"fx"},
+					{"objectType":5004,"Particle":"sc3d/characters/bomber/effect/particle/ps_bomber_def_atk_projectile_fuse | 21fb952f-3077-e078-b023-4c3b992e04e4","Layer":1,"BlendMode":4,"SimulationSpace":1,"Offset":[0,0,0]}
+				]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

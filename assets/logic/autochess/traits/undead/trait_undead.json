@@ -1,0 +1,6 @@
+{
+	"TID":"TID_TRAIT_UNDEAD",
+	"DescTID":"TID_TRAIT_UNDEAD_DES",
+	"Icon":"sc/ui_trait_icon/trait_icon_undead | 49e9c85e-f2db-4779-9b71-891bf6db0589",
+	"Tiers":[{"DescTid":"TID_TRAIT_UNDEAD_DES_A","MinUnits":2,"PlayerEffects":["logic/autochess/traits/undead/trait_undead_effect_1 | 7c56ba3f-b1a3-64b1-71c5-620cd97bb40b"],"ActivationVfx":"sc3d/effects/traits/undead/activation/vfx_trait_undead_active | 28de9f14-b747-3639-97ca-fc7fad86bf5c"},{"DescTid":"TID_TRAIT_UNDEAD_DES_B","MinUnits":4,"PlayerEffects":["logic/autochess/traits/undead/trait_undead_effect_2 | 7c56ba3f-c871-3af4-480e-328e301c67f4"],"ActivationVfx":"sc3d/effects/traits/undead/activation/vfx_trait_undead_active | 28de9f14-b747-3639-97ca-fc7fad86bf5c"}]
+}

@@ -1,0 +1,63 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"AttackWaveup",
+			"Animation":"sc3d/characters/bomber/animation/chr_bomber_attack | ec79f249-66db-a728-c6ee-9bd34c0574a8",
+			"TransInTime":0.2,
+			"StartFrame":0,
+			"EndFrame":15,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_bomber/unit_merge_tactics_bomber_atk_cast_up | 0e32651a-d062-f8cf-50e4-ca4d4898f159"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"AttackWavedown",
+			"Animation":"sc3d/characters/bomber/animation/chr_bomber_attack | ec79f249-66db-a728-c6ee-9bd34c0574a8",
+			"TransOutTime":0.2,
+			"StartFrame":16,
+			"EndFrame":30,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_bomber/unit_merge_tactics_bomber_atk_cast_down | 0e32651a-65f4-b483-c5f5-e10eaf630539"}]
+		},
+		{"Type":"AnimClip","Name":"BasicIdle","Animation":"sc3d/characters/bomber/animation/chr_bomber_basic_idle | ec79f249-231c-2b2f-6330-bce44a4735e5","TransInTime":0.2,"TransOutTime":0.2},
+		{
+			"Type":"AnimClip",
+			"Name":"VictoryStart",
+			"Animation":"sc3d/characters/bomber/animation/chr_bomber_victory | ec79f249-9dea-7451-9dc0-f1cc52090258",
+			"StartFrame":0,
+			"EndFrame":14,
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/victory/vfx_general_victory | 28de9f14-4b74-b619-0b3e-9c56a51ba46d","NotLooped":true}]
+		},
+		{"Type":"AnimClip","Name":"DizzyStart","Animation":"sc3d/characters/bomber/animation/chr_bomber_dizzy | ec79f249-0621-baf5-8638-fa1692b7d9b7","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":18},
+		{
+			"Type":"AnimClip",
+			"Name":"DizzyLoop",
+			"Loop":true,
+			"Animation":"sc3d/characters/bomber/animation/chr_bomber_dizzy | ec79f249-0621-baf5-8638-fa1692b7d9b7",
+			"BaseSpeed":0.5,
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":19,
+			"EndFrame":35
+		},
+		{"Type":"AnimClip","Name":"Walk","Loop":true,"Animation":"sc3d/characters/bomber/animation/chr_bomber_run | ec79f249-456b-b89f-c5c3-f1092dbcd8d3","BaseSpeed":1.2,"TransInTime":0.2,"TransOutTime":0.7},
+		{"Type":"Random","Name":"Idle","Loop":true,"SubStates":["BasicIdle"]},
+		{"Type":"Random","Name":"Prepare","Loop":true,"SubStates":["BasicIdle","BasicIdle","BasicIdle","IdleBreak","BasicIdle","BasicIdle"]},
+		{"Type":"AnimClip","Name":"SkillWaveup","Animation":"sc3d/characters/bomber/animation/chr_bomber_skill | ec79f249-9b7f-3377-3b4d-7d99cff03689","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":16},
+		{"Type":"AnimClip","Name":"SkillWavedown","Animation":"sc3d/characters/bomber/animation/chr_bomber_skill | ec79f249-9b7f-3377-3b4d-7d99cff03689","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":17,"EndFrame":30},
+		{"Type":"AnimClip","Name":"IdleBreak","Animation":"sc3d/characters/bomber/animation/chr_bomber_idle_break | ec79f249-5595-b17a-d547-50566fd5b95b","TransInTime":0.1,"TransOutTime":0.1},
+		{"Type":"AnimClip","Name":"InAir","Loop":true,"Animation":"sc3d/characters/bomber/animation/chr_bomber_drop | ec79f249-5418-ec80-b461-ad62599b5435","StartFrame":0,"EndFrame":0},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop",
+			"Animation":"sc3d/characters/bomber/animation/chr_bomber_drop | ec79f249-5418-ec80-b461-ad62599b5435",
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/buy/vfx_general_buy | 28de9f14-8f86-6fe5-4f32-c48bf8deb2d8","NotLooped":true},{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_bomber/unit_merge_tactics_bomber_atk_drop | 0e32651a-1e65-78a3-1ec5-20ec4f343b60"}]
+		},
+		{"Type":"AnimClip","Name":"VictoryLoop","Loop":true,"Animation":"sc3d/characters/bomber/animation/chr_bomber_victory | ec79f249-9dea-7451-9dc0-f1cc52090258","StartFrame":15,"EndFrame":54},
+		{"Type":"Sequence","Name":"Attack","SubStates":["AttackWaveup","AttackWavedown"]},
+		{"Type":"Sequence","Name":"Skill","SubStates":["SkillWaveup","SkillWavedown"]},
+		{"Type":"Sequence","Name":"Victory","SubStates":["VictoryStart","VictoryLoop"]},
+		{"Type":"Sequence","Name":"Dizzy","SubStates":["DizzyStart","DizzyLoop"]},
+		{"Type":"AnimClip","Name":"Run","Loop":true,"Animation":"sc3d/characters/bomber/animation/chr_bomber_run | ec79f249-456b-b89f-c5c3-f1092dbcd8d3","TransInTime":0.2,"TransOutTime":0.2}
+	],
+	"DefaultState":"Prepare"
+}

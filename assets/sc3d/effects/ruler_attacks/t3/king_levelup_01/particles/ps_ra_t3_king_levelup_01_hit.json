@@ -1,0 +1,24 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"lifetime":0.8,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"c":1}]},
+			{"__class":"SpawnPlanar","spawnMinSize":0.001,"spawnMaxSize":0.001}
+		]
+	},
+	"render":{
+		"globalScale":0.1,
+		"scale":0.07,
+		"color":[1,1,1],
+		"alpha":1,
+		"gradient":[{"a":1},{"offset":1,"r":1,"g":1,"b":1,"a":1}],
+		"orientToDirection":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/vfx_autochess/vmc_ra_t3_king_levelup_01_hit | 49e9c85e-3244-46d8-8e3f-64e1b3241441"]
+}

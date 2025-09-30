@@ -1,0 +1,31 @@
+{
+	"r":{
+		"name":"princess_attack_projectile_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[410,500],"m_nextNodeID":1001}},
+			{
+				"obj":{
+					"name":"doaoe",
+					"id":1001,
+					"pos":[680,500],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":9,"node_action_obj":{"m_duration":1000,"m_track":1,"AOEAsset":"logic/autochess/character/princess/aoe/princess_aoe_dmg | 4d60853b-91c0-a167-f1b3-79ddcafcedcb","SpawnPosType":1,"CustomTargetVar":{}}}
+					]
+				}
+			},
+			{
+				"obj":{
+					"name":"hoabsorb",
+					"id":1002,
+					"pos":[570,650],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":17,"node_action_obj":{"m_duration":1000,"m_track":1,"HPAbsorbRawValue":{"VariableName":"dmg"}}}
+					]
+				}
+			},
+			{"type":2,"obj":{"name":"OnHitNode","id":2000,"pos":[360,650],"m_nextNodeID":1002,"pvar":"dmg"}}
+		]
+	}
+}

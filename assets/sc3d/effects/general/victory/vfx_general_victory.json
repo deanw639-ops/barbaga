@@ -1,0 +1,26 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_rainbowglow",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/general/victory/particles/ps_general_victory_rainbowglow | 21fb952f-ce3e-6bb4-6e5e-574bcc8fabbd","FollowScale":true,"Layer":1,"SimulationSpace":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_confetti",
+				"pos":[0,0,0.3],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/general/victory/particles/ps_general_victory_confetti | 21fb952f-1ec2-e02b-7e56-e857e3da88c6","FollowScale":true,"Layer":1,"SimulationSpace":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005},{"objectType":5002,"Sound":"soundbanks/merge_tactics_ui/ui_merge_tactics_round_win_celebrate | 0e32651a-e3ef-fa0f-239c-3faec669246b"}]
+	}
+}

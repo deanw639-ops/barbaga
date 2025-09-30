@@ -1,0 +1,43 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"pos",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"children":[
+					{
+						"name":"x",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"children":[{"name":"x","pos":[0,0,0],"rot":[0,0,0],"scl":[1,1,1]}]
+					},
+					{
+						"name":"Hand_L",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"children":[
+							{
+								"name":"vfx_lightning_02",
+								"pos":[0,0,0],
+								"rot":[0,0,0],
+								"scl":[1,1,1],
+								"components":[{"objectType":5008,"MovieClip":"sc/vfx_autochess/vmc_electrowizard_def_atk_electline_02 | 49e9c85e-a781-4146-856c-0f29db32a036","Layer":1,"Basis":2,"LineWidth":256,"TargetZOffset":1,"Offset":[0,0,0]}]
+							}
+						],
+						"components":[{"objectType":5012,"BoneName":"Hand_L"}]
+					}
+				]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

@@ -1,0 +1,38 @@
+{
+	"r":{
+		"name":"trait_ace_player_effect_1",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[159,158],"m_nextNodeID":-1}},
+			{
+				"type":7,
+				"obj":{
+					"name":"ForEachInRange",
+					"id":1001,
+					"pos":[360,220],
+					"ExecNodeID":1002,
+					"EndNodeID":-1,
+					"LoopVariable":"ace",
+					"Range":"logic/autochess/ranges/circle_all | 39ddd5c6-eec5-60db-4e86-2bc5e80dcd55",
+					"Filter":"logic/autochess/filter/ally_all | 3508bc9a-b252-aef3-12c2-73ec29ccda32",
+					"CenterType":2,
+					"TargetSortType":1,
+					"TargetSecondSortType":5,
+					"MaxTargetCount":1,
+					"CenterVar":{}
+				}
+			},
+			{
+				"obj":{
+					"name":"ApplyBuff",
+					"id":1002,
+					"pos":[560,220],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":6,"node_action_obj":{"m_track":1,"BuffAsset":"logic/autochess/traits/ace/trait_ace_buff_1 | f5fa09ea-9efb-6b6b-7efd-14b3156399c9","BuffDuration":-1,"TargetType":2,"CustomTargetVar":{"VariableName":"ace"}}}
+					]
+				}
+			},
+			{"type":4,"obj":{"name":"OnBattleStart","id":4000,"pos":[160,220],"m_nextNodeID":1001}}
+		]
+	}
+}

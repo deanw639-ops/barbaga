@@ -1,0 +1,57 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"AttackWaveup","Animation":"sc3d/characters/archerqueen/animation/chr_archerqueen_attack | ec79f249-1725-e05a-97df-b62d634086cb","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":13},
+		{
+			"Type":"AnimClip",
+			"Name":"AttackWavedown",
+			"Animation":"sc3d/characters/archerqueen/animation/chr_archerqueen_attack | ec79f249-1725-e05a-97df-b62d634086cb",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":14,
+			"EndFrame":42,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_archer_queen/unit_merge_tactics_archer_queen_atk | 0e32651a-33a0-343d-f3c7-3579df5038cd"}]
+		},
+		{"Type":"AnimClip","Name":"BasicIdle","Animation":"sc3d/characters/archerqueen/animation/chr_archerqueen_basic_idle | ec79f249-64da-6b6d-e47e-32e038b28674"},
+		{"Type":"AnimClip","Name":"Walk","Loop":true,"Animation":"sc3d/characters/archerqueen/animation/chr_archerqueen_run | ec79f249-3c6d-229c-7cbc-b8f5d5c0f16f","TransInTime":0.2,"TransOutTime":1},
+		{"Type":"AnimClip","Name":"DizzyStart","Animation":"sc3d/characters/archerqueen/animation/chr_archerqueen_dizzy | ec79f249-ce54-f1fe-eeda-a49106b5a46a","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":16},
+		{"Type":"Random","Name":"Idle","Loop":true,"SubStates":["BasicIdle"]},
+		{
+			"Type":"AnimClip",
+			"Name":"VictoryStart",
+			"Animation":"sc3d/characters/archerqueen/animation/chr_archerqueen_victory | ec79f249-a60e-e02f-e65b-1b4893982125",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":0,
+			"EndFrame":54,
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/victory/vfx_general_victory | 28de9f14-4b74-b619-0b3e-9c56a51ba46d","NotLooped":true}]
+		},
+		{"Type":"Random","Name":"Prepare","Loop":true,"SubStates":["BasicIdle","BasicIdle","BasicIdle","BasicIdle","IdleBreak","BasicIdle","BasicIdle","BasicIdle"]},
+		{
+			"Type":"AnimClip",
+			"Name":"SkillWaveup",
+			"Animation":"sc3d/characters/archerqueen/animation/chr_archerqueen_skill | ec79f249-54bb-f934-d46c-d07648bce784",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":0,
+			"EndFrame":10,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_archer_queen/unit_merge_tactics_archer_queen_skill | 0e32651a-b424-e4c3-b4f6-8f5e72804385"}]
+		},
+		{"Type":"AnimClip","Name":"SkillWavedown","Animation":"sc3d/characters/archerqueen/animation/chr_archerqueen_skill | ec79f249-54bb-f934-d46c-d07648bce784","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":11,"EndFrame":45},
+		{"Type":"AnimClip","Name":"IdleBreak","Animation":"sc3d/characters/archerqueen/animation/chr_archerqueen_idle_break | ec79f249-8da3-a115-8d29-58214fb30a8b","TransInTime":0.2,"TransOutTime":0.2},
+		{"Type":"AnimClip","Name":"InAir","Loop":true,"Animation":"sc3d/characters/archerqueen/animation/chr_archerqueen_drop | ec79f249-4a10-f1c0-aa53-aaad26a0f3e6","StartFrame":0,"EndFrame":0},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop",
+			"Animation":"sc3d/characters/archerqueen/animation/chr_archerqueen_drop | ec79f249-4a10-f1c0-aa53-aaad26a0f3e6",
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/buy/vfx_general_buy | 28de9f14-8f86-6fe5-4f32-c48bf8deb2d8","NotLooped":true},{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_archer_queen/unit_merge_tactics_archer_queen_drop | 0e32651a-06a7-fa67-e6f8-0187a2b87910"}]
+		},
+		{"Type":"AnimClip","Name":"DizzyLoop","Loop":true,"Animation":"sc3d/characters/archerqueen/animation/chr_archerqueen_dizzy | ec79f249-ce54-f1fe-eeda-a49106b5a46a","BaseSpeed":0.6,"StartFrame":17,"EndFrame":37},
+		{"Type":"AnimClip","Name":"VictoryLoop","Loop":true,"Animation":"sc3d/characters/archerqueen/animation/chr_archerqueen_victory | ec79f249-a60e-e02f-e65b-1b4893982125","BaseSpeed":0.8,"StartFrame":55,"EndFrame":95},
+		{"Type":"Sequence","Name":"Attack","SubStates":["AttackWaveup","AttackWavedown"]},
+		{"Type":"Sequence","Name":"Skill","SubStates":["SkillWaveup","SkillWavedown"]},
+		{"Type":"Sequence","Name":"Dizzy","SubStates":["DizzyStart","DizzyLoop"]},
+		{"Type":"Sequence","Name":"SpecialAttack","SubStates":["Attack","Attack","Attack","Attack","Attack"]},
+		{"Type":"Sequence","Name":"Victory","SubStates":["VictoryStart","VictoryLoop"]}
+	],
+	"DefaultState":"Prepare"
+}

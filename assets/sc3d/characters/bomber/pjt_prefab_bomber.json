@@ -1,0 +1,19 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1.5,1.5,1.5],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/characters/bomber/model/pjt_bomber_rig | ec79f249-9508-e403-35fb-e4dd803e5539"},{"objectType":5003,"AsmAsset":"sc3d/characters/bomber/animation/asm_bomb | defe63bc-1022-e4e2-109e-df4c608a2ddd"}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

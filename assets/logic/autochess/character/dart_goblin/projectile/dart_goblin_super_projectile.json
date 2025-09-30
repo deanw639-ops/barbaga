@@ -1,0 +1,3 @@
+{
+	"components":[{"_c":"Transform"},{"_c":"Projectile","ProjFlowRef":"logic/autochess/character/dart_goblin/projectile/dart_goblin_super_projectile_flow | d88fcdc1-7ca2-3468-1c83-de15afb079a6","MoveSpeed":1000,"Gravity":200,"ArcHeight":3},{"_c":"Display","Prefab":"sc3d/characters/dartgoblin/pjt_prefab_dart_super | 28de9f14-597c-7901-5929-f3497c1c31bf"}]
+}

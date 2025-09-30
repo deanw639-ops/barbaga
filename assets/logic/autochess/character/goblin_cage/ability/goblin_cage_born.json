@@ -1,0 +1,9 @@
+{
+	"Tags":["logic/autochess/ability_tag/goblin | b520a106-e22b-2a32-825f-19b5125ede6c"],
+	"description":"TID_SKILL_SET_1_GOBLIN_CAGE_DES",
+	"InheritedTarget":true,
+	"Filter":"logic/autochess/filter/ally_self | 3508bc9a-ab1a-eedf-0bdb-8a56065cd76c",
+	"AbilityFlow":"logic/autochess/character/goblin_cage/ability/goblin_cage_born_flow | d88fcdc1-d6d8-3c0d-9668-54486a229ce5",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"AttributeOverrides":[{"Name":"speed","Value":[60]},{"Name":"damage","Value":[99999]}]
+}

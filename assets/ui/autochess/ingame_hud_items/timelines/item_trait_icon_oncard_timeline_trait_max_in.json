@@ -1,0 +1,28 @@
+{
+	"anims":{
+		"nodes":["icon"],
+		"data":[
+			{
+				"anims":[
+					{
+						"prop":"scale_x",
+						"value":{
+							"_v":{
+								"timelineValue":{"keys":[{"t":1,"e":0.5,"lf":2,"lt":1},{"s":0.5,"e":0.5,"c":1}]}
+							}
+						}
+					},
+					{
+						"prop":"scale_y",
+						"value":{
+							"_v":{
+								"timelineValue":{"keys":[{"t":1,"e":0.5,"lf":2,"lt":1},{"s":0.5,"e":0.5,"c":1}]}
+							}
+						}
+					}
+				]
+			}
+		]
+	},
+	"total_time":0.5
+}

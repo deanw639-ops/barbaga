@@ -1,0 +1,19 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_impact",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/skeletonking/effects/particles/ps_skeletonking_def_atk_hit_02 | 21fb952f-b612-31b1-569a-089f66966569","Layer":1}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

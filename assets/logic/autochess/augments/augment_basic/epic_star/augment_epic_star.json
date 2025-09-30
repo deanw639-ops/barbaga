@@ -1,0 +1,7 @@
+{
+	"NameTID":"TID_AUGMENT_EPIC_STAR_TITLE",
+	"DescTID":"TID_AUGMENT_EPIC_STAR_DES",
+	"Icon":"sc/ui_autochess_icons/augment_icon_epic_star | 49e9c85e-f731-4325-994c-818e19eeae2f",
+	"Weight":10,
+	"Rules":[{"RuleType":2,"FlowAsset":"logic/autochess/augments/augment_basic/epic_star/augment_epic_star_flow | 7c56ba3f-d947-6f89-b96b-ca4a2d7cc71e"},{"AttributeName":"StartUnitCount","AttributeValue":{}}]
+}

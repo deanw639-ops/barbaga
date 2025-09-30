@@ -1,0 +1,29 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_smoke",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.5,0.5,0.5],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/bomber/effect/particle/ps_bomber_def_projectile_bounce_smoke | 21fb952f-d191-abbf-f1e6-5ae2fbfe448c","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_impact",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.4,0.4,0.4],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/bomber/effect/particle/ps_bomber_def_projectile_bounce_impact | 21fb952f-85d5-f61d-450d-0e22210e5281","FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[
+			{"objectType":5005},
+			{"objectType":5013,"DelayEntries":[{"NodePath":"vfx_smoke","DelayTime":0.6}]}
+		]
+	}
+}

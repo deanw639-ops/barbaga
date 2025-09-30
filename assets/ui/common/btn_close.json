@@ -1,0 +1,43 @@
+{
+	"root":{
+		"uuid":"8ba99c79-6bfa-9cad-c5a3-3c9e3118a7c0",
+		"comps":[{"_t":"Button","size":{"x":48,"y":48},"pivot":{}}],
+		"children":[
+			{
+				"name":"_clip",
+				"uuid":"13bf5f12-85d0-4a69-197e-3e8a52e474bc",
+				"comps":[
+					{"_t":"Canvas","size":{},"pivot":{},"aspect_ratio_limit":{},"padding_horizontal":{},"padding_vertical":{}},
+					{
+						"_t":"Constraint",
+						"rules":[
+							{"_t":"EdgeAlignment"},
+							{"_t":"EdgeAlignment","edge":1,"anchor":1,"pivot":1},
+							{"_t":"EdgeAlignment","edge":2},
+							{"_t":"EdgeAlignment","edge":3,"anchor":1,"pivot":1}
+						]
+					}
+				],
+				"children":[
+					{
+						"name":"btn_close",
+						"uuid":"e7f3ba85-7a16-4e10-31c0-1a9c4e053a4d",
+						"comps":[
+							{"_t":"MovieClip","resource_mc":"sc/ui_common/btn_close | 49e9c85e-54b0-46cd-9cd7-90b190a27854"},
+							{
+								"_t":"Constraint",
+								"rules":[
+									{"_t":"EdgeAlignment"},
+									{"_t":"EdgeAlignment","edge":1,"anchor":1,"pivot":1},
+									{"_t":"EdgeAlignment","edge":2},
+									{"_t":"EdgeAlignment","edge":3,"anchor":1,"pivot":1}
+								]
+							}
+						]
+					}
+				]
+			}
+		]
+	},
+	"version":2
+}

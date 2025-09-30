@@ -1,0 +1,196 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"pos",
+				"pos":[0,0,0.3],
+				"rot":[0,0,0],
+				"scl":[0.76,0.76,0.76],
+				"children":[
+					{
+						"name":"vfx_l_backglow",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"Particle":"sc3d/effects/ruler_attacks/t3/merge_maiden_levelup_01/particles/ps_ra_t3_merge_maiden_levelup_01_hit_backglow | 21fb952f-95aa-e680-556c-8090538b9958","FollowScale":true,"BlendMode":1,"Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_l_sparks",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"Particle":"sc3d/effects/ruler_attacks/t3/merge_maiden_levelup_01/particles/ps_ra_t3_merge_maiden_levelup_01_hit_bubble | 21fb952f-29ac-ae13-c99d-b5fe0008599e","FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_dust",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[3,3,2],
+						"components":[
+							{"objectType":5001,"MinDeviceCap":1,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/ruler_attacks/t3/merge_maiden_levelup_01/materials/mat_ra_t3_merge_maiden_levelup_01_hit_dust | c0cd0c6d-6048-3c9a-201d-3fe07596b782"}]}
+						]
+					},
+					{
+						"name":"vfx_water_01_pivot",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[3,3,2.9999049],
+						"children":[
+							{
+								"name":"vfx_water_01",
+								"pos":[0,0,0],
+								"rot":[-0.763627,0.5998366,54.999977],
+								"scl":[1.3500026,1.3499993,1.3500001],
+								"components":[
+									{"objectType":5001,"MinDeviceCap":1,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/ruler_attacks/t3/merge_maiden_levelup_01/materials/mat_ra_t3_merge_maiden_levelup_01_hit_water_01 | c0cd0c6d-de2c-3cc2-7e15-adec559384c3"}]}
+								]
+							}
+						]
+					},
+					{
+						"name":"vfx_water_06_pivot",
+						"pos":[0,0,0],
+						"rot":[0.07139364,-0.47042948,79.68889],
+						"scl":[1,1,1],
+						"children":[
+							{
+								"name":"vfx_water_06",
+								"pos":[-2,-42669853e-15,-18626451e-16],
+								"rot":[0,179.9999,-179.9999],
+								"scl":[2,1.25,1],
+								"components":[
+									{"objectType":5001,"MinDeviceCap":2,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/ruler_attacks/t3/merge_maiden_levelup_01/materials/mat_ra_t3_merge_maiden_levelup_01_hit_water_03 | c0cd0c6d-8e74-f0e4-ceae-3453d87fc0b8"}]}
+								]
+							}
+						]
+					},
+					{
+						"name":"vfx_water_05_pivot",
+						"pos":[0,0,0],
+						"rot":[0,0,-54.999916],
+						"scl":[1,1,1],
+						"children":[
+							{
+								"name":"vfx_water_05",
+								"pos":[-2.5,0,-5728386e-18],
+								"rot":[0,179.9999,-179.9999],
+								"scl":[1.75,1,1],
+								"components":[
+									{"objectType":5001,"MinDeviceCap":2,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/ruler_attacks/t3/merge_maiden_levelup_01/materials/mat_ra_t3_merge_maiden_levelup_01_hit_water_03 | c0cd0c6d-8e74-f0e4-ceae-3453d87fc0b8"}]}
+								]
+							}
+						]
+					},
+					{
+						"name":"vfx_water_04_pivot",
+						"pos":[-0.35,-0.25,0],
+						"rot":[0,0,16.8],
+						"scl":[1,1,1],
+						"children":[
+							{
+								"name":"vfx_water_04",
+								"pos":[-2.4999998,-59604645e-15,-5728386e-18],
+								"rot":[0,179.9999,-179.99988],
+								"scl":[2.5,1,1],
+								"components":[
+									{"objectType":5001,"MinDeviceCap":2,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/ruler_attacks/t3/merge_maiden_levelup_01/materials/mat_ra_t3_merge_maiden_levelup_01_hit_water_02 | c0cd0c6d-2747-ef80-07e2-f585821a5b0a"}]}
+								]
+							}
+						]
+					},
+					{
+						"name":"vfx_water_03_pivot",
+						"pos":[0.4,-0.4,0],
+						"rot":[0.07139364,-0.4704309,143.88892],
+						"scl":[1,1,1],
+						"children":[
+							{
+								"name":"vfx_water_03",
+								"pos":[-1.9999998,22351742e-15,18626451e-16],
+								"rot":[0,179.9999,-179.9999],
+								"scl":[2,1.25,1],
+								"components":[
+									{"objectType":5001,"MinDeviceCap":2,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/ruler_attacks/t3/merge_maiden_levelup_01/materials/mat_ra_t3_merge_maiden_levelup_01_hit_water_03 | c0cd0c6d-8e74-f0e4-ceae-3453d87fc0b8"}]}
+								]
+							}
+						]
+					},
+					{
+						"name":"vfx_water_02_pivot",
+						"pos":[0.14994879,0.5,0],
+						"rot":[0,0,74.99998],
+						"scl":[1,1,1],
+						"children":[
+							{
+								"name":"vfx_water_02",
+								"pos":[1.9999999,-14901161e-15,0],
+								"rot":[0,0,-179.9999],
+								"scl":[2,1,1],
+								"components":[
+									{"objectType":5001,"MinDeviceCap":2,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/ruler_attacks/t3/merge_maiden_levelup_01/materials/mat_ra_t3_merge_maiden_levelup_01_hit_water_02 | c0cd0c6d-2747-ef80-07e2-f585821a5b0a"}]}
+								]
+							}
+						]
+					},
+					{
+						"name":"vfx_water_01_add_pivot",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[3,3,2.9999049],
+						"children":[
+							{
+								"name":"vfx_water_01_add",
+								"pos":[0,0,0],
+								"rot":[-0.7636267,0.5998366,54.999977],
+								"scl":[1.3500026,1.3499993,1.3500001],
+								"components":[
+									{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/ruler_attacks/t3/merge_maiden_levelup_01/materials/mat_ra_t3_merge_maiden_levelup_01_hit_water_01_add | c0cd0c6d-8152-24b8-4112-838ae9c9ff56"}]}
+								]
+							}
+						]
+					},
+					{
+						"name":"vfx_water_01_bowl",
+						"pos":[0,0,4],
+						"rot":[0,-179.99997,60],
+						"scl":[3,3,4],
+						"components":[
+							{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/effects/mesh/shockwave/sm_bowl_03 | ec79f249-177e-f149-3744-dac63d075cfe","Geometries":[{"Name":"sm_bowl_03","MaterialOverride":"sc3d/effects/ruler_attacks/t3/merge_maiden_levelup_01/materials/mat_ra_t3_merge_maiden_levelup_01_hit_water_01_add | c0cd0c6d-8152-24b8-4112-838ae9c9ff56"}]}
+						]
+					},
+					{
+						"name":"vfx_h_twinkles",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/effects/ruler_attacks/t3/merge_maiden_levelup_01/particles/ps_ra_t3_merge_maiden_levelup_01_hit_twinkles | 21fb952f-2088-2223-a0f5-2ebf631a90aa","FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_m_flare",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/ruler_attacks/t3/merge_maiden_levelup_01/particles/ps_ra_t3_merge_maiden_levelup_01_hit_flare | 21fb952f-6494-6f04-c4ba-c949f81959ba","FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_impact",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"Particle":"sc3d/effects/ruler_attacks/t3/merge_maiden_levelup_01/particles/ps_ra_t3_merge_maiden_levelup_01_hit_impact | 21fb952f-6a29-3da5-0a72-1b8e79a6cf4b","FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+					}
+				],
+				"components":[
+					{"objectType":5014,"timelines":[{"name":"vfx_ra_t3_merge_maiden_levelup_01_hit_timeline","asset":"sc3d/effects/ruler_attacks/t3/merge_maiden_levelup_01/vfx_ra_t3_merge_maiden_levelup_01_hit_timeline | 0644802f-f4c6-2930-74a8-f712d671f741"}]},
+					{"objectType":5016,"TimelineName":"vfx_ra_t3_merge_maiden_levelup_01_hit_timeline"}
+				]
+			}
+		],
+		"components":[{"objectType":5005},{"objectType":5002,"Sound":"soundbanks/ruler_common_atk_wet_weeping/ruler_common_atk_wet_weeping_hit | 0e32651a-1c55-2fb1-bcd1-f60837680c5e"}]
+	}
+}

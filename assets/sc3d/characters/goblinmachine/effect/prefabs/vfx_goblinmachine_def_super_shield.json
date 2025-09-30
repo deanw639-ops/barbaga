@@ -1,0 +1,26 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_shield",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/goblinmachine/effect/particles/ps_goblinmachine_def_super_shield | 21fb952f-d003-e8da-d025-b609d885024b","FollowScale":true,"Layer":1}]
+			},
+			{
+				"name":"vfx_shield_loop",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/goblinmachine/effect/particles/ps_goblinmachine_def_super_shield_loop | 21fb952f-ce0f-24a4-8ed7-f6b70f7c97bc","FollowScale":true,"Layer":1}]
+			}
+		],
+		"components":[{"objectType":5012,"BoneName":"Spine1"},{"objectType":5005,"Loop":true}]
+	}
+}

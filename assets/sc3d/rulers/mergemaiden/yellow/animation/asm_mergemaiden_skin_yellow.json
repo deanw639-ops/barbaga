@@ -1,0 +1,36 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"BasicIdle","Animation":"sc3d/rulers/mergemaiden/default/animation/chr_mergemaiden_basic_idle | ec79f249-14f2-ed50-7417-d7844c8bfe5f"},
+		{"Type":"AnimClip","Name":"Attack","Animation":"sc3d/rulers/mergemaiden/default/animation/chr_mergemaiden_attack01 | ec79f249-1b4d-e5bd-1b68-fc12bdf4c8ec","Events":[{"Event":"Marker","Name":"attack","Frame":18}]},
+		{"Type":"AnimClip","Name":"IdleBreak01","Animation":"sc3d/rulers/mergemaiden/default/animation/chr_mergemaiden_idle_break01 | ec79f249-b88a-6475-5865-8566b4823535"},
+		{"Type":"AnimClip","Name":"IdleBreak02","Animation":"sc3d/rulers/mergemaiden/default/animation/chr_mergemaiden_idle_break02 | ec79f249-8417-7398-e437-924124bb5912"},
+		{"Type":"AnimClip","Name":"IdleBreak03","Animation":"sc3d/rulers/mergemaiden/default/animation/chr_mergemaiden_idle_break03 | ec79f249-4c16-7922-8c87-44d0e6bf7bc6"},
+		{"Type":"AnimClip","Name":"DefeatedStart","Animation":"sc3d/rulers/mergemaiden/default/animation/chr_mergemaiden_defeat | ec79f249-56d6-21fe-76b1-4169c302aa39","StartFrame":0,"EndFrame":63},
+		{"Type":"AnimClip","Name":"OnHit","Animation":"sc3d/rulers/mergemaiden/default/animation/chr_mergemaiden_on_hit | ec79f249-616c-28fb-e1f9-2bb4f75e064f"},
+		{"Type":"AnimClip","Name":"Spawn","Animation":"sc3d/rulers/mergemaiden/default/animation/chr_mergemaiden_spawn | ec79f249-de7a-faf4-3e8b-81daea30a790"},
+		{"Type":"AnimClip","Name":"VictoryStart","Animation":"sc3d/rulers/mergemaiden/default/animation/chr_mergemaiden_win | ec79f249-5eb5-a80e-be16-56a95a2c6b09","StartFrame":0,"EndFrame":98},
+		{
+			"Type":"Random",
+			"Name":"Idle",
+			"Loop":true,
+			"SubStates":["BasicIdle","BasicIdle","BasicIdle","IdleBreak01","IdleBreak02","IdleBreak03","BasicIdle","BasicIdle","BasicIdle","BasicIdle",
+				"BasicIdle"]
+		},
+		{"Type":"AnimClip","Name":"CollectionIntro","Animation":"sc3d/rulers/mergemaiden/default/animation/chr_mergemaiden_collection_intro | ec79f249-2a56-7d07-ca4e-6ea9800ec824"},
+		{"Type":"AnimClip","Name":"CollectionIdle","Animation":"sc3d/rulers/mergemaiden/default/animation/chr_mergemaiden_collection_idle | ec79f249-424f-f705-e294-19de19f77134"},
+		{
+			"Type":"Random",
+			"Name":"Collection",
+			"SubStates":["CollectionIdle","CollectionIdle","CollectionIdle","CollectionIdle","CollectionIdle","CollectionIdle","CollectionIdleBreak01","CollectionIdleBreak02","CollectionIdleBreak03","CollectionIdle",
+				"CollectionIdle","CollectionIdle","CollectionIdle","CollectionIdle","CollectionIdle","CollectionIdle"]
+		},
+		{"Type":"AnimClip","Name":"CollectionIdleBreak01","Animation":"sc3d/rulers/mergemaiden/default/animation/chr_mergemaiden_collection_idlebreak01 | ec79f249-4b56-ad6c-abeb-f503bf8e2320"},
+		{"Type":"AnimClip","Name":"CollectionIdleBreak02","Animation":"sc3d/rulers/mergemaiden/default/animation/chr_mergemaiden_collection_idlebreak02 | ec79f249-3ba6-2794-fb3e-e38698155a08"},
+		{"Type":"AnimClip","Name":"CollectionIdleBreak03","Animation":"sc3d/rulers/mergemaiden/default/animation/chr_mergemaiden_collection_idlebreak03 | ec79f249-dc81-7da9-1c24-1256571a4fd0"},
+		{"Type":"AnimClip","Name":"DefeatedLoop","Loop":true,"Animation":"sc3d/rulers/mergemaiden/default/animation/chr_mergemaiden_defeat | ec79f249-56d6-21fe-76b1-4169c302aa39","StartFrame":63,"EndFrame":64},
+		{"Type":"Sequence","Name":"Defeated","SubStates":["DefeatedStart","DefeatedLoop"]},
+		{"Type":"AnimClip","Name":"VictoryLoop","Loop":true,"Animation":"sc3d/rulers/mergemaiden/default/animation/chr_mergemaiden_win | ec79f249-5eb5-a80e-be16-56a95a2c6b09","StartFrame":99,"EndFrame":159},
+		{"Type":"Sequence","Name":"Victory","SubStates":["VictoryStart","VictoryLoop"]}
+	],
+	"DefaultState":"Idle"
+}

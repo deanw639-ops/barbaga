@@ -1,0 +1,95 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"AttackWaveup",
+			"Animation":"sc3d/characters/goldenknight/animation/chr_goldenknight_attack01 | ec79f249-c8a8-acb3-08e4-671db1129f59",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":0,
+			"EndFrame":16,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_golden_knight/unit_merge_tactics_golden_knight_atk_cast | 0e32651a-e853-ef3e-e82d-48c576145d25"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"AttackWavedown",
+			"Animation":"sc3d/characters/goldenknight/animation/chr_goldenknight_attack01 | ec79f249-c8a8-acb3-08e4-671db1129f59",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":17,
+			"EndFrame":42,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_golden_knight/unit_merge_tactics_golden_knight_atk_hit | 0e32651a-9859-e4f8-d85b-78b679c6bc89"}]
+		},
+		{"Type":"AnimClip","Name":"BasicIdle","Animation":"sc3d/characters/goldenknight/animation/chr_goldenknight_basic_idle | ec79f249-eea7-6357-0e1b-7511a96508fc","BaseSpeed":0.8,"TransInTime":0.2,"TransOutTime":0.2},
+		{"Type":"AnimClip","Name":"Walk","Loop":true,"Animation":"sc3d/characters/goldenknight/animation/chr_goldenknight_run | ec79f249-3e6b-ad01-deba-4548e369c245","BaseSpeed":1.5,"TransInTime":0.2,"TransOutTime":1},
+		{"Type":"AnimClip","Name":"DizzyStart","Animation":"sc3d/characters/goldenknight/animation/chr_goldenknight_dizzy | ec79f249-b271-f200-526a-636a0b3e6cf8","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":16},
+		{
+			"Type":"AnimClip",
+			"Name":"VictoryStart",
+			"Animation":"sc3d/characters/goldenknight/animation/chr_goldenknight_victory | ec79f249-ff96-f4c7-dfaa-719a8b5126c8",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":0,
+			"EndFrame":59,
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/victory/vfx_general_victory | 28de9f14-4b74-b619-0b3e-9c56a51ba46d","NotLooped":true}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SkillWaveup",
+			"Animation":"sc3d/characters/goldenknight/animation/chr_goldenknight_skill | ec79f249-ac9c-3519-4cf5-5556f63db5e7",
+			"TransOutTime":0.2,
+			"StartFrame":0,
+			"EndFrame":9,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_golden_knight/unit_merge_tactics_golden_knight_skill_dash | 0e32651a-b6d7-2b69-9641-d95a646649ec"},{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_golden_knight/unit_merge_tactics_golden_knight_skill_dash_vo | 0e32651a-3813-242e-18e6-0bc03df667b8"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SkillWavedown",
+			"Animation":"sc3d/characters/goldenknight/animation/chr_goldenknight_skill | ec79f249-ac9c-3519-4cf5-5556f63db5e7",
+			"TransOutTime":0.2,
+			"StartFrame":21,
+			"EndFrame":72,
+			"Events":[{"Event":"Effect","Effect":"sc3d/characters/goldenknight/effects/prefabs/vfx_golden_knight_def_super_end | 28de9f14-86e0-36dc-46c5-663f2399b174","EndFrame":72,"NotLooped":true},{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_golden_knight/unit_merge_tactics_golden_knight_skill_dash_hit | 0e32651a-2cfe-e29c-cc1a-fcd5ec9ce784"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"DizzyLoop",
+			"Loop":true,
+			"Animation":"sc3d/characters/goldenknight/animation/chr_goldenknight_dizzy | ec79f249-b271-f200-526a-636a0b3e6cf8",
+			"BaseSpeed":0.4,
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":17,
+			"EndFrame":30
+		},
+		{"Type":"AnimClip","Name":"IdleBreak","Animation":"sc3d/characters/goldenknight/animation/chr_goldenknight_idle_break | ec79f249-4f48-2fe9-0fd4-4df84b80200e","TransInTime":0.2,"TransOutTime":0.2},
+		{"Type":"AnimClip","Name":"InAir","Loop":true,"Animation":"sc3d/characters/goldenknight/animation/chr_goldenknight_drop | ec79f249-a648-b25f-e649-3539107d37a4","StartFrame":0,"EndFrame":0},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop",
+			"Animation":"sc3d/characters/goldenknight/animation/chr_goldenknight_drop | ec79f249-a648-b25f-e649-3539107d37a4",
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/buy/vfx_general_buy | 28de9f14-8f86-6fe5-4f32-c48bf8deb2d8","NotLooped":true},{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_golden_knight/unit_merge_tactics_golden_knight_drop | 0e32651a-95bd-70e4-5564-f8ea760015f7"}]
+		},
+		{"Type":"Random","Name":"Idle","Loop":true,"SubStates":["BasicIdle"]},
+		{"Type":"Random","Name":"Prepare","SubStates":["BasicIdle","BasicIdle","BasicIdle","IdleBreak","BasicIdle","BasicIdle"]},
+		{"Type":"Sequence","Name":"Attack","SubStates":["AttackWaveup","AttackWavedown"]},
+		{
+			"Type":"AnimClip",
+			"Name":"SkillLoop",
+			"Loop":true,
+			"Animation":"sc3d/characters/goldenknight/animation/chr_goldenknight_skill | ec79f249-ac9c-3519-4cf5-5556f63db5e7",
+			"StartFrame":14,
+			"EndFrame":14,
+			"Events":[{"Event":"Effect","Effect":"sc3d/characters/goldenknight/effects/prefabs/vfx_golden_knight_def_super | 28de9f14-cd3f-3ab4-ad5f-f610cb7e9592"}]
+		},
+		{"Type":"Sequence","Name":"Skill","SubStates":["SkillWaveup","SkillLoop","SkillLoop","SkillLoop","SkillLoop","SkillWavedown"]},
+		{"Type":"AnimClip","Name":"VictoryLoop","Loop":true,"Animation":"sc3d/characters/goldenknight/animation/chr_goldenknight_victory | ec79f249-ff96-f4c7-dfaa-719a8b5126c8","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":60,"EndFrame":105},
+		{"Type":"AnimClip","Name":"Run","Loop":true,"Animation":"sc3d/characters/goldenknight/animation/chr_goldenknight_run | ec79f249-3e6b-ad01-deba-4548e369c245","BaseSpeed":1.5,"TransInTime":0.2,"TransOutTime":0.2},
+		{"Type":"Sequence","Name":"Dizzy","SubStates":["DizzyStart","DizzyLoop"]},
+		{"Type":"Sequence","Name":"Victory","SubStates":["VictoryStart","VictoryLoop"]},
+		{"Type":"AnimClip","Name":"SpecialAttackWaveup","Animation":"sc3d/characters/goldenknight/animation/chr_goldenknight_powerattack | ec79f249-8642-3a31-6647-7b63030f6489","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":36},
+		{"Type":"AnimClip","Name":"SpecialAttackWavedown","Animation":"sc3d/characters/goldenknight/animation/chr_goldenknight_powerattack | ec79f249-8642-3a31-6647-7b63030f6489","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":37,"EndFrame":65},
+		{"Type":"Sequence","Name":"SpecialAttack","SubStates":["SpecialAttackWaveup","SpecialAttackWavedown"]}
+	],
+	"DefaultState":"Prepare"
+}

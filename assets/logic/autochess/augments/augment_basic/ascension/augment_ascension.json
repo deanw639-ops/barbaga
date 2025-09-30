@@ -1,0 +1,10 @@
+{
+	"NameTID":"TID_AUGMENT_ASCENSION_TITLE",
+	"DescTID":"TID_AUGMENT_ASCENSION_DES",
+	"Icon":"sc/ui_autochess_icons/augment_icon_promotion | 49e9c85e-0ff5-4b46-b385-d8bf57ab1389",
+	"Weight":40,
+	"Rules":[
+		{"RuleType":2,"FlowAsset":"logic/autochess/augments/augment_basic/ascension/augment_ascension_flow | 7c56ba3f-e1c7-28c4-c1fc-af1368f8f572"},
+		{"RuleType":4,"AttributeName":"NoAutoFillBenchSlots","AttributeValueType":1,"AttributeValue":{"Value":[4]}}
+	]
+}

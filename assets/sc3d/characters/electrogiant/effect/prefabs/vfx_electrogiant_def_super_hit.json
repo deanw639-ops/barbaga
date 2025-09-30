@@ -1,0 +1,33 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_impact",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/electrogiant/effect/particles/ps_electrogiant_def_super_hit_impact | 21fb952f-39ab-7879-b991-0fddab4298e7","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_elec",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/electrogiant/effect/particles/ps_electrogiant_def_super_hit_elec | 21fb952f-f702-2f9f-b778-01fe4ca8bf7f","Layer":1,"Basis":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_sparks",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/electrogiant/effect/particles/ps_electrogiant_def_super_hit_sparks | 21fb952f-af5d-e2b3-cf7e-c33b8d131a7e","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005},{"objectType":5002,"Sound":"soundbanks/unit_merge_tactics_electro_giant/unit_merge_tactics_electro_giant_skill | 0e32651a-24b4-6832-4477-1bb578c5953a"}]
+	}
+}

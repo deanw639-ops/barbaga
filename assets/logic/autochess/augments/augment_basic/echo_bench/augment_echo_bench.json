@@ -1,0 +1,10 @@
+{
+	"NameTID":"TID_AUGMENT_ECHO_BENCH_TITLE",
+	"DescTID":"TID_AUGMENT_ECHO_BENCH_DES",
+	"Icon":"sc/ui_autochess_icons/augment_icon_echo_bench | 49e9c85e-59f4-4e78-a12d-5848335f67f2",
+	"Weight":20,
+	"Rules":[
+		{"RuleType":2,"FlowAsset":"logic/autochess/augments/augment_basic/echo_bench/augment_echo_bench_flow | 7c56ba3f-240f-a3e3-e49e-a963cc8b0146"},
+		{"RuleType":4,"AttributeName":"NoAutoFillBenchSlots","AttributeValueType":1,"AttributeValue":{"Value":[4]}}
+	]
+}

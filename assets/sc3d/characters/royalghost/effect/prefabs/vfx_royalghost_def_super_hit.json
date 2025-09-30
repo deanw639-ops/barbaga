@@ -1,0 +1,26 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_hit",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/royalghost/effect/particles/ps_royalghost_def_super_hit | 21fb952f-a5ed-65a2-059d-c47998b2ad26","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_particle",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/royalghost/effect/particles/ps_royalghost_def_super_particle | 21fb952f-553e-ff36-75e6-d0e7a089ef06","FollowAngle":true,"Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

@@ -1,0 +1,47 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_dust",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/prince/effect/particles/ps_prince_def_super_dust | 21fb952f-b9fb-66c9-7915-0eaec343e2d3","SimulationSpace":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_debris",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/prince/effect/particles/ps_prince_def_super_debris | 21fb952f-e0ae-a036-20e2-facc498b2e27","SimulationSpace":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_speedline",
+				"pos":[0,0,0],
+				"rot":[0,0,-90],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/prince/effect/particles/ps_prince_def_super_speedline | 21fb952f-ef17-bc3e-af5d-aa00e4f7603e","Layer":1,"Basis":2,"SimulationSpace":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_head",
+				"pos":[0,0,0],
+				"rot":[0,0,-90],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/prince/effect/particles/ps_prince_def_super_head | 21fb952f-0699-667f-2612-1eb18d63759f","Layer":1,"Basis":2,"SimulationSpace":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_head_loop",
+				"pos":[0,0,0],
+				"rot":[0,0,-90],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/prince/effect/particles/ps_prince_def_super_head_loop | 21fb952f-661a-ff32-a6a0-eff7af63567c","Layer":1,"Basis":2,"SimulationSpace":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005},{"objectType":5002,"Sound":"soundbanks/unit_merge_tactics_prince/unit_merge_tactics_prince_skill | 0e32651a-fbb3-38ff-dbc5-74c2bbd9af0e"}]
+	}
+}

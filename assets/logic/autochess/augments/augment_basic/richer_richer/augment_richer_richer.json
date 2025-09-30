@@ -1,0 +1,7 @@
+{
+	"NameTID":"TID_AUGMENT_RICHER_GET_RICHER_TITLE",
+	"DescTID":"TID_AUGMENT_RICHER_GET_RICHER_DES",
+	"Icon":"sc/ui_autochess_icons/augment_icon_richer_and_richer | 49e9c85e-cb49-4eba-8cae-87bafd524921",
+	"Weight":15,
+	"Rules":[{"AttributeName":"Interest","AttributeValue":{"Value":1}},{"AttributeName":"InterestCalcBase","AttributeValue":{"Value":2}}]
+}

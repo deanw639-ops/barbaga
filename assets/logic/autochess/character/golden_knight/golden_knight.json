@@ -1,0 +1,18 @@
+{
+	"components":[
+		{"_c":"Ability","AbilityBaseRef":"logic/autochess/character/golden_knight/ability/golden_knight_attack | 9c17865c-0a68-2c8b-6acf-305ddc860bf3","AbilityBornRef":"logic/autochess/character/golden_knight/ability/golden_knight_born | 9c17865c-459b-795b-0587-890c7d5f2918","AttackEffect":" | 5819723e-9940-0844-d9e1-7d7aa0f728e9"},
+		{"_c":"AutoChessMovement"},
+		{"_c":"Behavior","FSMData":"logic/autochess/fsm/shared/normal_character | d81930b5-4f30-e469-af4a-636df46a895f"},
+		{"_c":"Hitpoint"},
+		{"_c":"Transform"},
+		{"_c":"AutoChessUnit","Tid":"TID_AUTOCHESS_SET_1_GOLDEN_KNIGHT","Icon":"sc/ui_autochess_icons/ac_golden_knight | 49e9c85e-1ed1-49eb-a431-0e37d9afb462","ElixirCost":5,"Traits":["logic/autochess/traits/royal/trait_royal | cac04ecf-3391-620e-53d3-8d16338a38d8","logic/autochess/traits/assassin/trait_assassin | cac04ecf-b6a1-28ce-5644-4b1f682cd82c"]},
+		{"_c":"Buff"},
+		{
+			"_c":"Attribute",
+			"AttributeSheet":"logic/autochess/battle_rule/autochess_unit_attributes | ca8ffa0e-668e-7a3b-2682-12f8d3ddf546",
+			"AttributeOverrides":[{"Name":"movespeed","Value":[3000]},{"Name":"curhp","Value":[1000]},{"Name":"maxhp","Value":[1000],"LevelUpFactor":200}]
+		},
+		{"_c":"CircleCollision","Radius":500},
+		{"_c":"Display","Prefab":"sc3d/characters/goldenknight/chr_prefab_goldenknight | 28de9f14-68d5-76e5-c852-36be7d801aea"}
+	]
+}

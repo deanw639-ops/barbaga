@@ -1,0 +1,58 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"Node",
+				"pos":[0,0,0.30888057],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5008,
+						"MovieClip":"sc/chr_archer_evolution/archer_evolution_enemy_attack1_8 | 49e9c85e-2495-482b-8a3f-0e4e214dacbb",
+						"Layer":1,
+						"Loop":true,
+						"DrawShadow":true,
+						"ShadowScaleX":1,
+						"ShadowScaleY":0.984991,
+						"ShadowSkew":0.469418,
+						"Color":{"r":181,"g":76,"b":76}
+					}
+				]
+			},
+			{
+				"name":"Node.000",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/maps/base_arena/model/arena_battlefield | ec79f249-0be2-a981-ebfb-9cd4136a0531"}]
+			},
+			{
+				"name":"Node.001",
+				"pos":[1.7204093,0,0],
+				"rot":[51.1692,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5006,"Prefab":"sc3d/characters/archer/chr_prefab_archer | 28de9f14-be08-2c57-fe19-f3c0e4881efa"}]
+			},
+			{
+				"name":"Node.002",
+				"pos":[0,0,2.9958098],
+				"rot":[-29.308775,-40.311653,-23.569971],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":2,
+						"Color":{"r":255,"g":255,"b":255,"a":255},
+						"Ambient":{"r":178,"g":133,"b":133,"a":25}
+					}
+				]
+			}
+		]
+	}
+}

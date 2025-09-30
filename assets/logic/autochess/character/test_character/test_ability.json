@@ -1,0 +1,12 @@
+{
+	"AbilityFlow":"logic/autochess/character/test_character/test_ability_flow | d88fcdc1-9f80-f090-7fb1-53b5d662f719",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"AttributeOverrides":[
+		{"Name":"damage","Value":[5],"LevelUpFactor":140},
+		{"Name":"speed","Value":[0]},
+		{"Name":"range","Value":[2]},
+		{"Name":"damage","Value":[5],"LevelUpFactor":140},
+		{"Name":"speed","Value":[0]},
+		{"Name":"range","Value":[2]}
+	]
+}

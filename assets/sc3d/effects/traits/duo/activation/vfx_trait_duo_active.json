@@ -1,0 +1,81 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_groundglow",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/effects/traits/duo/particles/ps_trait_duo_active_groundglow | 21fb952f-0f5c-a28d-6f98-4538bb998488","Basis":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_backglow",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/effects/traits/duo/particles/ps_trait_duo_active_backglow | 21fb952f-f7d2-ee42-178b-e10423b526e9","Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_flash",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/traits/duo/particles/ps_trait_duo_active_flash | 21fb952f-7c0a-3d02-3c4c-81a0ada1e12a","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_aura_pivot",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1.3638027,1,1.3295867],
+				"children":[
+					{
+						"name":"vfx_aura",
+						"pos":[59604645e-15,4742068e-14,1],
+						"rot":[0,-89.99995,-89.99995],
+						"scl":[1,1,1],
+						"components":[
+							{"objectType":5001,"MinDeviceCap":2,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/traits/duo/materials/mat_trait_duo_active_aura | c0cd0c6d-781f-b76e-78df-c16bfa22e4b7"}]}
+						]
+					}
+				]
+			},
+			{
+				"name":"vfx_wave",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1.35,1.35,1.35],
+				"components":[
+					{"objectType":5001,"MinDeviceCap":2,"ShadowVisible":true,"Model":"sc3d/effects/mesh/circular/sm_circular_01 | ec79f249-e382-3c81-239f-0ad48abd2947","Geometries":[{"Name":"sm_circular_01","MaterialOverride":"sc3d/effects/traits/duo/materials/mat_trait_duo_active_wave | c0cd0c6d-ea73-3539-0a06-f2c8835fc581"}]}
+				]
+			},
+			{
+				"name":"vfx_chain_01",
+				"pos":[0,0,1],
+				"rot":[0,29.720198,0],
+				"scl":[1.4173789,1.4192668,2.841417],
+				"components":[
+					{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/effects/mesh/ring/sm_ring_cy_01 | ec79f249-c403-66cf-a421-a69826882084","Geometries":[{"Name":"sm_ring_cy_01","MaterialOverride":"sc3d/effects/traits/duo/materials/mat_trait_duo_active_chain | c0cd0c6d-ac29-7b2b-8c1a-f9f3caeeb0c9"}]}
+				]
+			},
+			{
+				"name":"vfx_chain_02",
+				"pos":[0,0,1],
+				"rot":[-0.37881696,-29.999996,-8.508162],
+				"scl":[1.3044633,1.3035909,2.5938344],
+				"components":[
+					{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/effects/mesh/ring/sm_ring_cy_01 | ec79f249-c403-66cf-a421-a69826882084","Geometries":[{"Name":"sm_ring_cy_01","MaterialOverride":"sc3d/effects/traits/duo/materials/mat_trait_duo_active_chain | c0cd0c6d-ac29-7b2b-8c1a-f9f3caeeb0c9"}]}
+				]
+			}
+		],
+		"components":[
+			{"objectType":5005},
+			{"objectType":5014,"timelines":[{"name":"vfx_trait_duo_active_timeline","asset":"sc3d/effects/traits/duo/activation/vfx_trait_duo_active_timeline | 0644802f-ce78-f3d4-2e4b-110ad13be333"}]},
+			{"objectType":5016,"TimelineName":"vfx_trait_duo_active_timeline"}
+		]
+	}
+}

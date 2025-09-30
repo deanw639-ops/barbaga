@@ -1,0 +1,24 @@
+{
+	"components":[
+		{"_c":"AutoChessMovement"},
+		{"_c":"Behavior","FSMData":"logic/autochess/fsm/shared/normal_character | d81930b5-b4a1-e1d1-b47c-e9aa95630d92"},
+		{"_c":"Buff"},
+		{"_c":"Ability"},
+		{"_c":"Hitpoint"},
+		{
+			"_c":"AutoChessUnit",
+			"RandomTraitCount":2,
+			"ElixirCost":2,
+			"Traits":["logic/autochess/traits/ace/trait_ace | cac04ecf-aaa7-34bd-0a5b-58e37b6cde5d","logic/autochess/traits/assassin/trait_assassin | cac04ecf-4cab-e8e5-0c33-f9499ae99f4b","logic/autochess/traits/brawler/trait_brawler | cac04ecf-3225-6ad6-d261-37ac9f607b54","logic/autochess/traits/clan/trait_clan | cac04ecf-8ae7-ed88-2ad6-00660df44299","logic/autochess/traits/l_squad/trait_l_squad | cac04ecf-6a4c-7f7e-8af6-1780784b1fff","logic/autochess/traits/thrower/trait_thrower | cac04ecf-a61e-6383-460b-c8f95acc8a08","logic/autochess/traits/undead/trait_undead | cac04ecf-546d-669a-1444-f288ec415084","logic/autochess/traits/goblin/trait_goblin | cac04ecf-98fa-aba2-18b3-31b034d6c6aa","logic/autochess/traits/ranger/trait_ranger | cac04ecf-e0cc-7dc9-6080-f74c56736312","logic/autochess/traits/juggernaut/trait_juggernaut | cac04ecf-a249-e1ad-c240-146d5600b500",
+				"logic/autochess/traits/royal/trait_royal | cac04ecf-6694-641c-8633-fde0a1759b46"]
+		},
+		{"_c":"Transform"},
+		{"_c":"Display","Prefab":"sc3d/characters/archer/chr_prefab_archer | 28de9f14-6a8d-b374-0a02-a4a32d179239"},
+		{
+			"_c":"Attribute",
+			"AttributeSheet":"logic/autochess/battle_rule/autochess_unit_attributes | ca8ffa0e-2ea7-774c-8e3d-958e2bc9145b",
+			"AttributeOverrides":[{"Name":"movespeed","Value":[0]},{"Name":"maxhp","Value":[600],"LevelUpFactor":240},{"Name":"curhp","Value":[600]}]
+		},
+		{"_c":"CircleCollision","Radius":500}
+	]
+}

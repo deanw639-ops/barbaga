@@ -1,0 +1,20 @@
+{
+	"r":{
+		"name":"electro_wizard_energy_aoe_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[600,560],"m_nextNodeID":1001}},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1001,
+					"pos":[820,580],
+					"m_duration":1000,
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":4,"node_action_obj":{"m_duration":1000,"m_track":1,"BuffAsset":" | 783f1efc-da1d-0466-1afc-d395a3c2b883","BuffDuration":1000,"TargetType":1,"CustomTargetVar":{}}}
+					]
+				}
+			}
+		]
+	}
+}

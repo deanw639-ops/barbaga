@@ -1,0 +1,32 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/props/chest_goblins_horns/model/prop_chest_goblins_horns | ec79f249-3592-6892-9591-1964b5561abe"}]
+			},
+			{
+				"name":"light",
+				"pos":[0,0,0],
+				"rot":[-25.419376,-4.0333486,13.045254],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":3,
+						"Color":{"r":255,"g":255,"b":255,"a":255},
+						"Ambient":{"r":25,"g":25,"b":25,"a":25}
+					}
+				]
+			}
+		]
+	}
+}

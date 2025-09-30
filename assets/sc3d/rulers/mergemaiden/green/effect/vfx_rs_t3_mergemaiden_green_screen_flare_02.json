@@ -1,0 +1,63 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"Weapon_02",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"children":[
+					{
+						"name":"vfx_2_gem_loop",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"Particle":"sc3d/rulers/mergemaiden/green/effect/partricles/ps_rs_t3_mergemaiden_green_2_gem_loop | 21fb952f-0ce0-3a6d-2cf8-b9a9e17e07ac","FollowAngle":true,"FollowScale":true,"Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_2_gem_loop_add",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/rulers/mergemaiden/green/effect/partricles/ps_rs_t3_mergemaiden_green_2_gem_loop_add | 21fb952f-08c6-6017-a86c-db74f762ac45","FollowAngle":true,"FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_2_gem_loop_star",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/rulers/mergemaiden/green/effect/partricles/ps_rs_t3_mergemaiden_green_2_gem_loop_twinkle | 21fb952f-5e28-3c91-3ecd-3252dbe8c689","FollowAngle":true,"FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_2_gem_glow_flicking",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"Particle":"sc3d/rulers/mergemaiden/green/effect/partricles/ps_rs_t3_mergemaiden_green_2_gem_glow_flicking | 21fb952f-b70f-f552-d746-0d99584620e7","FollowAngle":true,"FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_2_gem_star_01",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/rulers/mergemaiden/green/effect/partricles/ps_rs_t3_mergemaiden_green_2_gem_twinkles_01 | 21fb952f-cdb3-36d0-add5-13ccb092d433","FollowAngle":true,"FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+					}
+				],
+				"components":[{"objectType":5012,"BoneName":"Weapon_02"}]
+			},
+			{
+				"name":"vfx_helix_01",
+				"pos":[0.31,0,1.49],
+				"rot":[0,0.43033445,0],
+				"scl":[1.0009172,1.0000001,1.0359297],
+				"components":[{"objectType":5004,"Particle":"sc3d/rulers/mergemaiden/green/effect/partricles/ps_rs_t3_mergemaiden_green_2_helix_01 | 21fb952f-cb80-3e10-cb9f-0dfaf396d99f","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

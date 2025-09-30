@@ -1,0 +1,42 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":25,
+		"emitterDelay":0.075,
+		"lifetime":[0.5442709,0.0052083433,0.5416667,0.9635417,0.6,1.8],
+		"lifetimeJitter":0.2,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{
+				"__class":"SpawnPlanar",
+				"spawnMinSize":[0,0.43489584,0.4088542,0.9713542,0,1.5],
+				"spawnMaxSize":[0,0.48177084,0.2994792,0.9947917,1.7,4.5],
+				"minAngle":55,
+				"maxAngle":125,
+				"minSpeedXY":1,
+				"maxSpeedXY":1.5,
+				"minSpeedZ":1,
+				"maxSpeedZ":1.5,
+				"randomAngle":true
+			},
+			{"__class":"SpawnRate","duration":0.55,"spawnRate":25}
+		]
+	},
+	"render":{
+		"globalScale":0.1,
+		"scale":[0,0.29427084,0.2760417,0.99479175,0.4,1.4],
+		"scaleJitter":0.15,
+		"color":[0.2734375,0.08333334,0.3541667,1.0026042,[1,0.2,0.05],[0.2,0.2,0.05]],
+		"alpha":[0.421875,-0.010416627,0.3541667,0.98697925,0.25,0],
+		"gradient":[{"a":1},{"offset":1,"r":1,"g":1,"b":1,"a":1}],
+		"angle":360,
+		"angleJitter":360,
+		"rotationSpeed":30,
+		"rotationSpeedJitter":-30,
+		"orientToDirection":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/effects_autochess/gen_dust_trail | 49e9c85e-165e-4cb1-91bf-90ab9a3938cf"]
+}

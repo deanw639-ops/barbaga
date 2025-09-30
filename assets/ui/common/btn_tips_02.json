@@ -1,0 +1,25 @@
+{
+	"root":{
+		"uuid":"ef66a73a-0262-9c8d-bbec-329b0e1aba34",
+		"comps":[{"_t":"Button","size":{"x":28,"y":28},"pivot":{},"resize_method":1}],
+		"children":[
+			{
+				"name":"_clip",
+				"uuid":"dcb6a303-dcaf-15e7-631b-65fff41bcbb2",
+				"comps":[
+					{"_t":"MovieClip","resource_mc":"sc/ui_autochess_ingame/btn_tips_02 | 49e9c85e-6ea7-4278-a4fa-6c0413cf3290"},
+					{
+						"_t":"Constraint",
+						"rules":[
+							{"_t":"EdgeAlignment"},
+							{"_t":"EdgeAlignment","edge":1,"anchor":1,"pivot":1},
+							{"_t":"EdgeAlignment","edge":2},
+							{"_t":"EdgeAlignment","edge":3,"anchor":1,"pivot":1}
+						]
+					}
+				]
+			}
+		]
+	},
+	"version":2
+}

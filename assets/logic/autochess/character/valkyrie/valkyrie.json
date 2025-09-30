@@ -1,0 +1,18 @@
+{
+	"components":[
+		{"_c":"Ability","AbilityBaseRef":"logic/autochess/character/valkyrie/ability/valkyrie_attack | 9c17865c-80cc-654a-00e6-428fef7fbc5d","AttackEffect":" | 5819723e-9940-0844-d9e1-7d7aa0f728e9"},
+		{"_c":"AutoChessMovement"},
+		{"_c":"Behavior","FSMData":"logic/autochess/fsm/shared/normal_character | d81930b5-4f30-e469-af4a-636df46a895f"},
+		{"_c":"Hitpoint"},
+		{"_c":"Transform"},
+		{"_c":"AutoChessUnit","Tid":"TID_AUTOCHESS_SET_1_VALKYRIE","Icon":"sc/ui_autochess_icons/ac_valkyrie | 49e9c85e-7c25-4497-b13f-4da0a2049553","Traits":["logic/autochess/traits/clan/trait_clan | cac04ecf-b81f-ebd2-f8b7-d21665c82cb1","logic/autochess/traits/l_squad/trait_l_squad | cac04ecf-28ca-202f-88f8-8cc8c129ec55"]},
+		{"_c":"Buff"},
+		{
+			"_c":"Attribute",
+			"AttributeSheet":"logic/autochess/battle_rule/autochess_unit_attributes | ca8ffa0e-668e-7a3b-2682-12f8d3ddf546",
+			"AttributeOverrides":[{"Name":"movespeed","Value":[3000]},{"Name":"curhp","Value":[1058]},{"Name":"maxhp","Value":[1058],"LevelUpFactor":200}]
+		},
+		{"_c":"CircleCollision","Radius":500},
+		{"_c":"Display","Prefab":"sc3d/characters/valkyrie/chr_prefab_valkyrie | 28de9f14-840a-e8e5-24c6-a03f66766226"}
+	]
+}

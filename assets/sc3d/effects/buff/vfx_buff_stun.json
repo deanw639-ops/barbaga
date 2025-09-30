@@ -1,0 +1,31 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_stun",
+				"pos":[0,0,2.1],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5008,
+						"MinDeviceCap":-1,
+						"MovieClip":"sc/vfx_autochess/vmc_mega_knight_def_super_stun | 49e9c85e-255d-4a48-867b-65decad1a454",
+						"Layer":1,
+						"Loop":true,
+						"ShadowScaleX":1,
+						"ShadowScaleY":0.6,
+						"ShadowSkew":0.13,
+						"Offset":[0,0,0]
+					}
+				]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

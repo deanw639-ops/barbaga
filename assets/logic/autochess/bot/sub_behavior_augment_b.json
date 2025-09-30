@@ -1,0 +1,35 @@
+{
+	"r":{
+		"version":1,
+		"name":"sub_behavior_augment_b",
+		"root":"e1df7a48-4cdd-99d7-3a0b-4fe6daf426a3",
+		"nodes":[
+			{"type":"LogicBTSelector","id":"e1df7a48-4cdd-99d7-3a0b-4fe6daf426a3","name":"LogicBTSelector","posX":260,"children":["9b8e296c-21ac-41d6-28c1-d49f266e66ac"]},
+			{
+				"type":"LogicAutoChessBTCheckAbility",
+				"id":"9b8e296c-21ac-41d6-28c1-d49f266e66ac",
+				"name":"LogicAutoChessBTCheckAbility",
+				"posX":580,
+				"posY":-30,
+				"ability":1,
+				"refs":["logic/autochess/augments/augment_basic/first_free/augment_first_free | 8f8887e2-2a8e-f4b7-4af2-ab171b3cd0a9","logic/autochess/augments/augment_basic/first_pick/augment_first_pick | 8f8887e2-5e53-30a8-de0c-34026bab6e34"],
+				"children":["623aa828-5d06-c272-7168-075f945bc616"]
+			},
+			{
+				"type":"LogicAutoChessBTCheckValue",
+				"id":"623aa828-5d06-c272-7168-075f945bc616",
+				"name":"LogicAutoChessBTCheckValue",
+				"posX":950,
+				"posY":-30,
+				"m_op":2,
+				"value1":{"ValueType":1,"BlackboardValue":18},
+				"value2":{"ValueType":3},
+				"children":["442c3d5f-2b49-4fa3-ea09-f04c914c1557"]
+			},
+			{"type":"LogicBTSequence","id":"442c3d5f-2b49-4fa3-ea09-f04c914c1557","name":"LogicBTSequence","posX":1300,"posY":-30,"children":["6f946705-84ac-55b7-dff0-fce5c517b768","2c5c0fdf-1c71-ce34-f21c-e47edb022fe7","700ef699-3f41-865b-4b8c-2e1c4292ead8"]},
+			{"type":"LogicAutoChessBTTaskSelectCandidate","id":"6f946705-84ac-55b7-dff0-fce5c517b768","name":"LogicAutoChessBTTaskSelectCandidate","posX":1650,"posY":-120,"strategy":2},
+			{"type":"LogicAutoChessBTTaskBuyCandidate","id":"2c5c0fdf-1c71-ce34-f21c-e47edb022fe7","name":"LogicAutoChessBTTaskBuyCandidate","posX":1650,"posY":-30},
+			{"type":"LogicAutoChessBTTaskSetBlackboard","id":"700ef699-3f41-865b-4b8c-2e1c4292ead8","name":"LogicAutoChessBTTaskSetBlackboard","posX":1650,"posY":60,"key":18,"value":{"ValueType":3}}
+		]
+	}
+}

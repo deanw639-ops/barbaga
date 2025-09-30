@@ -1,0 +1,6 @@
+{
+	"TID":"TID_TRAIT_RANGER",
+	"DescTID":"TID_TRAIT_RANGER_DES",
+	"Icon":"sc/ui_trait_icon/trait_icon_ranger | 49e9c85e-b8e2-40fc-a08e-2765e5e25257",
+	"Tiers":[{"DescTid":"TID_TRAIT_RANGER_DES_A","MinUnits":3,"UnitEffects":["logic/autochess/traits/ranger/trait_ranger_effect_1 | d88fcdc1-9085-3e00-f0ea-81605b103aa0"],"ActivationVfx":"sc3d/effects/traits/ranger/activation/vfx_trait_ranger_active | 28de9f14-b554-a307-5520-6c8f7a59d246"}]
+}

@@ -1,0 +1,3 @@
+{
+	"components":[{"_c":"Transform"},{"_c":"AOE","AoeFlowRef":"logic/autochess/character/electro_giant/aoe/electro_giant_aoe_flow | d88fcdc1-bc7e-e183-3c36-838036a3c469","Range":"logic/autochess/ranges/circle_1 | 39ddd5c6-e3e0-280c-6377-bf17b8189bb6","RefreshTargetInterval":2000,"TargetFilter":"logic/autochess/filter/enemy_with_invisible | 3508bc9a-9e58-a5f6-5e4b-8e7dcaf3da2c"},{"_c":"Display","Prefab":"sc3d/characters/electrogiant/effect/prefabs/vfx_electrogiant_def_super_area | 28de9f14-eb8e-ac9d-4bf3-f4936869aed2"}]
+}

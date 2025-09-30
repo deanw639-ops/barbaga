@@ -1,0 +1,26 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":10,
+		"lifetime":0.17,
+		"lifetimeJitter":0.075,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[{"__class":"SpawnRate","duration":0.6,"spawnRate":45,"spawnRateJitter":1},{"__class":"SpawnLocation","spawnShape":2,"spawnMinSize":0.4,"spawnMaxSize":0.75}]
+	},
+	"render":{
+		"globalScale":0.1,
+		"scale":[0.06770837,0.48177087,0.3541667,0.9557292,0.05,0.17],
+		"scaleJitter":0.05,
+		"color":[[0,0.5,1],[0,0,1]],
+		"alpha":1,
+		"gradient":[{"a":1},{"offset":1,"r":1,"g":1,"b":1,"a":1}],
+		"angleJitter":360,
+		"rotationSpeed":[0.14583334,0.8177084,0.2604167,0.9401042,720,10],
+		"rotationSpeedJitter":[0.052083343,0.8098959,0.20572919,0.9479167,360,0],
+		"trailDuration":1,
+		"trailWidth":1,
+		"blendMode":2
+	},
+	"movieclip":["sc/vfx_autochess/vmc_ra_t3_king_levelup_01_pjt_elec_01 | 49e9c85e-4c98-4ca2-9926-a53a528c6c54","sc/vfx_autochess/vmc_ra_t3_king_levelup_01_pjt_elec_02 | 49e9c85e-9ab2-4f8b-bbc8-ec482bf31a48","sc/vfx_autochess/vmc_ra_t3_king_levelup_01_pjt_elec_03 | 49e9c85e-43e5-45ed-9379-eae586af41b3","sc/vfx_autochess/vmc_ra_t3_king_levelup_01_pjt_elec_04 | 49e9c85e-8540-46f8-aa62-c86401b7e0dd","sc/vfx_autochess/vmc_ra_t3_king_levelup_01_pjt_elec_05 | 49e9c85e-bfcf-421d-852c-8582b85bceb2","sc/vfx_autochess/vmc_ra_t3_king_levelup_01_pjt_elec_06 | 49e9c85e-fc38-4c06-86cb-629e7e98878d","sc/vfx_autochess/vmc_ra_t3_king_levelup_01_pjt_elec_03 | 49e9c85e-43e5-45ed-9379-eae586af41b3","sc/vfx_autochess/vmc_ra_t3_king_levelup_01_pjt_elec_04 | 49e9c85e-8540-46f8-aa62-c86401b7e0dd"]
+}

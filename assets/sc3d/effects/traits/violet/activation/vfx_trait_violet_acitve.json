@@ -1,0 +1,47 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_ground",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/traits/violet/particles/ps_trait_violet_active_ground | 21fb952f-d098-221b-70a2-c7a8ee7db8e9","Basis":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_active_back",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/traits/violet/particles/ps_trait_violet_active_back | 21fb952f-16cb-a57c-d6a8-6b41ffe93b30","Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_shockwave",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1.35,1.3499057,1],
+				"components":[
+					{"objectType":5001,"MinDeviceCap":2,"ShadowVisible":true,"Model":"sc3d/effects/mesh/ring/sm_ring_01 | ec79f249-9a94-fb91-3a6e-ab4796607dae","Geometries":[{"Name":"sm_ring_01","MaterialOverride":"sc3d/effects/traits/violet/materials/mat_trait_violet_acitve_shockwave | c0cd0c6d-2ab7-36ab-6ab8-0ed3bdc6e86e"}]},
+					{"objectType":5015,"Lifetime":1}
+				]
+			},
+			{
+				"name":"vfx_active",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/violet/particles/ps_triat_violet_acitve_impact | 21fb952f-9f34-7c19-3fa1-4fd37b9cbd25","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[
+			{"objectType":5005},
+			{"objectType":5014,"timelines":[{"name":"vfx_trait_duo_active_timeline","asset":"sc3d/effects/traits/violet/activation/vfx_trait_violet_active_timeline | 0644802f-b2c6-a364-3293-03dcd096191e"}]},
+			{"objectType":5016,"TimelineName":"vfx_trait_duo_active_timeline"}
+		]
+	}
+}

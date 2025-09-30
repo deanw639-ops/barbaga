@@ -1,0 +1,40 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_hit",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1.35,1.35,1.35],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/archerqueen/effect/particles/ps_archerqueen_def_super_hit | 21fb952f-8c13-63e2-6c34-3fe1a178155e","FollowAngle":true,"FollowScale":true,"Layer":1,"SimulationSpace":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_hit_particle",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1.78,1.78,1.78],
+				"components":[
+					{
+						"objectType":5004,
+						"MinDeviceCap":2,
+						"Particle":"sc3d/characters/archerqueen/effect/particles/ps_archerqueen_def_super_hit_particle | 21fb952f-b72f-b647-d7ff-cac10fa7358c",
+						"FollowAngle":true,
+						"FollowScale":true,
+						"Layer":1,
+						"SimulationSpace":1,
+						"Offset":[0,0,0]
+					}
+				]
+			}
+		],
+		"components":[
+			{"objectType":5005},
+			{"objectType":5013,"DelayEntries":[{"NodePath":"vfx_hit_particle","DelayTime":0.15}]}
+		]
+	}
+}

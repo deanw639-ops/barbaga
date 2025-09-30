@@ -1,0 +1,62 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[-90,0,0],
+				"scl":[1,1,1],
+				"children":[
+					{
+						"name":"Node",
+						"pos":[0,0,0],
+						"rot":[90,180,-180],
+						"scl":[1,1,1],
+						"components":[{"objectType":5006,"Prefab":"sc3d/rulers/mergemaiden/default/effect/vfx_rs_t4_mergemaiden_def_screen_gem_idle | 28de9f14-78fe-b48b-78b4-84c73dda0201"}]
+					}
+				],
+				"components":[
+					{
+						"objectType":5001,
+						"ShadowVisible":true,
+						"Model":"sc3d/rulers/mergemaiden/default/model/chr_mergemaiden_rig | ec79f249-79ea-2dd8-5918-d32037534444",
+						"Geometries":[{"Name":"gem_LOD0.001","MaterialOverride":"sc3d/maps/ruler_stand/mergemaiden/materials/mat_gem | c0cd0c6d-e48d-2728-24cf-08aa436a8ff7","GeomIndex":2},{"Name":"MergeMaiden__LOD0","MaterialOverride":"sc3d/rulers/mergemaiden/default/materials/mat_mergemaiden | c0cd0c6d-6be7-ad44-cb60-348db93b459a","GeomIndex":3}]
+					},
+					{"objectType":5003,"AsmAsset":"sc3d/rulers/mergemaiden/default/animation/asm_mergemaiden_collection | defe63bc-4e47-b4f3-2e0e-8cb9073d5633"}
+				]
+			},
+			{
+				"name":"camera.000",
+				"pos":[0,1.6500001,6.514351],
+				"rot":[-84.699615,-179.9999,179.9999],
+				"scl":[1,1,1],
+				"components":[{"objectType":5011,"Fov":37.7341,"Near":2,"Far":1000}]
+			},
+			{
+				"name":"light",
+				"pos":[0,0,0],
+				"rot":[-23.307737,-160.51775,130.627],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":3.5,
+						"MainLight":true,
+						"Color":{"r":131,"g":131,"b":131,"a":255},
+						"Ambient":{"r":106,"g":98,"b":116,"a":25}
+					}
+				]
+			}
+		],
+		"components":[
+			{"objectType":5005},
+			{"objectType":5014,"timelines":[{"name":"01","asset":"sc3d/rulers/mergemaiden/default/rul_mergemaiden | 0644802f-b500-af5a-35f3-e9dbb0e60705"},{"name":"02","asset":"sc3d/rulers/mergemaiden/default/rul_mergemaiden | 0644802f-b500-af5a-35f3-e9dbb0e60705"}]},
+			{"objectType":5016,"TimelineName":"01"}
+		]
+	}
+}

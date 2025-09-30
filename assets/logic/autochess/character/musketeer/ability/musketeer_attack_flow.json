@@ -1,0 +1,42 @@
+{
+	"r":{
+		"name":"musketeer_attack_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[180,240],"m_nextNodeID":1001}},
+			{
+				"obj":{
+					"name":"WindUp",
+					"id":1001,
+					"pos":[390,240],
+					"m_duration":450,
+					"m_nextNodeID":1002,
+					"node_actions":[{"node_action_type":2,"node_action_obj":{"m_duration":450,"m_track":1,"AnimName":"AttackWaveup"}},{"node_action_type":39,"node_action_obj":{"m_track":2,"ability_phase":"PHASE_WINDUP"}}]
+				}
+			},
+			{
+				"obj":{
+					"name":"Loop",
+					"id":1002,
+					"pos":[570,240],
+					"m_nextNodeID":1003,
+					"node_actions":[{"node_action_type":27,"node_action_obj":{"m_track":2}},{"node_action_type":39,"node_action_obj":{"m_track":1,"ability_phase":"PHASE_LOOP"}}]
+				}
+			},
+			{
+				"obj":{
+					"name":"WindDown",
+					"id":1003,
+					"pos":[750,240],
+					"m_duration":550,
+					"m_nextNodeID":1004,
+					"node_actions":[
+						{"node_action_type":2,"node_action_obj":{"m_duration":550,"m_track":1,"AnimName":"AttackWavedown"}},
+						{"node_action_type":8,"node_action_obj":{"m_duration":1000,"m_track":2,"ProjectileAsset":"logic/autochess/character/musketeer/projectile/musketeer_attack_projectile | 4d60853b-c6e7-b4a5-06e1-4824731a5207","CustomProjectileCount":{"Value":1}}},
+						{"node_action_type":39,"node_action_obj":{"m_track":3,"ability_phase":"PHASE_WINDDOWN"}}
+					]
+				}
+			},
+			{"obj":{"name":"CoolDown","id":1004,"pos":[890,240],"m_nextNodeID":-1}}
+		]
+	}
+}

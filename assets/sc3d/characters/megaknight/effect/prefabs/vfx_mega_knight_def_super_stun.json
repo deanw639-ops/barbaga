@@ -1,0 +1,19 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_stun",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/megaknight/effect/particles/ps_mega_knight_def_super_stun | 21fb952f-c027-bdd3-e047-d6190ee66038","Layer":1}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

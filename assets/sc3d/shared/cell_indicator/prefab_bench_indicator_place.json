@@ -1,0 +1,18 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"Sprite",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1.9,1.9,1.9],
+				"components":[{"objectType":5008,"MovieClip":"sc/ui_autochess_ingame_indicator/indicator_place_bench | 49e9c85e-e977-4e1f-962a-ea8f8f35a5df","GroundBasis":true,"Loop":true}]
+			}
+		]
+	}
+}

@@ -1,0 +1,6 @@
+{
+	"TID":"TID_TRAIT_GOBLIN",
+	"DescTID":"TID_TRAIT_GOBLIN_DES",
+	"Icon":"sc/ui_trait_icon/trait_icon_goblin | 49e9c85e-bcbe-4b79-a98c-c2b556753cdd",
+	"Tiers":[{"DescTid":"TID_TRAIT_GOBLIN_DES_A","MinUnits":2,"PlayerEffects":["logic/autochess/traits/goblin/trait_goblin_effect_1 | 7c56ba3f-b22d-7058-721c-34a7dc8ba53d"],"ActivationVfx":"sc3d/effects/traits/goblin/activation/vfx_trait_goblin_active | 28de9f14-82a3-74ad-2282-50273bc197ed"},{"DescTid":"TID_TRAIT_GOBLIN_DES_B","MinUnits":4,"PlayerEffects":["logic/autochess/traits/goblin/trait_goblin_effect_2 | 7c56ba3f-07cc-72db-e760-b5240dd4f132"],"ActivationVfx":"sc3d/effects/traits/goblin/activation/vfx_trait_goblin_active | 28de9f14-82a3-74ad-2282-50273bc197ed"}]
+}

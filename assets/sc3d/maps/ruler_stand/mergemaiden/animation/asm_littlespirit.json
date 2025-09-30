@@ -1,0 +1,19 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"BasicIdle","Animation":"sc3d/maps/ruler_stand/mergemaiden/animation/littlespiritdragon_idle | ec79f249-d80a-b713-584f-36ed9bfc7596","StartFrame":0,"EndFrame":40},
+		{"Type":"AnimClip","Name":"Idlebreak01","Animation":"sc3d/maps/ruler_stand/mergemaiden/animation/littlespiritdragon_idlebreak01 | ec79f249-e786-f74a-4705-0685a7e5a4a1"},
+		{
+			"Type":"AnimClip",
+			"Name":"Idlebreak02",
+			"Animation":"sc3d/maps/ruler_stand/mergemaiden/animation/littlespiritdragon_idlebreak02 | ec79f249-ac31-7be3-ec32-45296fc8a1d7",
+			"Events":[{"Event":"Effect","Effect":"sc3d/maps/ruler_stand/mergemaiden/effect/vfx_rb_empress_def_dragon_01 | 28de9f14-af63-20f3-4f7e-c2186996c498","FireAndForget":true,"Frame":12,"NotLooped":true}]
+		},
+		{
+			"Type":"Random",
+			"Name":"Idle",
+			"SubStates":["BasicIdle","BasicIdle","BasicIdle","BasicIdle","BasicIdle","Idlebreak02","BasicIdle","BasicIdle","Idlebreak01","BasicIdle",
+				"BasicIdle","BasicIdle","BasicIdle","BasicIdle","BasicIdle","BasicIdle","Idlebreak01","BasicIdle"]
+		}
+	],
+	"DefaultState":"Idle"
+}

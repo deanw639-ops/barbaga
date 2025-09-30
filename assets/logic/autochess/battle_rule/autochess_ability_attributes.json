@@ -1,0 +1,12 @@
+{
+	"Attributes":[
+		{"Name":"damage","NameTID":"TID_AUTOCHESS_UNIT_ATTR_DMG_TITLE","MetaGrowthAttrName":"damagemetagrowth","Icon":"sc/ui_autochess_ingame/stats_damage | 49e9c85e-4b16-457b-b0e1-8b698910d4e6","Value":[0]},
+		{"Name":"damagemetagrowth","Value":[2],"Unit":9},
+		{"Name":"speed","NameTID":"TID_AUTOCHESS_UNIT_ATTR_AS_TITLE","Icon":"sc/ui_autochess_ingame/stats_speedHit | 49e9c85e-75f0-406e-becf-4e19feb6689b","Value":[100],"ValueMultiplier":1000,"Unit":17},
+		{"Name":"range","NameTID":"TID_AUTOCHESS_UNIT_ATTR_RANGE_TITLE","Icon":"sc/ui_autochess_ingame/stats_range | 49e9c85e-3e90-40d4-bd2d-97d1c2a701d1","Value":[1]},
+		{"Name":"criticalrate","NameTID":"TID_AUTOCHESS_UNIT_ATTR_CRITICAL_TITLE","Icon":"sc/ui_autochess_ingame/stats_critical | 49e9c85e-b74f-4b58-a3ac-7f05abdeb7ca","Value":[0],"Unit":10},
+		{"Name":"criticalvalue","Value":[0]},
+		{"Name":"energycost","Value":[0]},
+		{"Name":"targetcount","Value":[0]}
+	]
+}

@@ -1,0 +1,33 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"light",
+				"pos":[0,0,0],
+				"rot":[-23.307735,-160.51775,130.627],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":3,
+						"MainLight":true,
+						"Color":{"r":135,"g":155,"b":157,"a":255},
+						"Ambient":{"r":124,"g":107,"b":120,"a":25}
+					}
+				]
+			},
+			{
+				"name":"camera",
+				"pos":[0,1.6500001,6.514351],
+				"rot":[-84.699615,-179.9999,179.9999],
+				"scl":[1,1,1],
+				"components":[{"objectType":5011,"Fov":37.7341,"Near":2,"Far":1000}]
+			}
+		]
+	}
+}

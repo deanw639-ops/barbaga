@@ -1,0 +1,31 @@
+{
+	"r":{
+		"name":"executioner_attack_projectile_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[390,450],"m_nextNodeID":1002}},
+			{
+				"obj":{
+					"name":"dohurt",
+					"id":1002,
+					"pos":[980,460],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":1,"node_action_obj":{"m_duration":1000,"m_track":1,"Damage":{"VariableName":"0"}}}
+					]
+				}
+			},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1003,
+					"pos":[620,910],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":17,"node_action_obj":{"m_duration":1000,"m_track":1,"AbsorbVFX":"sc3d/effects/traits/ace/healing/vfx_trait_ace_healing | 28de9f14-85fd-a913-8521-77fb297d158d","HPAbsorbRawValue":{"VariableName":"dmg"}}}
+					]
+				}
+			},
+			{"type":2,"obj":{"name":"OnHitNode","id":2000,"pos":[390,830],"m_nextNodeID":1003,"pvar":"dmg"}}
+		]
+	}
+}

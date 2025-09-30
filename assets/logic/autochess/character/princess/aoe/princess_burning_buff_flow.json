@@ -1,0 +1,31 @@
+{
+	"r":{
+		"name":"princess_burning_buff",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[217,723],"m_nextNodeID":1001}},
+			{
+				"obj":{
+					"name":"math",
+					"id":1001,
+					"pos":[400,740],
+					"m_nextNodeID":1002,
+					"node_actions":[
+						{"node_action_type":6,"node_action_obj":{"m_duration":1000,"m_track":1,"BlackboardInputs":["attr_all_maxhp"],"Expression":{"m_raw":"percent(10,input(0))/6"},"Result":{"VariableName":"burning_dmg"}}}
+					]
+				}
+			},
+			{
+				"obj":{
+					"name":"dmg",
+					"id":1002,
+					"pos":[690,840],
+					"m_duration":1005,
+					"m_nextNodeID":1001,
+					"node_actions":[
+						{"node_action_type":1,"node_action_obj":{"m_duration":1000,"m_track":1,"UseCustomDamage":true,"Damage":{"VariableName":"burning_dmg"}}}
+					]
+				}
+			}
+		]
+	}
+}

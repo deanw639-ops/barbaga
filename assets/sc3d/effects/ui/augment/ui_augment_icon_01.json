@@ -1,0 +1,40 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"glow",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[4,4,4],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/ui/augment/particles/ui_ingame_augment_burst_glow | 21fb952f-735c-fe82-d352-c8478a3896eb","FollowScale":true,"Layer":2,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"burst_01",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.3,0.3,0.3],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/ui/augment/particles/ui_ingame_augment_burst_01 | 21fb952f-9566-65e8-55df-8c15eef1d8fc","FollowScale":true,"Layer":2,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"burst_02",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.5,0.5,0.5],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/ui/augment/particles/ui_ingame_augment_burst_02 | 21fb952f-6edb-a177-ee2a-873a8c633dea","FollowScale":true,"Layer":2,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"circle",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/ui/augment/particles/ui_ingame_augment_burst_circle | 21fb952f-16cb-35b1-f6a5-f058e1c28875","FollowScale":true,"Layer":2,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

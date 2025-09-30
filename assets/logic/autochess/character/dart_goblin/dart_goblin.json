@@ -1,0 +1,18 @@
+{
+	"components":[
+		{"_c":"Ability","AbilityBaseRef":"logic/autochess/character/dart_goblin/ability/dart_goblin_attack | 9c17865c-5569-b194-d5a1-b834030351aa","AttackEffect":" | 5819723e-9940-0844-d9e1-7d7aa0f728e9"},
+		{"_c":"AutoChessMovement"},
+		{"_c":"Behavior","FSMData":"logic/autochess/fsm/shared/normal_character | d81930b5-4f30-e469-af4a-636df46a895f"},
+		{"_c":"Hitpoint"},
+		{"_c":"Transform"},
+		{"_c":"AutoChessUnit","Tid":"TID_AUTOCHESS_SET_1_DART_GOBLIN","Icon":"sc/ui_autochess_icons/ac_dart_goblin | 49e9c85e-41ce-47de-9292-a62f3dc3cecc","Traits":["logic/autochess/traits/goblin/trait_goblin | cac04ecf-c366-3139-a38b-12051df0a53a","logic/autochess/traits/ranger/trait_ranger | cac04ecf-9058-ad17-9083-3fbc32620c00"]},
+		{"_c":"Buff"},
+		{
+			"_c":"Attribute",
+			"AttributeSheet":"logic/autochess/battle_rule/autochess_unit_attributes | ca8ffa0e-668e-7a3b-2682-12f8d3ddf546",
+			"AttributeOverrides":[{"Name":"movespeed","Value":[3000]},{"Name":"curhp","Value":[529]},{"Name":"maxhp","Value":[529],"LevelUpFactor":200}]
+		},
+		{"_c":"CircleCollision","Radius":500},
+		{"_c":"Display","Prefab":"sc3d/characters/dartgoblin/chr_prefab_dartgoblin | 28de9f14-95c2-2beb-b5d3-c9ce63ec325e"}
+	]
+}

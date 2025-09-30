@@ -1,0 +1,32 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.9,0.9,0.9],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/characters/musketeer/model/chr_musketeer_rig_lod1 | ec79f249-7c0e-abb6-3cd1-a6ba62442637"},{"objectType":5003,"AsmAsset":"sc3d/characters/musketeer/animation/asm_musketeer | defe63bc-03be-2d14-e337-a095dba3544c"}]
+			},
+			{
+				"name":"Node",
+				"pos":[0,0,0],
+				"rot":[-30.000006,-179.99998,6.600021],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":2,
+						"Color":{"r":204,"g":177,"b":148,"a":255},
+						"Ambient":{"r":28,"g":13,"b":48,"a":25}
+					}
+				]
+			}
+		]
+	}
+}

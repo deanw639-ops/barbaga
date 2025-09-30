@@ -1,0 +1,10 @@
+{
+	"NameTID":"TID_AUGMENT_BIG_PARTY_TITLE",
+	"DescTID":"TID_AUGMENT_BIG_PARTY_DES",
+	"Icon":"sc/ui_autochess_icons/augment_icon_big_party | 49e9c85e-c962-4119-b5e5-02bc3d45a458",
+	"Weight":10,
+	"Rules":[
+		{"RuleType":1,"AttributeName":"PartySize","AttributeValueType":1,"AttributeValue":{"Value":[6,6,6,6,6,6]}},
+		{"RuleType":1,"AttributeName":"PartySizeForRound","AttributeValueType":1,"AttributeValue":{"Value":[6,6,6,6,6,6]}}
+	]
+}

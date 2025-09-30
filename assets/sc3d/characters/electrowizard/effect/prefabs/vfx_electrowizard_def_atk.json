@@ -1,0 +1,66 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"pos",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"children":[
+					{
+						"name":"Hand_R",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"children":[
+							{
+								"name":"vfx_electric_01",
+								"pos":[0,0,0],
+								"rot":[0,0,0],
+								"scl":[1,1,1],
+								"components":[{"objectType":5004,"MinDeviceCap":-1,"Particle":"sc3d/characters/electrowizard/effect/particles/ps_electrowizard_def_atk_electric | 21fb952f-f482-7431-b4e3-b508866ece1f","Layer":1,"SimulationSpace":1,"Offset":[0,0,0]}]
+							},
+							{
+								"name":"vfx_glow_01",
+								"pos":[0,0,0],
+								"rot":[0,0,0],
+								"scl":[1,1,1],
+								"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/electrowizard/effect/particles/ps_electrowizard_def_atk_glow | 21fb952f-ead8-77a0-aa83-eb91a5db6444","Layer":1,"SimulationSpace":1,"Offset":[0,0,0]}]
+							}
+						],
+						"components":[{"objectType":5012,"BoneName":"Hand_R"}]
+					},
+					{
+						"name":"Hand_L",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"children":[
+							{
+								"name":"vfx_electric_02",
+								"pos":[0,0,0],
+								"rot":[0,0,0],
+								"scl":[1,1,1],
+								"components":[{"objectType":5004,"MinDeviceCap":-1,"Particle":"sc3d/characters/electrowizard/effect/particles/ps_electrowizard_def_atk_electric | 21fb952f-f482-7431-b4e3-b508866ece1f","Layer":1,"SimulationSpace":1,"Offset":[0,0,0]}]
+							},
+							{
+								"name":"vfx_glow_02",
+								"pos":[0,0,0],
+								"rot":[0,0,0],
+								"scl":[1,1,1],
+								"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/electrowizard/effect/particles/ps_electrowizard_def_atk_glow | 21fb952f-ead8-77a0-aa83-eb91a5db6444","Layer":1,"SimulationSpace":1,"Offset":[0,0,0]}]
+							}
+						],
+						"components":[{"objectType":5012,"BoneName":"Hand_L"}]
+					}
+				]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

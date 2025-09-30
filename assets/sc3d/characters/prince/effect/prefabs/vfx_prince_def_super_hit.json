@@ -1,0 +1,26 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_sparks",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/prince/effect/particles/ps_prince_def_super_hit_sparks | 21fb952f-337a-ad73-f3e8-9e08f9078cba","FollowAngle":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_impact",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/prince/effect/particles/ps_prince_def_super_hit_impact | 21fb952f-1588-2da9-358c-2ae937940716","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005},{"objectType":5002,"Sound":"soundbanks/unit_merge_tactics_prince/unit_merge_tactics_prince_skill_hit | 0e32651a-d1f0-a5af-7148-8d5dcd58cfa9"}]
+	}
+}

@@ -1,0 +1,37 @@
+{
+	"anims":{
+		"nodes":["pos/hit","pos/pjt"],
+		"data":[
+			{"events":[{"_t":1857824372,"Time":0.56,"Effect":"sc3d/effects/ruler_attacks/t3/merge_maiden_levelup_01/vfx_ra_t3_merge_maiden_levelup_01_hit | 28de9f14-a6eb-bdda-461d-2114cb518cd6"}]},
+			{
+				"anims":[
+					{
+						"id":"x",
+						"value":{
+							"_v":{
+								"timelineValue":{"keys":[{"t":1,"e":0.6,"lf":5,"lt":-5.9},{"s":0.6,"e":0.6,"c":-5.9}]}
+							}
+						}
+					},
+					{
+						"id":"y",
+						"value":{
+							"_v":{
+								"timelineValue":{"keys":[{"e":0.6,"c":4},{"s":0.6,"e":0.6,"c":4}]}
+							}
+						}
+					},
+					{
+						"id":"z",
+						"value":{
+							"_v":{
+								"timelineValue":{"keys":[{"t":1,"e":0.6,"lf":13,"lt":-2},{"s":0.6,"e":0.6,"c":-2}]}
+							}
+						}
+					}
+				]
+			}
+		]
+	},
+	"total_time":0.8
+}

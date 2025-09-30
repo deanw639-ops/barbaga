@@ -1,0 +1,26 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"wave",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/buff/particles/ps_buff_battle_fanzy_1_wave | 21fb952f-8872-6fb7-48f8-9a932ad592de","FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"sparks",
+				"pos":[0,0,0.5],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/buff/particles/ps_buff_battle_fanzy_2_sparks | 21fb952f-53e3-f4eb-3383-1b85fba6e298","FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

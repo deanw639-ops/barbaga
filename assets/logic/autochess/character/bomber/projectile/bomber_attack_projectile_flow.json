@@ -1,0 +1,75 @@
+{
+	"r":{
+		"name":"bomber_attack_projectile_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[210,540],"m_nextNodeID":1006}},
+			{
+				"obj":{
+					"name":"dohurt",
+					"id":1001,
+					"pos":[980,280],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":1,"node_action_obj":{"m_duration":50,"m_track":1,"Damage":{}}}
+					]
+				}
+			},
+			{
+				"obj":{
+					"name":"hoabsorb",
+					"id":1002,
+					"pos":[540,870],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":17,"node_action_obj":{"m_duration":1000,"m_track":1,"AbsorbVFX":"sc3d/effects/traits/ace/healing/vfx_trait_ace_healing | 28de9f14-85fd-a913-8521-77fb297d158d","HPAbsorbRawValue":{"VariableName":"dmg"}}}
+					]
+				}
+			},
+			{
+				"type":1,
+				"obj":{
+					"name":"Condition",
+					"id":1003,
+					"pos":[710,300],
+					"m_trueNodeID":1001,
+					"m_falseNodeID":1005,
+					"conditions":[{"type":12,"obj":{}}]
+				}
+			},
+			{
+				"obj":{
+					"name":"playvfx",
+					"id":1004,
+					"pos":[1180,540],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":30,"node_action_obj":{"TargetType":3,"CustomTargetVar":{},"m_duration":100,"m_track":1,"EffectPrefab":"sc3d/characters/bomber/effect/prefab/vfx_bomber_def_projectile_hit_01 | 28de9f14-d2fd-e499-f286-e0a82715174d"}}
+					]
+				}
+			},
+			{
+				"obj":{
+					"name":"playvfxaoe",
+					"id":1005,
+					"pos":[960,400],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":9,"node_action_obj":{"m_duration":150,"m_track":1,"AOEAsset":"logic/autochess/character/bomber/aoe/bomber_vfx_aoe | 4d60853b-83e5-3a89-e3c6-b110ad35abfe","SpawnPosType":3,"AOEDuration":3000,"CustomTargetVar":{}}}
+					]
+				}
+			},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1006,
+					"pos":[420,540],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":9,"node_action_obj":{"m_duration":100,"m_track":1,"AOEAsset":"logic/autochess/character/bomber/aoe/bomber_aoe_dmg | 4d60853b-b8b9-fd63-98c2-096d452ad1ca","SpawnPosType":1,"CustomTargetVar":{}}}
+					]
+				}
+			},
+			{"type":2,"obj":{"name":"OnHitNode","id":2000,"pos":[180,860],"m_nextNodeID":1002,"pvar":"dmg"}}
+		]
+	}
+}

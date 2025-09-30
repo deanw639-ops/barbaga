@@ -1,0 +1,26 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_crosshair",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/goblinmachine/effect/particles/ps_goblinmachine_def_super_aiming_crosshair | 21fb952f-6ddb-74e8-ad44-58fa73964a68","Basis":1,"SimulationSpace":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_pillar",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/goblinmachine/effect/particles/ps_goblinmachine_def_super_aiming_pillar | 21fb952f-d685-a181-362f-a42ae31f723e","Layer":1,"SimulationSpace":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005},{"objectType":5002,"Sound":"soundbanks/unit_merge_tactics_goblin_machine/unit_merge_tactics_goblin_machine_skill_lock_target | 0e32651a-81c8-6cc5-e1e0-8f2fde9f3fd4","Delay":0.4}]
+	}
+}

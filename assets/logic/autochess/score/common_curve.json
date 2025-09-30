@@ -1,0 +1,12 @@
+{
+	"TrophyUpperLimitExclusiveList":[200,400,700,1000,1400,1800,2300,2800,3500,99999],
+	"KWinnerList":[60,60,60,60,60,60,60,60,60,60],
+	"KLoserList":[1,14,20,26,30,34,38,46,54,60],
+	"DampeningFactorList":[0,0,0,0,0,0,0,0,0,0],
+	"DampeningScoreLimitList":[0,0,0,0,0,0,0,0,0,0],
+	"DampeningLimitList":[0,0,0,0,0,0,0,0,0,0],
+	"WeightBattleRoyale1st":100,
+	"WeightBattleRoyale2nd":50,
+	"WeightBattleRoyale3rd":50,
+	"WeightBattleRoyale4th":100
+}

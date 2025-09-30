@@ -1,0 +1,55 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_smoke",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/ruler_attacks/t4/king/def/particles/ps_ra_t4_king_def_pjt_smoke | 21fb952f-f030-be9d-f05a-b173b402a5cd","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_fire",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/ruler_attacks/t4/king/def/particles/ps_ra_t4_king_def_pjt_fire | 21fb952f-b1ba-7fd6-b1c8-2b4e0485481b","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_spark",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/ruler_attacks/t4/king/def/particles/ps_ra_t4_king_def_pjt_spark | 21fb952f-48f6-7769-08a9-00fb8b9dfaf9","FollowAngle":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_head",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/ruler_attacks/t4/king/def/particles/ps_ra_t4_king_def_pjt_head | 21fb952f-356e-3956-b53d-d84ce3f8fd92","FollowAngle":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_fire_add",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/ruler_attacks/t4/king/def/particles/ps_ra_t4_king_def_pjt_fire_add | 21fb952f-41db-78b2-81a0-d6622e3a3248","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[
+			{"objectType":5005},
+			{"objectType":5010,"LifeTime":0.7},
+			{
+				"objectType":5013,
+				"DelayEntries":[{"NodePath":"vfx_smoke","DelayTime":0.4},{"NodePath":"vfx_fire","DelayTime":0.2},{"NodePath":"vfx_fire_add","DelayTime":0.1},{"NodePath":"vfx_spark","DelayTime":0.3}]
+			},
+			{"objectType":5002,"Sound":"soundbanks/ruler_merge_tactics_royale_king_def/ruler_royale_king_def_atk_projectile | 0e32651a-f48c-6312-14d5-ac64eff4637e"}
+		]
+	}
+}

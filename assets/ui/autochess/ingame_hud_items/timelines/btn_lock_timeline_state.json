@@ -1,0 +1,35 @@
+{
+	"anims":{
+		"nodes":["_clip/locked","_clip/unlocked"],
+		"data":[
+			{
+				"anims":[
+					{
+						"prop":"hidden",
+						"value":{
+							"_v":{
+								"timelineValue":{
+									"keys":[{"e":0.49875,"c":1},{"t":1,"s":0.49875,"e":0.5,"lf":1},{"s":0.5,"e":0.5}]
+								}
+							}
+						}
+					}
+				]
+			},
+			{
+				"anims":[
+					{
+						"prop":"hidden",
+						"value":{
+							"_v":{
+								"timelineValue":{"keys":[{"e":0.5},{"s":0.5,"e":0.5,"c":1}]}
+							}
+						}
+					}
+				]
+			}
+		]
+	},
+	"labels":[[0,"unlocked"],[0.5,"locked"]],
+	"total_time":0.5
+}

@@ -1,0 +1,3 @@
+{
+	"components":[{"_c":"Transform"},{"_c":"Projectile","ProjFlowRef":"logic/autochess/character/bandit/projectile/bandit_passive_projectile_flow | d88fcdc1-c729-33c7-277b-cc9accf37762","MoveSpeed":1500,"Radius":600,"MaxRange":-1,"CheckCollision":true},{"_c":"Display"}]
+}

@@ -1,0 +1,19 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"lightning",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5008,"MovieClip":"sc/vfx_autochess/vmc_electrogiant_def_electline_long | 49e9c85e-5734-4fad-bb96-a1b20c8737af","Basis":1,"Loop":true,"LineWidth":128,"TargetZOffset":1.7,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

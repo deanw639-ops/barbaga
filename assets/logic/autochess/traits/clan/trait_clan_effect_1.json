@@ -1,0 +1,57 @@
+{
+	"r":{
+		"name":"trait_clan_effect_1",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[20,60],"m_nextNodeID":-1}},
+			{"obj":{"name":"Delay","id":1001,"pos":[1060,330],"m_duration":50,"m_nextNodeID":1006}},
+			{
+				"obj":{
+					"name":"ApplyBuff",
+					"id":1003,
+					"pos":[1090,210],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":4,"node_action_obj":{"m_duration":3000,"m_track":1,"BuffAsset":"logic/autochess/traits/clan/trait_clan_heal_buff_1 | f5fa09ea-b5c7-e53a-1524-407e0b25fd0f","BuffDuration":3000,"CustomTargetVar":{}}},
+						{"node_action_type":4,"node_action_obj":{"m_duration":1000,"m_track":2,"BuffAsset":"logic/autochess/traits/clan/trait_clan_as_buff_1 | f5fa09ea-6582-f1ed-4567-2f4ae807508d","BuffDuration":-1,"CustomTargetVar":{}}}
+					]
+				}
+			},
+			{
+				"type":1,
+				"obj":{
+					"name":"ConditionNode",
+					"id":1004,
+					"pos":[260,210],
+					"m_trueNodeID":1006,
+					"m_falseNodeID":-1,
+					"conditions":[
+						{"type":4,"obj":{"TraitReq":"logic/autochess/traits/clan/trait_clan | cac04ecf-b81f-ebd2-f8b7-d21665c82cb1","CustomTargetVar":{}}}
+					]
+				}
+			},
+			{
+				"type":1,
+				"obj":{
+					"name":"ConditionNode",
+					"id":1005,
+					"pos":[780,210],
+					"m_trueNodeID":1003,
+					"m_falseNodeID":1001,
+					"conditions":[{"type":3,"obj":{"key":"hpvshalfmax","op":4}}]
+				}
+			},
+			{
+				"obj":{
+					"name":"CalcHalfHp",
+					"id":1006,
+					"pos":[560,210],
+					"m_nextNodeID":1005,
+					"node_actions":[
+						{"node_action_type":6,"node_action_obj":{"m_track":1,"Expression":{"m_raw":"attr_all_curhp-attr_all_maxhp/2"},"Result":{"VariableName":"hpvshalfmax"}}}
+					]
+				}
+			},
+			{"type":4,"obj":{"name":"OnBattleStartNode","id":4000,"pos":[10,210],"m_nextNodeID":1004}}
+		]
+	}
+}

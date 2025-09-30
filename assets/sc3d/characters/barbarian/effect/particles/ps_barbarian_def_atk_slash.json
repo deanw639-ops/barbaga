@@ -1,0 +1,24 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"lifetime":0.2,
+		"mass":1,
+		"spawnPointOffset":{"z":0.5},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.61,"c":1}]},
+			{"__class":"SpawnPlanar","spawnMinSize":0.75,"spawnMaxSize":0.75,"minAngle":-90,"maxAngle":-90,"minSpeedXY":0.01,"maxSpeedXY":0.01}
+		]
+	},
+	"render":{
+		"globalScale":0.1,
+		"scale":0.325,
+		"color":[1,1,1],
+		"alpha":0.75,
+		"angle":-120,
+		"orientToDirection":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/vfx_autochess/vmc_barbarian_def_atk_slash | 49e9c85e-1be8-46b4-8a4a-70b12fa4ba4c"]
+}

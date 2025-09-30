@@ -1,0 +1,54 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_dash_smoke_02",
+				"pos":[0,-0.7,0.5],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/goldenknight/effects/particles/ps_golden_knight_def_super_dash_2 | 21fb952f-21ec-ebc0-81de-36c8c5f60b81","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_dash_speedline_02",
+				"pos":[0,-0.8,0.5],
+				"rot":[0,0,-90],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/goldenknight/effects/particles/ps_golden_knight_def_super_speedline_2 | 21fb952f-73e8-f331-b3cc-a4d54ab88608","Layer":1,"Basis":2,"SimulationSpace":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_dash_speedline_01",
+				"pos":[0,-1.3,0.5],
+				"rot":[0,0,-90],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/goldenknight/effects/particles/ps_golden_knight_def_super_speedline | 21fb952f-3950-aaa2-5927-04e917a0371a","Layer":1,"Basis":2,"SimulationSpace":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_dash_frag_01",
+				"pos":[0,-1.3,0.5],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/goldenknight/effects/particles/ps_golden_knight_def_super_frag | 21fb952f-7501-b380-550f-33e844c49211","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_dash_twinkle",
+				"pos":[0,-1.3,0.5],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/goldenknight/effects/particles/ps_golden_knight_def_super_dash_twinkle | 21fb952f-99d4-b338-7911-322f018e41f9","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_dash_headglow",
+				"pos":[0,-1.8,0.5],
+				"rot":[0,0,-90],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/goldenknight/effects/particles/ps_golden_knight_def_super_headglow | 21fb952f-27e3-63c9-8735-3ff643f1e942","Layer":1,"Basis":2,"SimulationSpace":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

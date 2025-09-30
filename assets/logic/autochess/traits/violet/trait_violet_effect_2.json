@@ -1,0 +1,36 @@
+{
+	"r":{
+		"name":"trait_violet_effect_2",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[400,510],"m_nextNodeID":-1}},
+			{
+				"type":1,
+				"obj":{
+					"name":"Condition",
+					"id":1003,
+					"pos":[720,680],
+					"m_trueNodeID":1004,
+					"m_falseNodeID":-1,
+					"conditions":[
+						{"type":4,"obj":{"TraitReq":"logic/autochess/traits/violet/trait_violet | cac04ecf-c828-a5aa-e8cc-e8c9dfaebf4f","CustomTargetVar":{}}}
+					]
+				}
+			},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1004,
+					"pos":[940,680],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":4,"node_action_obj":{"m_track":1,"BuffAsset":"logic/autochess/traits/violet/trait_violet_mark_buff_2 | f5fa09ea-e1b1-710a-8126-d58046aa3a63","BuffDuration":-1,"TargetType":2,"CustomTargetVar":{"VariableName":"target"}}}
+					]
+				}
+			},
+			{
+				"type":14,
+				"obj":{"name":"OnPreHurt","id":11000,"pos":[490,680],"m_nextNodeID":1003,"uvar":"target","od":"dmg","dc":"dc"}
+			}
+		]
+	}
+}

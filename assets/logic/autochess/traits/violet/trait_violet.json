@@ -1,0 +1,6 @@
+{
+	"TID":"TID_TRAIT_VIOLET",
+	"DescTID":"TID_TRAIT_VIOLET_DES",
+	"Icon":"sc/ui_trait_icon/trait_icon_brutalist | 49e9c85e-6bf4-4175-bea6-d7a641ded5a9",
+	"Tiers":[{"DescTid":"TID_TRAIT_VIOLET_DES_A","MinUnits":2,"UnitEffects":["logic/autochess/traits/violet/trait_violet_effect_1 | d88fcdc1-dc59-fa4d-1ca7-89bc4e62eb4a"],"ActivationVfx":"sc3d/effects/traits/violet/activation/vfx_trait_violet_acitve | 28de9f14-a2d0-abd8-02f0-1f2dcc800619"},{"DescTid":"TID_TRAIT_VIOLET_DES_B","MinUnits":4,"UnitEffects":["logic/autochess/traits/violet/trait_violet_effect_2 | d88fcdc1-4994-f897-8961-b0f61daab41c"],"ActivationVfx":"sc3d/effects/traits/violet/activation/vfx_trait_violet_acitve | 28de9f14-a2d0-abd8-02f0-1f2dcc800619"}]
+}

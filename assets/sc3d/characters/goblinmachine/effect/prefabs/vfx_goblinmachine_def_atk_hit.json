@@ -1,0 +1,19 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_impact",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/goblinmachine/effect/particles/ps_goblinmachine_def_atk_hit_impact | 21fb952f-fc24-eeb5-9c1d-3eeae6311ff8","Layer":1}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

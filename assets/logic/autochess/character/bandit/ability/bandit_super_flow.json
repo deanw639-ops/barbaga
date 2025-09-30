@@ -1,0 +1,46 @@
+{
+	"r":{
+		"name":"bandit_super_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[140,250],"m_nextNodeID":1002}},
+			{
+				"obj":{
+					"name":"loop",
+					"id":1001,
+					"pos":[520,250],
+					"m_duration":300,
+					"m_nextNodeID":1003,
+					"node_actions":[
+						{
+							"node_action_type":18,
+							"node_action_obj":{"m_duration":300,"m_track":1,"PositionType":1,"JumpDuration":400,"JumpOffset":1000,"JumpCount":1,"FilterAsset":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef"}
+						},
+						{"node_action_type":8,"node_action_obj":{"m_duration":300,"m_track":2,"ProjectileAsset":"logic/autochess/character/bandit/projectile/bandit_passive_projectile | 4d60853b-dcda-ea00-1c59-e59829fd9415","AttachToOwner":true,"CustomProjectileCount":{"Value":1}}},
+						{"node_action_type":39,"node_action_obj":{"m_track":2,"ability_phase":"PHASE_LOOP"}}
+					]
+				}
+			},
+			{
+				"obj":{
+					"name":"Windup",
+					"id":1002,
+					"pos":[350,250],
+					"m_duration":300,
+					"m_nextNodeID":1001,
+					"node_actions":[{"node_action_type":2,"node_action_obj":{"m_duration":300,"m_track":1,"AnimName":"SkillWaveup"}},{"node_action_type":39,"node_action_obj":{"m_track":2,"ability_phase":"PHASE_WINDUP"}}]
+				}
+			},
+			{
+				"obj":{
+					"name":"WindDown",
+					"id":1003,
+					"pos":[680,250],
+					"m_duration":300,
+					"m_nextNodeID":1004,
+					"node_actions":[{"node_action_type":2,"node_action_obj":{"m_duration":300,"m_track":1,"AnimName":"SkillWavedown"}},{"node_action_type":39,"node_action_obj":{"m_track":3,"ability_phase":"PHASE_WINDDOWN"}}]
+				}
+			},
+			{"obj":{"name":"CoolDown","id":1004,"pos":[880,250],"m_nextNodeID":-1}}
+		]
+	}
+}

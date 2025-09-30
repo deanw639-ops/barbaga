@@ -1,0 +1,102 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1.25,1.25,1.25],
+				"components":[
+					{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/characters/giantskeleton/model/fx_deathbomb_rig | ec79f249-c6f9-e660-8656-56d9e3ede7d7"},
+					{"objectType":5003,"AsmAsset":"sc3d/characters/giantskeleton/animation/asm_deathbomb | defe63bc-c46e-f642-64d6-3b8fb7f96271"},
+					{"objectType":5015,"Lifetime":1.5},
+					{"objectType":5002,"Sound":"soundbanks/unit_merge_tactics_skeleton_giant/unit_merge_tactics_skeleton_giant_skill_bomb_drop | 0e32651a-e471-a714-c4d3-4b48e4e04f58"}
+				]
+			},
+			{
+				"name":"vfx_ground",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.7,0.7,0.7],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/giantskeleton/effect/particles/ps_giantskeleton_def_super_explode_lv1_ground | 21fb952f-f3d9-30da-7364-6116da31299f","FollowScale":true,"Basis":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_fragment",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/giantskeleton/effect/particles/ps_giantskeleton_def_super_explode_lv2_fragment | 21fb952f-abfb-a2ce-0b21-f1cc5c5b1033","Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_smoke_side",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.75,0.75,0.75],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/giantskeleton/effect/particles/ps_giantskeleton_def_super_explode_lv1_smoke_side | 21fb952f-72d7-7dbb-f2cf-45abf0ecd709","FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_smoke",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.85,0.85,0.85],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/giantskeleton/effect/particles/ps_giantskeleton_def_super_explode_lv3_smoke | 21fb952f-0a14-b6f3-2a70-0c010fa19771","FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_sparks",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/giantskeleton/effect/particles/ps_giantskeleton_def_super_explode_lv2_sparks | 21fb952f-fd45-68e1-9d9a-d7eca9968409","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_fuse_glow",
+				"pos":[0.27,-0.26,1.1],
+				"rot":[0,0,0],
+				"scl":[0.6,0.6,0.6],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/giantskeleton/effect/particles/ps_giantskeleton_def_super_fuse_glow | 21fb952f-b41f-a7b9-b438-a934cbb690ae","FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_fuse_spark",
+				"pos":[0.27,-0.26,1.1],
+				"rot":[0,0,0],
+				"scl":[0.6,0.6,0.6],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/giantskeleton/effect/particles/ps_giantskeleton_def_super_fuse_lv2_spark | 21fb952f-2274-b01b-a281-e9dbea0184d5","FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_fuse_fire",
+				"pos":[0.27,-0.26,1.1],
+				"rot":[0,0,0],
+				"scl":[0.6,0.6,0.6],
+				"components":[
+					{"objectType":5004,"Particle":"sc3d/characters/giantskeleton/effect/particles/ps_giantskeleton_def_super_fuse_lv2_fire | 21fb952f-7a2c-ad14-5ad7-419c6e26600c","FollowScale":true,"Layer":1,"Offset":[0,0,0]},
+					{"objectType":5002,"Sound":"soundbanks/unit_merge_tactics_skeleton_giant/unit_merge_tactics_skeleton_giant_skill_bomb_explosion | 0e32651a-38f8-fee5-1830-9e459cef8ec4","Delay":1.5}
+				]
+			},
+			{
+				"name":"vfx_fuse_fire_add",
+				"pos":[0.27,-0.26,1.1],
+				"rot":[0,0,0],
+				"scl":[0.65,0.65,0.65],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/giantskeleton/effect/particles/ps_giantskeleton_def_super_fuse_lv2_fire_add | 21fb952f-396b-af04-f994-2bf4ea1f8ea8","FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[
+			{"objectType":5005},
+			{
+				"objectType":5013,
+				"DelayEntries":[
+					{"NodePath":"vfx_ground","DelayTime":1},
+					{"NodePath":"vfx_fragment","DelayTime":1.4},
+					{"NodePath":"vfx_smoke_side","DelayTime":0.25},
+					{"NodePath":"vfx_smoke","DelayTime":1.25},
+					{"NodePath":"vfx_sparks","DelayTime":1.5}
+				]
+			}
+		]
+	}
+}

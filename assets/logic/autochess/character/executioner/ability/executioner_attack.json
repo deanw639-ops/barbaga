@@ -1,0 +1,18 @@
+{
+	"description":"TID_SKILL_SET_1_EXECUTIONER_DES",
+	"GrowthTitles":["TID_AUTOCHESS_SKILL_ATTR_HEX_TITLE"],
+	"GrowthAttrNames":["hex"],
+	"InheritedTarget":true,
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/executioner/ability/executioner_attack_flow | d88fcdc1-3fce-ef57-5f41-6c40c0f0d0ff",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"Attributes":[{"Name":"hex","Value":[1,2,3,4]}],
+	"AttributeOverrides":[
+		{"Name":"damage","Value":[109],"LevelUpFactor":140},
+		{"Name":"speed","Value":[50]},
+		{"Name":"range","Value":[4]},
+		{"Name":"criticalrate","Value":[15]},
+		{"Name":"criticalvalue","Value":[50]}
+	],
+	"HitEffect":"sc3d/characters/executioner/effect/prefabs/vfx_executioner_def_atk_hit | 28de9f14-457f-3416-a57e-eeeefcefeb5d"
+}

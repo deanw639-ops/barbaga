@@ -1,0 +1,26 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_smoke",
+				"pos":[0,0,0.2],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/bomber/effect/particle/ps_bomber_def_atk_hit_smoke_01 | 21fb952f-d248-2102-12fc-6aeaedfb3d6e","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_impact",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/bomber/effect/particle/ps_bomber_def_atk_hit_impact_01 | 21fb952f-5c98-77db-5cfb-c400fd52a33a","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

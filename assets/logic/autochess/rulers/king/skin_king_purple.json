@@ -1,0 +1,5 @@
+{
+	"SkinName":"king_purple",
+	"NameTID":"king_purple",
+	"Entries":[{"FeatureName":"model","Asset":"sc3d/rulers/king/purple/rul_prefab_king_skin_purple | 28de9f14-75f8-6192-15d4-185513cd7ff8"},{"FeatureName":"collection","Asset":"sc3d/rulers/king/purple/rul_prefab_king_skin_purple_collection | 28de9f14-8c53-b48f-0c2c-dbe80d0b8881"},{"FeatureName":"ingame_icon","Asset":"sc/ui_autochess_icons/ac_ruler_ingame_king_recolor_purple | 49e9c85e-1bc9-4eef-809a-3a20a00c7da8"}]
+}

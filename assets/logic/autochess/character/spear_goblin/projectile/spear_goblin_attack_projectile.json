@@ -1,0 +1,8 @@
+{
+	"components":[
+		{"_c":"Transform"},
+		{"_c":"Projectile","ProjFlowRef":"logic/autochess/character/spear_goblin/projectile/spear_goblin_attack_projectile_flow | d88fcdc1-86ef-2b4a-6615-92d07cac3801","MoveSpeed":1000,"Gravity":250,"ArcHeight":3,"MaxRange":-1,"CollisionCount":1},
+		{"_c":"Display","Prefab":"sc3d/characters/speargoblin/pjt_prefab_speargoblin | 28de9f14-f228-2bc5-92fa-3de873cd7492"},
+		{"_c":"CircleCollision","Radius":250}
+	]
+}

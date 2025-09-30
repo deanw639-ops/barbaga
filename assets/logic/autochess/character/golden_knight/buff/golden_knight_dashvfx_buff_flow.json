@@ -1,0 +1,8 @@
+{
+	"r":{
+		"name":"golden_knight_dashvfx_buff_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[710,780],"m_nextNodeID":-1}}
+		]
+	}
+}

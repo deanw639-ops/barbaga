@@ -1,0 +1,26 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"buff",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_impact",
+				"pos":[0,0,-0.4],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Lifetime":1,"Particle":"sc3d/effects/traits/mage/particles/ps_trait_mage_buff_impact | 21fb952f-78a4-a401-5803-aa6cb2bd1474","Layer":1}]
+			},
+			{
+				"name":"vfx_rune",
+				"pos":[0,0,-0.3],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Lifetime":1,"Particle":"sc3d/effects/traits/mage/particles/ps_trait_mage_buff_rune | 21fb952f-75fe-3e9d-d5c3-a51a2149d450","Layer":1}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

@@ -1,0 +1,19 @@
+{
+	"r":{
+		"name":"mega_knight_born_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[140,250],"m_nextNodeID":1001}},
+			{
+				"obj":{
+					"name":"buff",
+					"id":1001,
+					"pos":[400,260],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":4,"node_action_obj":{"m_track":1,"BuffAsset":"logic/autochess/character/mega_knight/buff/megaknight_jump_override_buff | f5fa09ea-8934-e146-c926-3fcdf5564d39","BuffDuration":-1,"CustomTargetVar":{}}}
+					]
+				}
+			}
+		]
+	}
+}

@@ -1,0 +1,20 @@
+{
+	"r":{
+		"name":"augment_freenzy_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[80,400],"m_nextNodeID":-1}},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1001,
+					"pos":[510,260],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":4,"node_action_obj":{"m_duration":1000,"m_track":1,"BuffAsset":"logic/autochess/augments/augment_basic/freenzy/augment_freenzy_buff | f5fa09ea-2dac-36f2-0d33-25b65e6fcfbf","BuffDuration":6000,"CustomTargetVar":{}}}
+					]
+				}
+			},
+			{"type":21,"obj":{"name":"OnEvent","id":1002,"pos":[220,260],"m_nextNodeID":1001,"EventId":700869032}}
+		]
+	}
+}

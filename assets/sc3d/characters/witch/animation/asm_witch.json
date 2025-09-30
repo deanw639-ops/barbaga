@@ -1,0 +1,55 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"AttackWaveup",
+			"Animation":"sc3d/characters/witch/animation/chr_witch_attack | ec79f249-ecb3-67be-cc22-c62c8db61b7d",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":0,
+			"EndFrame":15,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_witch/unit_merge_tactics_witch_atk_cast | 0e32651a-1cf9-3e8e-fcbb-ec44a8f1103f"}]
+		},
+		{"Type":"AnimClip","Name":"AttackWavedown","Animation":"sc3d/characters/witch/animation/chr_witch_attack | ec79f249-ecb3-67be-cc22-c62c8db61b7d","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":16,"EndFrame":38},
+		{"Type":"AnimClip","Name":"BasicIdle","Animation":"sc3d/characters/witch/animation/chr_witch_basic_idle | ec79f249-4c1a-ab91-4cca-42afd51835ae","TransInTime":0.2,"TransOutTime":0.2},
+		{"Type":"AnimClip","Name":"DizzyStart","Animation":"sc3d/characters/witch/animation/chr_witch_dizzy | ec79f249-8eae-a0fa-2e69-a1f6a2220e1e","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":19},
+		{
+			"Type":"AnimClip",
+			"Name":"VictoryStart",
+			"Loop":true,
+			"Animation":"sc3d/characters/witch/animation/chr_witch_victory | ec79f249-4ffe-ac33-2fd0-01c22c46494f",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/victory/vfx_general_victory | 28de9f14-4b74-b619-0b3e-9c56a51ba46d","NotLooped":true}]
+		},
+		{"Type":"AnimClip","Name":"Walk","Loop":true,"Animation":"sc3d/characters/witch/animation/chr_witch_walk | ec79f249-735c-a076-b3a4-91502646382e","BaseSpeed":1.5,"TransInTime":0.2,"TransOutTime":1},
+		{"Type":"AnimClip","Name":"DizzyLoop","Loop":true,"Animation":"sc3d/characters/witch/animation/chr_witch_dizzy | ec79f249-8eae-a0fa-2e69-a1f6a2220e1e","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":20,"EndFrame":42},
+		{"Type":"AnimClip","Name":"SkillWaveup","Animation":"sc3d/characters/witch/animation/chr_witch_skill | ec79f249-0f83-e62c-efe2-7932b7a06559","TransInTime":0.2,"TransOutTime":0.1,"StartFrame":0,"EndFrame":27},
+		{
+			"Type":"AnimClip",
+			"Name":"SkillWavedown",
+			"Animation":"sc3d/characters/witch/animation/chr_witch_skill | ec79f249-0f83-e62c-efe2-7932b7a06559",
+			"TransInTime":0.1,
+			"TransOutTime":0.2,
+			"StartFrame":28,
+			"EndFrame":42,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_witch/unit_merge_tactics_witch_skill | 0e32651a-09c3-a3fb-2953-cb6ed9ec2a94"}]
+		},
+		{"Type":"AnimClip","Name":"IdleBreak","Animation":"sc3d/characters/witch/animation/chr_witch_idle_break | ec79f249-cea0-b856-4e4e-10e7f47fdb8f","TransInTime":0.1,"TransOutTime":0.1},
+		{"Type":"AnimClip","Name":"InAir","Loop":true,"Animation":"sc3d/characters/witch/animation/chr_witch_drop | ec79f249-2a76-eaa3-0a31-ab45e015c7f9","StartFrame":0,"EndFrame":0},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop",
+			"Animation":"sc3d/characters/witch/animation/chr_witch_drop | ec79f249-2a76-eaa3-0a31-ab45e015c7f9",
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/buy/vfx_general_buy | 28de9f14-8f86-6fe5-4f32-c48bf8deb2d8","NotLooped":true},{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_witch/unit_merge_tactics_witch_drop | 0e32651a-f109-fa6a-51d8-19f35eb06242"}]
+		},
+		{"Type":"Random","Name":"Idle","Loop":true,"SubStates":["BasicIdle"]},
+		{"Type":"Random","Name":"Prepare","SubStates":["BasicIdle","BasicIdle","BasicIdle","IdleBreak","BasicIdle","BasicIdle","BasicIdle"]},
+		{"Type":"Sequence","Name":"Attack","Loop":true,"SubStates":["AttackWaveup","AttackWavedown"]},
+		{"Type":"Sequence","Name":"Skill","SubStates":["SkillWaveup","SkillWavedown"]},
+		{"Type":"Sequence","Name":"Dizzy","SubStates":["DizzyStart","DizzyLoop"]},
+		{"Type":"Sequence","Name":"Victory","Loop":true,"SubStates":["VictoryStart"]},
+		{"Type":"AnimClip","Name":"Run","Loop":true,"Animation":"sc3d/characters/witch/animation/chr_witch_run | ec79f249-ba44-2c68-1a84-ed5a849a27cd","TransInTime":0.2,"TransOutTime":0.2}
+	],
+	"DefaultState":"Prepare"
+}

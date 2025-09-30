@@ -1,0 +1,3 @@
+{
+	"components":[{"_c":"Transform"},{"_c":"Projectile","ProjFlowRef":"logic/autochess/character/archer/projectile/archer_attack_projectile_flow | d88fcdc1-15d1-776f-1502-07e1b6ae9a60","MoveSpeed":1000,"Gravity":200,"ArcHeight":3},{"_c":"Display","Prefab":"sc3d/characters/archer/pjt_prefab_archer | 28de9f14-fe49-7846-febb-0ac06d48aede"}]
+}

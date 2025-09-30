@@ -1,0 +1,6 @@
+{
+	"TID":"TID_TRAIT_MAGE",
+	"DescTID":"TID_TRAIT_MAGE_DES",
+	"Icon":"sc/ui_trait_icon/trait_icon_mage | 49e9c85e-e80c-4101-8c09-e9a9cadf01d2",
+	"Tiers":[{"DescTid":"TID_TRAIT_MAGE_DES_A","MinUnits":2,"UnitEffects":["logic/autochess/traits/mage/trait_mage_effect_1 | d88fcdc1-e49e-f403-a4ab-e1e40e7ee9cf"],"ActivationVfx":"sc3d/effects/traits/mage/activation/vfx_trait_mage_active | 28de9f14-4fca-259c-6fbc-5c8d5ebe62b2"}]
+}

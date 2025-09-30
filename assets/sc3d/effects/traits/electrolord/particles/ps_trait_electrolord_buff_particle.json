@@ -1,0 +1,27 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":4,
+		"emitterDelay":0.05,
+		"lifetime":[0.8177084,0.013020843,0.5338542,0.9869792,0.25,0.45],
+		"lifetimeJitter":[0.8411459,-0.0026041567,0.5182292,0.98697925,0.15,0],
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1},{"t":0.075,"c":1},{"t":0.125,"c":1}]}
+		]
+	},
+	"render":{
+		"globalScale":0.1,
+		"scale":0.135,
+		"scaleJitter":0.015,
+		"color":[0,1,1],
+		"alpha":1,
+		"gradient":[{"a":1},{"offset":1,"r":1,"g":1,"b":1,"a":1}],
+		"angle":-20,
+		"angleJitter":-30,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/vfx_autochess/vmc_electrogiant_def_super_hit_sparks_02 | 49e9c85e-cfc3-49e1-853a-de3043c083d6"]
+}

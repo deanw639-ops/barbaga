@@ -1,0 +1,7 @@
+{
+	"NameTID":"TID_AUGMENT_FOUR_STARS_TITLE",
+	"DescTID":"TID_AUGMENT_FOUR_STARS_DES",
+	"Icon":"sc/ui_autochess_icons/augment_icon_bigger_pool | 49e9c85e-82d7-4fc4-94f9-3decde63bbdc",
+	"Weight":20,
+	"Rules":[{"RuleType":4,"AttributeName":"ExpandDraftPool","AttributeValueType":4,"AttributeValue":{"Value":true}}]
+}

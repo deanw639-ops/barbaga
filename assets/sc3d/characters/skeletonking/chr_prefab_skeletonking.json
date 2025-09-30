@@ -1,0 +1,32 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.7,0.7,0.7],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/characters/skeletonking/model/chr_skeletonking_rig_lod1 | ec79f249-c8a7-e57d-48c7-233744d60508"},{"objectType":5003,"AsmAsset":"sc3d/characters/skeletonking/animation/asm_skeletonking | defe63bc-007c-67de-6045-f33e6b5f2022"}]
+			},
+			{
+				"name":"Node",
+				"pos":[0,0,0],
+				"rot":[-62.40001,-179.99995,118.599976],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":2,
+						"Color":{"r":255,"g":255,"b":255,"a":255},
+						"Ambient":{"r":39,"g":39,"b":39,"a":25}
+					}
+				]
+			}
+		]
+	}
+}

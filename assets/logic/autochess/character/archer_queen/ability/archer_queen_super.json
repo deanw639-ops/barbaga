@@ -1,0 +1,15 @@
+{
+	"Tags":["logic/autochess/ability_tag/invisible | b520a106-942c-31a1-9481-56be5c470706"],
+	"description":"TID_SUPER_SET_1_ARCHER_QUEEN_DES",
+	"GrowthTitles":["TID_AUTOCHESS_SUPER_ATTR_DMG_TITLE","TID_AUTOCHESS_SUPER_ATTR_ARROWS_TITLE","TID_AUTOCHESS_SUPER_ATTR_TARGET_TITLE"],
+	"GrowthAttrNames":["dmgpercent","arrow","targetcount"],
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/archer_queen/ability/archer_queen_super_flow | d88fcdc1-efa7-fe14-4f3a-c9e506c652d6",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"Attributes":[
+		{"Name":"arrow","Value":[12,12,12,30]},
+		{"Name":"dmgpercent","FormatTID":"TID_AUTOCHESS_CUSTOMFORMAT_AD_TITLE","Value":[60,80,160,500],"Unit":10}
+	],
+	"AttributeOverrides":[{"Name":"range","Value":[10]},{"Name":"energycost","Value":[90]},{"Name":"targetcount","Value":[3,3,3,10]}],
+	"HitEffect":"sc3d/characters/archerqueen/effect/prefabs/vfx_archerqueen_def_super_hit | 28de9f14-764d-61ca-f64d-f61188d8fba1"
+}

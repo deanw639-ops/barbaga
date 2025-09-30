@@ -1,0 +1,14 @@
+{
+	"description":"TID_SKILL_SET_1_PEKKA_DES",
+	"InheritedTarget":true,
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/pekka/ability/pekka_attack_flow | d88fcdc1-2e58-a771-6ead-3f17d67e82bd",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"AttributeOverrides":[
+		{"Name":"damage","Value":[300],"LevelUpFactor":160},
+		{"Name":"speed","Value":[40]},
+		{"Name":"criticalrate","Value":[15]},
+		{"Name":"criticalvalue","Value":[50]}
+	],
+	"HitEffect":"sc3d/characters/pekka/effect/prefabs/vfx_pekka_def_atk_hit | 28de9f14-d0ff-6e02-70b4-8ce49302e7d5"
+}

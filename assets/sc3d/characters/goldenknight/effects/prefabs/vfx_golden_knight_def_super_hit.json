@@ -1,0 +1,19 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_impact",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/goldenknight/effects/particles/ps_golden_knight_def_super_hit | 21fb952f-7d90-673e-9dff-a4fb5b8362e9","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005},{"objectType":5002,"Sound":"soundbanks/unit_merge_tactics_golden_knight/unit_merge_tactics_golden_knight_skill_dash_hit | 0e32651a-2cfe-e29c-cc1a-fcd5ec9ce784"}]
+	}
+}

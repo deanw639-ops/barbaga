@@ -1,0 +1,60 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_backglow",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/royalghost/effect/particles/ps_royalghost_def_super_invisible_backglow | 21fb952f-e2d5-a174-c26f-f7a3e6bca4da","Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_aura",
+				"pos":[0,0,1.35],
+				"rot":[0,-90,-90],
+				"scl":[2.13,0.93067205,1],
+				"components":[
+					{"objectType":5001,"MinDeviceCap":1,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/characters/royalghost/effect/materials/mat_royalghost_def_super_invisible_aura | c0cd0c6d-ba02-f473-7aa1-f3008c9e264d"}]}
+				]
+			},
+			{
+				"name":"vfx_aura_add",
+				"pos":[0,0,1.35],
+				"rot":[0,-90,-90],
+				"scl":[2.13,0.93067205,1],
+				"components":[
+					{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/characters/royalghost/effect/materials/mat_royalghost_def_super_invisible_aura_add | c0cd0c6d-4c18-33f2-2c75-ece302af5fb3"}]}
+				]
+			},
+			{
+				"name":"vfx_glow_add",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/royalghost/effect/particles/ps_royalghost_def_super_invisible_glow_add | 21fb952f-3e33-fed1-3ea2-b95f32bfc2e5","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"invMat",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5018,"UseImpostorProxy":true,"ImpostorProxyColorMul":-1763712855,"MaterialAsset":"sc3d/shared/materials/mat_invisible | c0cd0c6d-575b-2810-17fd-f2644443044d","Layer":1}]
+			}
+		],
+		"components":[
+			{"objectType":5005},
+			{"objectType":5014,"timelines":[{"name":"vfx_royalghost_def_super_invisible_timeline","asset":"sc3d/characters/royalghost/effect/prefabs/vfx_royalghost_def_super_invisible_timeline | 0644802f-4df6-7668-0d57-14140115a166"}],"loop":true},
+			{"objectType":5016,"TimelineName":"vfx_royalghost_def_super_invisible_timeline"},
+			{
+				"objectType":5013,
+				"DelayEntries":[{"NodePath":"vfx_backglow","DelayTime":0.5},{"NodePath":"vfx_aura","DelayTime":0.4},{"NodePath":"vfx_aura_add","DelayTime":0.4},{"NodePath":"vfx_glow_add","DelayTime":0.7}]
+			},
+			{"objectType":5002,"Sound":"soundbanks/unit_merge_tactics_royal_ghost/unit_merge_tactics_royal_ghost_skill | 0e32651a-f176-64f9-11e7-7927c28becff"}
+		]
+	}
+}

@@ -1,0 +1,89 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"AttackWavedown",
+			"Animation":"sc3d/characters/skeletonking/animation/chr_skeletonking_attack01 | ec79f249-4507-76fc-85fc-4ea85fd52dff",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":16,
+			"EndFrame":55,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_skeleton_king/unit_merge_tactics_skeleton_king_atk_hit | 0e32651a-48a5-b799-68c6-ba3899cb7f9a"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"AttackWaveup",
+			"Animation":"sc3d/characters/skeletonking/animation/chr_skeletonking_attack01 | ec79f249-4507-76fc-85fc-4ea85fd52dff",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":0,
+			"EndFrame":15,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_skeleton_king/unit_merge_tactics_skeleton_king_atk_cast | 0e32651a-986c-2a0d-f89b-b16cfd785962"}]
+		},
+		{"Type":"AnimClip","Name":"BasicIdle","Animation":"sc3d/characters/skeletonking/animation/chr_skeletonking_basic_idle | ec79f249-4858-b38e-48b0-f37f45a8baba","TransInTime":0.2,"TransOutTime":0.2},
+		{"Type":"AnimClip","Name":"Walk","Loop":true,"Animation":"sc3d/characters/skeletonking/animation/chr_skeletonking_run | ec79f249-8b7e-a4ff-eb13-a50f2017353d","BaseSpeed":1.1,"TransInTime":0.1,"TransOutTime":1},
+		{
+			"Type":"AnimClip",
+			"Name":"VictoryStart",
+			"Animation":"sc3d/characters/skeletonking/animation/chr_skeletonking_victory | ec79f249-701a-23e6-5097-099bc51d6555",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":0,
+			"EndFrame":104,
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/victory/vfx_general_victory | 28de9f14-4b74-b619-0b3e-9c56a51ba46d","NotLooped":true}]
+		},
+		{"Type":"AnimClip","Name":"DizzyStart","Animation":"sc3d/characters/skeletonking/animation/chr_skeletonking_dizzy | ec79f249-cfa5-e478-afe9-aa214a7f6e35","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":17},
+		{
+			"Type":"AnimClip",
+			"Name":"DizzyLoop",
+			"Loop":true,
+			"Animation":"sc3d/characters/skeletonking/animation/chr_skeletonking_dizzy | ec79f249-cfa5-e478-afe9-aa214a7f6e35",
+			"BaseSpeed":0.6,
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":18,
+			"EndFrame":38
+		},
+		{"Type":"AnimClip","Name":"SkillWavedown","Animation":"sc3d/characters/skeletonking/animation/chr_skeletonking_skill | ec79f249-6723-bf28-0775-fe679b146570","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":29,"EndFrame":90},
+		{"Type":"AnimClip","Name":"SkillWaveup","Animation":"sc3d/characters/skeletonking/animation/chr_skeletonking_skill | ec79f249-6723-bf28-0775-fe679b146570","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":28},
+		{"Type":"AnimClip","Name":"IdleBreak","Animation":"sc3d/characters/skeletonking/animation/chr_skeletonking_idle_break | ec79f249-4254-314a-e2c6-bf30ffe40144","TransInTime":0.1,"TransOutTime":0.1},
+		{"Type":"AnimClip","Name":"InAir","Loop":true,"Animation":"sc3d/characters/skeletonking/animation/chr_skeletonking_drop | ec79f249-b29a-f210-32e7-1dee117622fe","StartFrame":0,"EndFrame":0},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop",
+			"Animation":"sc3d/characters/skeletonking/animation/chr_skeletonking_drop | ec79f249-b29a-f210-32e7-1dee117622fe",
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/buy/vfx_general_buy | 28de9f14-8f86-6fe5-4f32-c48bf8deb2d8","NotLooped":true},{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_skeleton_king/unit_merge_tactics_skeleton_king_drop | 0e32651a-c523-2c4f-25fb-9682ff1b3ab4"}]
+		},
+		{"Type":"Random","Name":"Idle","Loop":true,"SubStates":["BasicIdle"]},
+		{"Type":"Random","Name":"Prepare","Loop":true,"SubStates":["BasicIdle","BasicIdle","BasicIdle","IdleBreak","BasicIdle","BasicIdle","BasicIdle","BasicIdle"]},
+		{"Type":"AnimClip","Name":"VictoryLoop","Loop":true,"Animation":"sc3d/characters/skeletonking/animation/chr_skeletonking_victory | ec79f249-701a-23e6-5097-099bc51d6555","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":105,"EndFrame":155},
+		{"Type":"Sequence","Name":"Attack","SubStates":["AttackWaveup","AttackWavedown"]},
+		{"Type":"Sequence","Name":"Skill","SubStates":["SkillWaveup","SkillWavedown"]},
+		{"Type":"Sequence","Name":"Dizzy","SubStates":["DizzyStart","DizzyLoop"]},
+		{"Type":"Sequence","Name":"Victory","SubStates":["VictoryStart","VictoryLoop"]},
+		{
+			"Type":"AnimClip",
+			"Name":"ReviveWaveup",
+			"Animation":"sc3d/characters/skeletonking/animation/chr_skeletonking_revive | ec79f249-9b89-b0a5-9bf9-4fd5589a017e",
+			"TransInTime":0.3,
+			"TransOutTime":0.3,
+			"StartFrame":0,
+			"EndFrame":59,
+			"Events":[{"Event":"Effect","Effect":"sc3d/characters/skeletonking/effects/prefabs/vfx_skeletonking_def_death | 28de9f14-b9ce-271d-7905-7ebde1b9dcbe"}]
+		},
+		{"Type":"AnimClip","Name":"ReviveLoop","Animation":"sc3d/characters/skeletonking/animation/chr_skeletonking_revive | ec79f249-9b89-b0a5-9bf9-4fd5589a017e","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":60,"EndFrame":70},
+		{
+			"Type":"AnimClip",
+			"Name":"ReviveWavedown",
+			"Animation":"sc3d/characters/skeletonking/animation/chr_skeletonking_revive | ec79f249-9b89-b0a5-9bf9-4fd5589a017e",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":71,
+			"EndFrame":180,
+			"Events":[{"Event":"Effect","Effect":"sc3d/characters/skeletonking/effects/prefabs/vfx_skeletonking_def_born | 28de9f14-c7b6-ee39-67a2-9958c0947926"}]
+		},
+		{"Type":"Sequence","Name":"Revive","SubStates":["ReviveWaveup","ReviveLoop","ReviveWavedown"]},
+		{"Type":"AnimClip","Name":"Run","Loop":true,"Animation":"sc3d/characters/skeletonking/animation/chr_skeletonking_run | ec79f249-8b7e-a4ff-eb13-a50f2017353d","TransInTime":0.2,"TransOutTime":0.2}
+	],
+	"DefaultState":"Prepare"
+}

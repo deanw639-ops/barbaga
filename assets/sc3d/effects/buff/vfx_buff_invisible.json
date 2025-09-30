@@ -1,0 +1,19 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"invisibleMat",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5018,"UseImpostorProxy":true,"ImpostorProxyColorMul":-1763383648,"MaterialAsset":"sc3d/shared/materials/mat_invisible | c0cd0c6d-575b-2810-17fd-f2644443044d","Layer":1}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

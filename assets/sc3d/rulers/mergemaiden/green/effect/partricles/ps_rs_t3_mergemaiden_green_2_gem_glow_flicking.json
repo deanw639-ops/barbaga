@@ -1,0 +1,25 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":4,
+		"lifetime":0.13,
+		"lifetimeJitter":0.03,
+		"mass":1,
+		"spawnPointOffset":{},
+		"followEmitter":true,
+		"components":[{"__class":"SpawnRate","duration":2,"spawnRate":9,"spawnRateJitter":0.5}]
+	},
+	"render":{
+		"globalScale":0.1,
+		"scale":[0,0.46614584,0.17447919,0.99479175,0.05,0.2],
+		"scaleJitter":0.03,
+		"color":[0.85,1,0.2],
+		"alpha":[0.044270843,0.38020834,0.16666669,0.9791667,0,0.35],
+		"gradient":[{"a":1},{"offset":1,"r":1,"g":1,"b":1,"a":1}],
+		"alphaFadeout":0.2,
+		"trailDuration":1,
+		"trailWidth":1,
+		"blendMode":2
+	},
+	"movieclip":["sc/vfx_autochess/vmc_gen_circle_blur_02 | 49e9c85e-2737-4e9f-8f85-519652876980"]
+}

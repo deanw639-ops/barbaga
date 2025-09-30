@@ -1,0 +1,31 @@
+{
+	"r":{
+		"name":"princess_super_projectile_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[180,450],"m_nextNodeID":1002}},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1001,
+					"pos":[550,640],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":17,"node_action_obj":{"m_duration":1000,"m_track":1,"HPAbsorbRawValue":{"VariableName":"dmg"}}}
+					]
+				}
+			},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1002,
+					"pos":[520,450],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":1,"node_action_obj":{"m_duration":1000,"m_track":1,"Damage":{}}}
+					]
+				}
+			},
+			{"type":2,"obj":{"name":"OnHit","id":2000,"pos":[300,640],"m_nextNodeID":1001,"pvar":"dmg"}}
+		]
+	}
+}

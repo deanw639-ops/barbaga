@@ -1,0 +1,19 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_impact",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/daggergoblin/effects/patricles/ps_goblin_def_super_hit | 21fb952f-2300-68bc-e3c6-ee93b3ca709f","Layer":1}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

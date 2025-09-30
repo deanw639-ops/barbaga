@@ -1,0 +1,20 @@
+{
+	"r":{
+		"name":"damage_buff_2_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[290,140],"m_nextNodeID":1001}},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1001,
+					"pos":[510,150],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":6,"node_action_obj":{"m_duration":1000,"m_track":1,"Expression":{"m_raw":"percent(attr_all_maxhp,50)"},"Result":{"VariableName":"cursedmg"}}},
+						{"node_action_type":1,"node_action_obj":{"m_duration":1000,"m_track":2,"UseCustomDamage":true,"Damage":{"VariableName":"cursedmg"}}}
+					]
+				}
+			}
+		]
+	}
+}

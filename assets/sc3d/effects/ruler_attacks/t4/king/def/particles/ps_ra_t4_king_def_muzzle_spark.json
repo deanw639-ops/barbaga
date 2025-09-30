@@ -1,0 +1,30 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":35,
+		"lifetime":[0.48177084,0.07552084,0.5572917,0.9088542,0.6,1.2],
+		"lifetimeJitter":0.2,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnRate","duration":0.15,"spawnRate":35},
+			{"__class":"SpawnPlanar","spawnMaxSize":1.5,"minAngle":-75,"minSpeedXY":0.1,"maxSpeedXY":0.1,"minSpeedZ":0.1,"maxSpeedZ":0.1,"randomAngle":true},
+			{"__class":"Deceleration","deceleration":[1,1,0.5]}
+		]
+	},
+	"render":{
+		"globalScale":0.1,
+		"scale":[0,0.44270834,0.15885419,0.99479175,0.05,0.125],
+		"scaleJitter":0.05,
+		"color":[0,0.5208334,0.4869792,1.0026042,[1,1,0],[0.5,0,0]],
+		"alpha":1,
+		"gradient":[{"a":1},{"offset":1,"r":1,"g":1,"b":1,"a":1}],
+		"angle":120,
+		"angleJitter":20,
+		"orientToDirection":true,
+		"trailDuration":1,
+		"trailWidth":1,
+		"blendMode":2
+	},
+	"movieclip":["sc/vfx_autochess/vmc_ra_t2_king_def_pjt_spark_01 | 49e9c85e-f2e6-4518-be7a-0fe6da0882bd","sc/vfx_autochess/vmc_ra_t2_king_def_pjt_spark_02 | 49e9c85e-c067-4a4e-b287-987fdca17bf4"]
+}

@@ -1,0 +1,1 @@
+{"components":[{"_c":"AOE","AoeFlowRef":"logic/autochess/character/mega_knight/aoe/mega_knight_attack_aoe_flow | d88fcdc1-1f8d-ff4d-7f03-ac36dccc91f4","Range":"logic/autochess/ranges/horizontal_1 | 39ddd5c6-9a3f-760a-5a0e-1ac6ad315d8a","TargetFilter":"logic/autochess/filter/enemy_with_invisible | 3508bc9a-9e58-a5f6-5e4b-8e7dcaf3da2c","DestroyDelay":1500}]}

@@ -1,0 +1,147 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"light.000",
+				"pos":[0,0,0],
+				"rot":[-23.307737,-160.51775,130.627],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":5,
+						"MainLight":true,
+						"Color":{"r":135,"g":155,"b":157,"a":255},
+						"Ambient":{"r":124,"g":107,"b":120,"a":25}
+					}
+				]
+			},
+			{
+				"name":"model.000",
+				"pos":[0,0,0],
+				"rot":[-90,180,-180],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5001,
+						"ShadowVisible":true,
+						"Model":"sc3d/rulers/king/default/model/rul_king_rig | ec79f249-5cbf-fbfe-5cc3-787b0cc15f61",
+						"Geometries":[{"Name":"eyes","MaterialOverride":"sc3d/shared/eyes/basic/brown_eyes | c0cd0c6d-6c9a-a832-6c1a-96017aa7da17"},{"Name":"main","MaterialOverride":"sc3d/rulers/king/default/materials/mat_king | c0cd0c6d-7161-b526-b1c7-0e93ad8fe0e1","GeomIndex":2}]
+					},
+					{"objectType":5003,"AsmAsset":"sc3d/rulers/king/default/animation/asm_king_collection | defe63bc-7cbc-f918-7ce4-d176a01c1407"}
+				]
+			},
+			{
+				"name":"model.001",
+				"pos":[6.213063,0,0],
+				"rot":[-90,0,0],
+				"scl":[1,1,1],
+				"components":[
+					{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/rulers/king/ghost/model/chr_king_skin_ghost_rig | ec79f249-ee79-f7df-4e5f-0d08cd0c76dc","Geometries":[{"Name":"main.001","MaterialOverride":"sc3d/rulers/king/ghost/materials/mat_king_ghost | c0cd0c6d-2861-f6ea-e894-e90418c85976","GeomIndex":2}]},
+					{"objectType":5003,"AsmAsset":"sc3d/rulers/king/default/animation/asm_king_collection | defe63bc-7cbc-f918-7ce4-d176a01c1407"}
+				]
+			},
+			{
+				"name":"model.002",
+				"pos":[2.104347,0,0],
+				"rot":[-90,0,0],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5001,
+						"ShadowVisible":true,
+						"Model":"sc3d/rulers/king/default/model/rul_king_rig | ec79f249-5cbf-fbfe-5cc3-787b0cc15f61",
+						"Geometries":[{"Name":"eyes","MaterialOverride":"sc3d/shared/eyes/basic/brown_eyes | c0cd0c6d-6c9a-a832-6c1a-96017aa7da17"},{"Name":"main","MaterialOverride":"sc3d/rulers/king/purple/materials/mat_king_skin_purple | c0cd0c6d-e958-fcf1-694d-52aaa26073ad","GeomIndex":2}]
+					},
+					{"objectType":5003,"AsmAsset":"sc3d/rulers/king/default/animation/asm_king_collection | defe63bc-7cbc-f918-7ce4-d176a01c1407"}
+				]
+			},
+			{
+				"name":"model.003",
+				"pos":[4.1462483,0,0],
+				"rot":[-90,0,0],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5001,
+						"ShadowVisible":true,
+						"Model":"sc3d/rulers/king/default/model/rul_king_rig | ec79f249-5cbf-fbfe-5cc3-787b0cc15f61",
+						"Geometries":[{"Name":"main","MaterialOverride":"sc3d/rulers/king/white/materials/mat_king_skin_white | c0cd0c6d-364f-a071-767a-4c0a51b7b8f0","GeomIndex":2},{"Name":"eyes","MaterialOverride":"sc3d/shared/eyes/basic/brown_eyes | c0cd0c6d-6c9a-a832-6c1a-96017aa7da17"}]
+					},
+					{"objectType":5003,"AsmAsset":"sc3d/rulers/king/default/animation/asm_king_collection | defe63bc-7cbc-f918-7ce4-d176a01c1407"}
+				]
+			},
+			{
+				"name":"model.004",
+				"pos":[0,-3.2793527,14334495e-14],
+				"rot":[-90,180,-180],
+				"scl":[1,1,1],
+				"components":[
+					{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/rulers/mergemaiden/default/model/chr_mergemaiden_rig | ec79f249-79ea-2dd8-5918-d32037534444","Geometries":[{"Name":"gem_LOD0.001","MaterialOverride":"sc3d/maps/ruler_stand/mergemaiden/materials/mat_gem | c0cd0c6d-e48d-2728-24cf-08aa436a8ff7","GeomIndex":2}]},
+					{"objectType":5003,"AsmAsset":"sc3d/rulers/mergemaiden/default/animation/asm_mergemaiden_collection | defe63bc-4e47-b4f3-2e0e-8cb9073d5633"}
+				]
+			},
+			{
+				"name":"model.005",
+				"pos":[2.2544932,-3.298445,-20234587e-16],
+				"rot":[-90,0,0],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5001,
+						"MatLODCap":-1,
+						"MinDeviceCap":-1,
+						"ShadowVisible":true,
+						"Model":"sc3d/rulers/mergemaiden/default/model/chr_mergemaiden_rig | ec79f249-79ea-2dd8-5918-d32037534444",
+						"Geometries":[{"Name":"Arm_LOD0","MaterialOverride":"sc3d/shared/materials/base_pbr | c0cd0c6d-c443-a875-4429-bb622326c4c8"},{"Name":"MergeMaiden__LOD0","MaterialOverride":"sc3d/rulers/mergemaiden/green/materials/mat_mergemaiden_skin_green | c0cd0c6d-6bfe-b039-0b0d-0aae0eb74fc0","GeomIndex":3},{"Name":"gem_LOD0.001","MaterialOverride":"sc3d/maps/ruler_stand/mergemaiden/materials/mat_gem_green | c0cd0c6d-dd80-e41b-3da1-f0351f0a41ed","GeomIndex":2}]
+					},
+					{"objectType":5003,"AsmAsset":"sc3d/rulers/mergemaiden/green/animation/asm_mergemaiden_skin_green_collection | defe63bc-390e-69db-990d-50a2bf7db88b"}
+				]
+			},
+			{
+				"name":"model.006",
+				"pos":[4.3747244,-3.314576,0],
+				"rot":[-90,0,0],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5001,
+						"MatLODCap":-1,
+						"MinDeviceCap":-1,
+						"ShadowVisible":true,
+						"Model":"sc3d/rulers/mergemaiden/default/model/chr_mergemaiden_rig | ec79f249-79ea-2dd8-5918-d32037534444",
+						"Geometries":[
+							{"Name":"Eyes_LOD0","MaterialOverride":"sc3d/rulers/mergemaiden/red/materials/mat_mergemaiden_eyes_red | c0cd0c6d-fed8-627d-deba-7a8111f98005","GeomIndex":1},
+							{"Name":"Arm_LOD0","MaterialOverride":"sc3d/rulers/mergemaiden/red/materials/mat_mergemaiden_skin_red | c0cd0c6d-fd2e-6199-5d89-84de684b6da7"},
+							{"Name":"MergeMaiden__LOD0","MaterialOverride":"sc3d/rulers/mergemaiden/red/materials/mat_mergemaiden_skin_red | c0cd0c6d-fd2e-6199-5d89-84de684b6da7","GeomIndex":3},
+							{"Name":"gem_LOD0.001","MaterialOverride":"sc3d/maps/ruler_stand/mergemaiden/materials/mat_gem_red | c0cd0c6d-6446-6247-2493-9aefd35ef11d","GeomIndex":2}
+						]
+					},
+					{"objectType":5003,"AsmAsset":"sc3d/rulers/mergemaiden/red/animation/asm_mergemaiden_skin_red_collection | defe63bc-3f8b-7722-df9a-e92518e2743e"}
+				]
+			},
+			{
+				"name":"model.007",
+				"pos":[6.4996824,-3.2982447,0],
+				"rot":[-90,0,0],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5001,
+						"MatLODCap":-1,
+						"MinDeviceCap":-1,
+						"ShadowVisible":true,
+						"Model":"sc3d/rulers/mergemaiden/default/model/chr_mergemaiden_rig | ec79f249-79ea-2dd8-5918-d32037534444",
+						"Geometries":[{"Name":"Arm_LOD0","MaterialOverride":"sc3d/rulers/mergemaiden/yellow/materials/mat_mergemaiden_skin_yellow | c0cd0c6d-1312-7564-b368-628be25cdb2a"},{"Name":"MergeMaiden__LOD0","MaterialOverride":"sc3d/rulers/mergemaiden/yellow/materials/mat_mergemaiden_skin_yellow | c0cd0c6d-1312-7564-b368-628be25cdb2a","GeomIndex":3},{"Name":"gem_LOD0.001","MaterialOverride":"sc3d/maps/ruler_stand/mergemaiden/materials/mat_gem_yellow | c0cd0c6d-0d60-3489-ad23-062486fe5b7e","GeomIndex":2}]
+					},
+					{"objectType":5003,"AsmAsset":"sc3d/rulers/mergemaiden/yellow/animation/asm_mergemaiden_skin_yellow_collection | defe63bc-b139-61c1-3181-f712a7d53d5b"}
+				]
+			}
+		]
+	}
+}

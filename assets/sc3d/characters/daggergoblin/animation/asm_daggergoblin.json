@@ -1,0 +1,48 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"AttackWavedown",
+			"Animation":"sc3d/characters/daggergoblin/animation/chr_daggergoblin_attack01 | ec79f249-183d-7e75-b892-661f2e3b90b8",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":14,
+			"EndFrame":35,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_goblin/unit_merge_tactics_goblin_atk | 0e32651a-42b5-b3f4-a275-50b63b72f7f3"}]
+		},
+		{"Type":"AnimClip","Name":"AttackWaveup","Animation":"sc3d/characters/daggergoblin/animation/chr_daggergoblin_attack01 | ec79f249-183d-7e75-b892-661f2e3b90b8","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":13},
+		{
+			"Type":"AnimClip",
+			"Name":"Victory",
+			"Loop":true,
+			"Animation":"sc3d/characters/daggergoblin/animation/chr_daggergoblin_victory | ec79f249-aaa8-a393-4a49-2995114eae77",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/victory/vfx_general_victory | 28de9f14-4b74-b619-0b3e-9c56a51ba46d","NotLooped":true}]
+		},
+		{"Type":"AnimClip","Name":"DizzyStart","Animation":"sc3d/characters/daggergoblin/animation/chr_daggergoblin_dizzy | ec79f249-8295-b4fe-222b-efb9c36d6cd7","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":11},
+		{"Type":"AnimClip","Name":"BasicIdle","Animation":"sc3d/characters/daggergoblin/animation/chr_daggergoblin_basic_idle | ec79f249-ff1d-f6de-5fef-13c5f664291a","TransInTime":0.2,"TransOutTime":0.2},
+		{"Type":"AnimClip","Name":"Walk","Loop":true,"Animation":"sc3d/characters/daggergoblin/animation/chr_daggergoblin_run | ec79f249-a0b3-f05c-e03a-320ddfb54f9d","BaseSpeed":1.5,"TransInTime":0.2,"TransOutTime":0.5},
+		{"Type":"Random","Name":"Idle","Loop":true,"SubStates":["BasicIdle"]},
+		{"Type":"Random","Name":"Prepare","Loop":true,"SubStates":["BasicIdle","BasicIdle","BasicIdle","IdleBreak","BasicIdle","BasicIdle","BasicIdle"]},
+		{"Type":"AnimClip","Name":"VictoryLoop","Loop":true,"Animation":"sc3d/characters/daggergoblin/animation/chr_daggergoblin_victory | ec79f249-aaa8-a393-4a49-2995114eae77"},
+		{"Type":"AnimClip","Name":"DizzyLoop","Loop":true,"Animation":"sc3d/characters/daggergoblin/animation/chr_daggergoblin_dizzy | ec79f249-8295-b4fe-222b-efb9c36d6cd7","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":12,"EndFrame":30},
+		{"Type":"AnimClip","Name":"SkillWavedown","Animation":"sc3d/characters/daggergoblin/animation/chr_daggergoblin_skill | ec79f249-3d52-6cda-9d6f-1426a278ced3","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":20,"EndFrame":30},
+		{"Type":"AnimClip","Name":"SkillWaveup","Animation":"sc3d/characters/daggergoblin/animation/chr_daggergoblin_skill | ec79f249-3d52-6cda-9d6f-1426a278ced3","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":4},
+		{"Type":"AnimClip","Name":"IdleBreak","Animation":"sc3d/characters/daggergoblin/animation/chr_daggergoblin_idle_break | ec79f249-8779-f4e4-4724-7daa67743326","TransInTime":0.1,"TransOutTime":0.1},
+		{"Type":"AnimClip","Name":"InAir","Loop":true,"Animation":"sc3d/characters/daggergoblin/animation/chr_daggergoblin_basic_idle | ec79f249-ff1d-f6de-5fef-13c5f664291a"},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop",
+			"Animation":"sc3d/characters/daggergoblin/animation/chr_daggergoblin_drop | ec79f249-fba5-62bb-3b3e-826384d68a23",
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/buy/vfx_general_buy | 28de9f14-8f86-6fe5-4f32-c48bf8deb2d8","NotLooped":true},{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_goblin/unit_merge_tactics_goblin_drop | 0e32651a-35d6-2408-15ab-758a8e674183"}]
+		},
+		{"Type":"Sequence","Name":"Attack","Loop":true,"SubStates":["AttackWaveup","AttackWavedown"]},
+		{"Type":"Sequence","Name":"Skill","SubStates":["SkillWaveup","SkillWaveup02","SkillWaveup03","SkillWavedown"]},
+		{"Type":"AnimClip","Name":"Run","Loop":true,"Animation":"sc3d/characters/daggergoblin/animation/chr_daggergoblin_run | ec79f249-a0b3-f05c-e03a-320ddfb54f9d","TransInTime":0.2,"TransOutTime":0.2},
+		{"Type":"AnimClip","Name":"SkillWaveup02","Animation":"sc3d/characters/daggergoblin/animation/chr_daggergoblin_skill | ec79f249-3d52-6cda-9d6f-1426a278ced3","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":5,"EndFrame":10},
+		{"Type":"AnimClip","Name":"SkillWaveup03","Animation":"sc3d/characters/daggergoblin/animation/chr_daggergoblin_skill | ec79f249-3d52-6cda-9d6f-1426a278ced3","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":11,"EndFrame":19},
+		{"Type":"Sequence","Name":"Dizzy","SubStates":["DizzyStart","DizzyLoop"]}
+	],
+	"DefaultState":"Prepare"
+}

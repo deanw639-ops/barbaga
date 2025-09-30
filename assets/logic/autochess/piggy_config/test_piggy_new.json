@@ -1,0 +1,15 @@
+{
+	"AutoOpenRound":[3,6,9],
+	"AutoOpenStacks":[9999,9999,9999],
+	"LoseStackAfterOpen":1000,
+	"WinRoundGrowth":2,
+	"LoseRoundGrowth":2,
+	"GrowthRound":[1,2,3,4,5,6,7,8,9,10],
+	"KillUnitGrowth":2,
+	"ItemDropRate":500,
+	"ItemCapPerOpen":2,
+	"GoldenElixirPrice":2,
+	"ItemPrice":10,
+	"FluctuationMax":200,
+	"FluctuationGlobally":true
+}

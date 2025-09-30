@@ -1,0 +1,27 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":4,
+		"lifetime":0.8,
+		"mass":1,
+		"spawnPointOffset":{},
+		"followEmitter":true,
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"c":1}]},
+			{"__class":"SpawnRate","duration":1.8,"spawnRate":3}
+		]
+	},
+	"render":{
+		"globalScale":0.1,
+		"scale":[0.11458334,0.7473959,0.09635419,0.9322917,0.03,0.08],
+		"scaleJitter":0.015,
+		"color":[1,1,1],
+		"alpha":[0.16145834,0.48958334,0.4635417,0.9479167,0,0.55],
+		"gradient":[{"a":1},{"offset":1,"r":1,"g":1,"b":1,"a":1}],
+		"rotationSpeed":10,
+		"rotationSpeedJitter":20,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/vfx_autochess/vmc_rs_t4_mergemaiden_def_gem_loop | 49e9c85e-cc48-4162-88a8-56e6c60e52cf"]
+}

@@ -1,0 +1,41 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"pos",
+				"pos":[0,-1.5761619,-0.6475019],
+				"rot":[0,0,0],
+				"scl":[0.8,0.8,0.8],
+				"children":[
+					{
+						"name":"vfx_muzzle",
+						"pos":[0,0,1.5],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"Particle":"sc3d/effects/ruler_attacks/t4/king/def/particles/ps_ra_t4_king_def_muzzle_impact | 21fb952f-cd8c-26cc-add0-a81c75706314","FollowScale":true,"Layer":1,"Basis":2,"SimulationSpace":1,"Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_smoke",
+						"pos":[0,0,1.5],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"Particle":"sc3d/effects/ruler_attacks/t4/king/def/particles/ps_ra_t4_king_def_muzzle_smoke | 21fb952f-295f-fe96-e9d2-7d0016989066","FollowAngle":true,"Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_spark",
+						"pos":[0,0,1.5],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"Particle":"sc3d/effects/ruler_attacks/t4/king/def/particles/ps_ra_t4_king_def_muzzle_spark | 21fb952f-9a9f-2cd5-9a74-0805ed82e58b","FollowAngle":true,"Layer":1,"Offset":[0,0,0]}]
+					}
+				]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

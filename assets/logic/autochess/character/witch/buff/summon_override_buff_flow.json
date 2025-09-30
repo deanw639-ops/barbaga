@@ -1,0 +1,18 @@
+{
+	"r":{
+		"name":"summon_override_buff_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[-10,340],"m_nextNodeID":1002}},
+			{
+				"obj":{
+					"name":"override",
+					"id":1001,
+					"pos":[560,430],
+					"m_nextNodeID":1002,
+					"node_actions":[{"node_action_type":12,"node_action_obj":{"m_duration":1000,"m_track":1,"ResetOnReset":true,"AbilityMask":1}}]
+				}
+			},
+			{"obj":{"name":"4000","id":1002,"pos":[270,350],"m_duration":4000,"m_nextNodeID":1001}}
+		]
+	}
+}

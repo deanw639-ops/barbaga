@@ -1,0 +1,26 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_spark",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":" | 21fb952f-4579-e92c-055a-81df95904aca","Layer":1,"Offset":[0,0,0.8]}]
+			},
+			{
+				"name":"vfx_impact",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/assassin/particles/ps_trait_assassin_critical_hit_impact | 21fb952f-8110-3bc1-8171-92710377c377","Layer":1,"Offset":[0,0,0.8]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

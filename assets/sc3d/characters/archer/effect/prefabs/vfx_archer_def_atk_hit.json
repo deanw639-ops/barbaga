@@ -1,0 +1,34 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_sparks",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.6,0.6,0.6],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/archer/effect/particles/ps_archer_def_atk_hit_sparks | 21fb952f-4b48-64ab-6bf8-32110b6972e3","FollowScale":true,"Layer":1,"SimulationSpace":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_impact",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.7,0.7,0.7],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/archer/effect/particles/ps_archer_def_atk_hit_impact | 21fb952f-0ee7-7352-6e5d-b57dd80e8778","FollowScale":true,"Layer":1,"SimulationSpace":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"bone",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"children":[{"name":"vfx_arrow","pos":[0,0,0],"rot":[0,0,0],"scl":[1,1,1]}],
+				"components":[{"objectType":5012,"BoneName":"Spine1"}]
+			}
+		],
+		"components":[{"objectType":5005},{"objectType":5002,"Sound":"soundbanks/unit_merge_tactics_archer/unit_merge_tactics_archer_atk_hit | 0e32651a-2059-7520-607a-de42ca79e568"}]
+	}
+}

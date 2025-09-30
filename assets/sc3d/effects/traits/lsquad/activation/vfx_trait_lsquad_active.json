@@ -1,0 +1,26 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_background",
+				"pos":[0,0,0.8],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/lsquad/particles/ps_trait_lsquad_acitve_background | 21fb952f-f34f-2e45-73f9-f3e0ac1b51c5","Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_active",
+				"pos":[0,0,0.7],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/lsquad/particles/ps_trait_lsquad_active | 21fb952f-dcfc-b987-7c92-217f401bd44a","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

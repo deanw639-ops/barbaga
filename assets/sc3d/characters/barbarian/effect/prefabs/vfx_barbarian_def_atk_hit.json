@@ -1,0 +1,19 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_impact",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.7,0.7,0.7],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/barbarian/effect/particles/ps_barbarian_def_atk_hit_impact | 21fb952f-a97d-68ae-c94d-5d8faa8347cd","FollowScale":true,"Layer":1,"SimulationSpace":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

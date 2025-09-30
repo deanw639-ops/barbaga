@@ -1,0 +1,25 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"lifetime":1.5,
+		"mass":1,
+		"spawnPointOffset":{"z":1},
+		"gravity":[0,0,1],
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"c":1}]}
+		]
+	},
+	"render":{
+		"globalScale":0.08,
+		"scale":[0.09375,0.6617501,0,0.956125,0.025,0.225],
+		"color":[0.30208334,0.0052083433,0,0.9869792,[0.6,1,1],[0,0.1,1]],
+		"alpha":1,
+		"gradient":[{"a":1},{"offset":1,"r":1,"g":1,"b":1,"a":1}],
+		"alphaFadeout":0.3,
+		"trailDuration":1,
+		"trailWidth":1,
+		"blendMode":2
+	},
+	"movieclip":["sc/vfx_autochess/vmc_trait_ranger_active_wind | 49e9c85e-ff65-49aa-8b2d-a77ef0a647a6"]
+}

@@ -1,0 +1,69 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_ground",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/effects/traits/lsquad/particles/ps_trait_lsquad_buff_ground | 21fb952f-653c-ac64-45be-ce183af7f4ac","Basis":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_back",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/traits/lsquad/particles/ps_trait_lsquad_buff_back | 21fb952f-060e-353d-c62c-e3e596e3da68","Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_spark",
+				"pos":[0,0,0.2],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/lsquad/particles/ps_trait_lsquad_buff_particle | 21fb952f-80db-77b5-80bb-b27c974a193b","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_aura",
+				"pos":[-5124861e-14,0,1.2],
+				"rot":[-90,0,-180],
+				"scl":[0.6,1.2,1],
+				"components":[
+					{"objectType":5001,"MinDeviceCap":2,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/traits/lsquad/materials/mat_trait_lsquad_buff_aura | c0cd0c6d-55f3-a031-7556-1bccb1f34bf6"}]}
+				]
+			},
+			{
+				"name":"vfx_aura_add",
+				"pos":[-5124861e-14,0,1.2],
+				"rot":[-90,180,0],
+				"scl":[0.6,1.2,1],
+				"components":[
+					{"objectType":5001,"MinDeviceCap":2,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/traits/lsquad/materials/mat_trait_lsquad_buff_aura_add | c0cd0c6d-bd26-22fc-9dd7-02589a93815c"}]}
+				]
+			},
+			{
+				"name":"vfx_glow",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/effects/traits/lsquad/particles/ps_trait_lsquad_buff_glow | 21fb952f-7716-616a-f732-74bef370be80","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_start",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/lsquad/particles/ps_trait_lsquad_buff_start | 21fb952f-de03-fe8b-5e15-f3361271e9f2","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[
+			{"objectType":5005},
+			{"objectType":5014,"timelines":[{"name":"vfx_trait_lsquad_buff_timeline","asset":"sc3d/effects/traits/lsquad/buff/vfx_trait_lsquad_buff_timeline | 0644802f-adf1-6381-0d2b-0a90060cc48f"}],"defaultTimeline":"lsquad_buff_start"},
+			{"objectType":5016,"TimelineName":"vfx_trait_lsquad_buff_timeline"}
+		]
+	}
+}

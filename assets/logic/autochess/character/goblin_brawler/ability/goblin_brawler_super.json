@@ -1,0 +1,12 @@
+{
+	"Tags":["logic/autochess/ability_tag/vulnerable | b520a106-c25a-a320-e2fc-47d8c87ca9ed"],
+	"description":"TID_SUPER_SET_1_GOBLIN_CAGE_DES",
+	"GrowthTitles":["TID_AUTOCHESS_SUPER_ATTR_ABILITYDMG_TITLE","TID_AUTOCHESS_SUPER_ATTR_STUN_TITLE"],
+	"GrowthAttrNames":["damage","stun"],
+	"InheritedTarget":true,
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/goblin_brawler/ability/goblin_brawler_super_flow | d88fcdc1-61b4-39f3-81ba-e1ff0031336a",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"Attributes":[{"Name":"stun","Value":[2000,2000,3000,5000],"Unit":1}],
+	"AttributeOverrides":[{"Name":"damage","Value":[500,600,900,1400]},{"Name":"energycost","Value":[85]}]
+}

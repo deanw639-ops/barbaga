@@ -1,0 +1,54 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_ground_normal",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/traits/clan/particles/ps_trait_clan_buff_ground_normal | 21fb952f-b5c5-2130-1572-8badda6f3713","Basis":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_glow_normal",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/clan/particles/ps_trait_clan_buff_glow_normal | 21fb952f-b011-3d3d-f033-8a88f5d314f5","Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_aura_normal",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/clan/particles/ps_trait_clan_buff_aura_normal | 21fb952f-449e-6bd4-242d-90dd7f030511","Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_aura_add",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/effects/traits/clan/particles/ps_trait_clan_buff_aura_add | 21fb952f-ac5e-f364-4c0d-3ba19d38710d","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_ground_add",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/effects/traits/clan/particles/ps_trait_clan_buff_ground_add | 21fb952f-5cd6-e975-3c4d-3bc91d797d9b","Layer":1,"Basis":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_particle",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/effects/traits/clan/particles/ps_trait_clan_buff_particle | 21fb952f-816d-a00e-a1a8-7497e63947a1","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

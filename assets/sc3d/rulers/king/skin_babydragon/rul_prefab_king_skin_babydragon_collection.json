@@ -1,0 +1,43 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[-90,180,-180],
+				"scl":[1,1,1],
+				"components":[
+					{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/rulers/king/skin_babydragon/model/rul_king_skin_babydragon_rig | ec79f249-ebbd-2fff-eb86-56cdadde9fe7","Geometries":[{"Name":"DragonKing_LOD0.002","MaterialOverride":"sc3d/rulers/king/default/materials/mat_king | c0cd0c6d-7161-b526-b1c7-0e93ad8fe0e1","GeomIndex":1}]},
+					{"objectType":5003,"AsmAsset":"sc3d/rulers/king/skin_babydragon/animation/asm_king_skin_babydragon_collection | defe63bc-9c1a-3799-7c9f-247aa8aebb98"}
+				]
+			},
+			{
+				"name":"camera",
+				"pos":[0,1.6500001,6.514351],
+				"rot":[-84.699615,180,-180],
+				"scl":[1,1,1],
+				"components":[{"objectType":5011,"Fov":37.7341,"Near":2,"Far":1000}]
+			},
+			{
+				"name":"light",
+				"pos":[0,0,0],
+				"rot":[-24.799986,166.39995,133.39993],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":4.5,
+						"MainLight":true,
+						"Color":{"r":99,"g":90,"b":72,"a":255},
+						"Ambient":{"r":35,"g":58,"b":38,"a":25}
+					}
+				]
+			}
+		]
+	}
+}

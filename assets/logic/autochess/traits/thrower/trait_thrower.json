@@ -1,0 +1,6 @@
+{
+	"TID":"TID_TRAIT_THROWER",
+	"DescTID":"TID_TRAIT_THROWER_DES",
+	"Icon":"sc/ui_trait_icon/trait_icon_thrower | 49e9c85e-5969-4d76-a027-87f43f813ab6",
+	"Tiers":[{"DescTid":"TID_TRAIT_THROWER_DES_A","MinUnits":3,"UnitEffects":["logic/autochess/traits/thrower/trait_thrower_effect_1 | d88fcdc1-dfd6-ee0f-1f1f-fc550c6481fc"],"ActivationVfx":"sc3d/effects/traits/thrower/activation/vfx_trait_thrower_active | 28de9f14-bad2-b2b9-fa16-b1ba4cc5131f"}]
+}

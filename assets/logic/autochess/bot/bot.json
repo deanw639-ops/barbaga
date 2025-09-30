@@ -1,0 +1,42 @@
+{
+	"BotConfigs":[
+		{"BehaviorAsset":"logic/autochess/bot/bot_tester | d36dc8a1-1813-2463-b84c-8583d1e6caee","ElixirLimits":[99],"ChessCostLimits":[5],"ChessCountLimits":[9],"MinCardLevel":1,"MaxCardLevel":14},
+		{
+			"ArenaIndex":1,
+			"BehaviorAsset":"logic/autochess/bot/bot_dda_meta | d36dc8a1-f081-651f-d01d-cde7a4d4b44b",
+			"ElixirLimits":[99],
+			"ChessCostLimits":[4,4,5],
+			"ChessCountLimits":[2,3,3,3,4],
+			"TraitLevelLimits":[1,1,2],
+			"MinCardLevel":2,
+			"MaxCardLevel":5
+		},
+		{
+			"ArenaIndex":2,
+			"BehaviorAsset":"logic/autochess/bot/bot_dda_meta_ii | d36dc8a1-8e28-f553-2e48-c2c6e582bd67",
+			"ElixirLimits":[99],
+			"ChessCostLimits":[5],
+			"ChessCountLimits":[2,3,3,3,4,6],
+			"TraitLevelLimits":[1,1,2],
+			"MinCardLevel":3,
+			"MaxCardLevel":8
+		},
+		{
+			"ArenaIndex":3,
+			"BehaviorAsset":"logic/autochess/bot/bot_dda_meta_ii | d36dc8a1-8e28-f553-2e48-c2c6e582bd67",
+			"ElixirLimits":[99],
+			"ChessCostLimits":[5],
+			"ChessCountLimits":[6],
+			"TraitLevelLimits":[1,1,2],
+			"MinCardLevel":3,
+			"MaxCardLevel":8
+		},
+		{"ArenaIndex":4,"BehaviorAsset":"logic/autochess/bot/bot_dda_meta_ii | d36dc8a1-8e28-f553-2e48-c2c6e582bd67","ElixirLimits":[99],"ChessCostLimits":[5],"ChessCountLimits":[6],"TraitLevelLimits":[2],"MinCardLevel":5,"MaxCardLevel":9},
+		{"ArenaIndex":5,"BehaviorAsset":"logic/autochess/bot/bot_dda_meta_ii | d36dc8a1-8e28-f553-2e48-c2c6e582bd67","ElixirLimits":[99],"ChessCostLimits":[5],"ChessCountLimits":[6],"TraitLevelLimits":[2],"MinCardLevel":5,"MaxCardLevel":9},
+		{"ArenaIndex":6,"BehaviorAsset":"logic/autochess/bot/bot_dda_meta_ii | d36dc8a1-8e28-f553-2e48-c2c6e582bd67","ElixirLimits":[99],"ChessCostLimits":[5],"ChessCountLimits":[6],"TraitLevelLimits":[9],"MinCardLevel":7,"MaxCardLevel":10},
+		{"ArenaIndex":7,"BehaviorAsset":"logic/autochess/bot/bot_dda_meta_ii | d36dc8a1-8e28-f553-2e48-c2c6e582bd67","ElixirLimits":[99],"ChessCostLimits":[5],"ChessCountLimits":[6],"TraitLevelLimits":[9],"MinCardLevel":7,"MaxCardLevel":10},
+		{"ArenaIndex":8,"BehaviorAsset":"logic/autochess/bot/bot_dda_meta_ii | d36dc8a1-8e28-f553-2e48-c2c6e582bd67","ElixirLimits":[99],"ChessCostLimits":[9],"ChessCountLimits":[6],"TraitLevelLimits":[9],"MinCardLevel":10,"MaxCardLevel":13},
+		{"ArenaIndex":9,"BehaviorAsset":"logic/autochess/bot/bot_dda_meta_ii | d36dc8a1-8e28-f553-2e48-c2c6e582bd67","ElixirLimits":[99],"ChessCostLimits":[9],"ChessCountLimits":[9],"TraitLevelLimits":[9],"MinCardLevel":11,"MaxCardLevel":14},
+		{"ArenaIndex":10,"BehaviorAsset":"logic/autochess/bot/bot_dda_meta_ii | d36dc8a1-8e28-f553-2e48-c2c6e582bd67","ElixirLimits":[99],"ChessCostLimits":[9],"ChessCountLimits":[9],"TraitLevelLimits":[9],"MinCardLevel":11,"MaxCardLevel":14}
+	]
+}

@@ -1,0 +1,37 @@
+{
+	"anims":{
+		"nodes":["fg"],
+		"data":[
+			{
+				"anims":[
+					{
+						"prop":"r",
+						"value":{
+							"_v":{
+								"timelineValue":{"keys":[{"e":1,"c":0.349},{"s":1,"e":1,"c":0.31}]}
+							}
+						}
+					},
+					{
+						"prop":"g",
+						"value":{
+							"_v":{
+								"timelineValue":{"keys":[{"e":1,"c":0.698},{"s":1,"e":1,"c":0.298}]}
+							}
+						}
+					},
+					{
+						"prop":"b",
+						"value":{
+							"_v":{
+								"timelineValue":{"keys":[{"e":1,"c":0.898},{"s":1,"e":1,"c":0.298}]}
+							}
+						}
+					}
+				]
+			}
+		]
+	},
+	"labels":[[0,"activated"],[1,"disabled"]],
+	"total_time":1
+}

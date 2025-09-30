@@ -1,0 +1,6 @@
+{
+	"Filter":"logic/autochess/filter/ally_self | 3508bc9a-ab1a-eedf-0bdb-8a56065cd76c",
+	"AbilityFlow":"logic/autochess/character/giant_skeleton/ability/giant_skeleton_dead_flow | d88fcdc1-810c-f387-2190-7f1ee031243d",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"AttributeOverrides":[{"Name":"damage","Value":[200,400,800,1600]},{"Name":"criticalrate","Value":[15]},{"Name":"criticalvalue","Value":[50]}]
+}

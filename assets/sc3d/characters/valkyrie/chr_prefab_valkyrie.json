@@ -1,0 +1,32 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/characters/valkyrie/model/chr_valkyrie_rig_lod1 | ec79f249-5999-a140-79d9-5872db114238"},{"objectType":5003,"AsmAsset":"sc3d/characters/valkyrie/animation/asm_valkyrie | defe63bc-2795-f74a-270a-9e077b8cea37"}]
+			},
+			{
+				"name":"Node",
+				"pos":[0,0,0],
+				"rot":[-86.399994,-179.99998,151],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":3,
+						"Color":{"r":255,"g":255,"b":255,"a":255},
+						"Ambient":{"r":156,"g":156,"b":156,"a":25}
+					}
+				]
+			}
+		]
+	}
+}

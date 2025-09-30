@@ -1,0 +1,1 @@
+{"NameTID":"TID_AUGMENT_LEGACY_TITLE","DescTID":"TID_AUGMENT_LEGACY_DES","Icon":"sc/ui_autochess_icons/augment_icon_legacy | 49e9c85e-2fa4-46a1-b23a-634d6b3ab6e9","Weight":10,"Rules":[{"RuleType":2,"FlowAsset":"logic/autochess/augments/augment_basic/legacy_augment/augment_legacy_flow | 7c56ba3f-114c-2d40-91db-1e8bd464a4f3"}]}

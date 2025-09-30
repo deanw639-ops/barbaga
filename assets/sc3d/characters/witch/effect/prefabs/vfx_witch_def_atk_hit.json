@@ -1,0 +1,26 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_sparks",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.85,0.85,0.85],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/witch/effect/particles/ps_witch_def_atk_hit_sparks | 21fb952f-029e-2e0e-0262-64f694364b4b","FollowScale":true,"Layer":1,"SimulationSpace":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_impact",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/witch/effect/particles/ps_witch_def_atk_hit_impact | 21fb952f-a7fd-ab5e-670e-5f231f2a8e49","FollowScale":true,"Layer":1,"SimulationSpace":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005},{"objectType":5002,"Sound":"soundbanks/unit_merge_tactics_witch/unit_merge_tactics_witch_atk_hit | 0e32651a-1448-b233-3494-a1049992f91b"}]
+	}
+}

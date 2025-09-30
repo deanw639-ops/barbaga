@@ -1,0 +1,33 @@
+{
+	"anims":{
+		"nodes":["elixir","star_level"],
+		"data":[
+			{
+				"anims":[
+					{
+						"prop":"hidden",
+						"value":{
+							"_v":{
+								"timelineValue":{"keys":[{"e":0.5},{"s":0.5,"e":0.5,"c":1}]}
+							}
+						}
+					}
+				]
+			},
+			{
+				"anims":[
+					{
+						"prop":"hidden",
+						"value":{
+							"_v":{
+								"timelineValue":{"keys":[{"e":0.5,"c":1},{"s":0.5,"e":0.5}]}
+							}
+						}
+					}
+				]
+			}
+		]
+	},
+	"labels":[[0,"normal"],[0.5,"result"]],
+	"total_time":0.5
+}

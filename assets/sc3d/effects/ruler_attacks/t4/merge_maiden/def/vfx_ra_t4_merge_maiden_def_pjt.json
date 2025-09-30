@@ -1,0 +1,112 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"pos",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.9,0.9,0.9],
+				"children":[
+					{
+						"name":"vfx_trail_glow",
+						"pos":[0,-1.6,0],
+						"rot":[0,0,-179.9999],
+						"scl":[1.25,1.6,1],
+						"components":[
+							{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/ruler_attacks/t4/merge_maiden/def/materials/mat_ra_t4_merge_maiden_def_pjt_trail_glow | c0cd0c6d-f02a-a173-905c-eaae556a6ecd"}]}
+						]
+					},
+					{
+						"name":"vfx_trail_02",
+						"pos":[0,-3.5,-3065821e-12],
+						"rot":[0,-179.9999,-179.9999],
+						"scl":[1.35,3.5,1],
+						"components":[
+							{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_100 | ec79f249-8a14-2dbd-2a7a-ab45f3028073","Geometries":[{"Name":"sm_plane_100","MaterialOverride":"sc3d/effects/ruler_attacks/t4/merge_maiden/def/materials/mat_ra_t4_merge_maiden_def_pjt_trail_02_add | c0cd0c6d-084c-3f51-8848-ce5f27db81e4"}]}
+						]
+					},
+					{
+						"name":"vfx_trail_01",
+						"pos":[-0.1,-2,0],
+						"rot":[0,0,-179.9999],
+						"scl":[0.95,2,1],
+						"components":[
+							{"objectType":5001,"MinDeviceCap":1,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_100 | ec79f249-8a14-2dbd-2a7a-ab45f3028073","Geometries":[{"Name":"sm_plane_100","MaterialOverride":"sc3d/effects/ruler_attacks/t4/merge_maiden/def/materials/mat_ra_t4_merge_maiden_def_pjt_trail_01 | c0cd0c6d-4304-7ab7-6368-cf50261e446d"}]}
+						]
+					},
+					{
+						"name":"vfx_head",
+						"pos":[0,-0.30221528,0],
+						"rot":[0,0,0],
+						"scl":[0.55,1.15,1],
+						"components":[
+							{"objectType":5001,"MinDeviceCap":1,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/ruler_attacks/t4/merge_maiden/def/materials/mat_ra_t4_merge_maiden_def_pjt_head | c0cd0c6d-3c71-bacf-bc21-3d03cc5e2355"}]}
+						]
+					},
+					{
+						"name":"vfx_trail_01_add_01",
+						"pos":[-0.1,-2,0],
+						"rot":[0,0,-179.9999],
+						"scl":[0.95,2,1],
+						"components":[
+							{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_100 | ec79f249-8a14-2dbd-2a7a-ab45f3028073","Geometries":[{"Name":"sm_plane_100","MaterialOverride":"sc3d/effects/ruler_attacks/t4/merge_maiden/def/materials/mat_ra_t4_merge_maiden_def_pjt_trail_01_add_01 | c0cd0c6d-c920-bcbe-49a8-20148c0f3ff4"}]}
+						]
+					},
+					{
+						"name":"vfx_trail_01_add_02",
+						"pos":[-0.1,-2,0],
+						"rot":[0,0,-179.9999],
+						"scl":[0.95,2,1],
+						"components":[
+							{"objectType":5001,"MinDeviceCap":1,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_100 | ec79f249-8a14-2dbd-2a7a-ab45f3028073","Geometries":[{"Name":"sm_plane_100","MaterialOverride":"sc3d/effects/ruler_attacks/t4/merge_maiden/def/materials/mat_ra_t4_merge_maiden_def_pjt_trail_01_add_02 | c0cd0c6d-607e-3fa8-20be-6f39349fcd4f"}]}
+						]
+					},
+					{
+						"name":"vfx_trail_bridge",
+						"pos":[0,-1.5,0],
+						"rot":[0,0,-179.9999],
+						"scl":[0.5,1.5,0.9999994],
+						"components":[
+							{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/ruler_attacks/t4/merge_maiden/def/materials/mat_ra_t4_merge_maiden_def_pjt_trail_bridge | c0cd0c6d-ca7f-ffb6-2a78-e34dd7da3e4b"}]}
+						]
+					},
+					{
+						"name":"vfx_head_add",
+						"pos":[0,-0.30221528,0],
+						"rot":[0,0,0],
+						"scl":[0.55,1.15,1],
+						"components":[
+							{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/ruler_attacks/t4/merge_maiden/def/materials/mat_ra_t4_merge_maiden_def_pjt_head_add | c0cd0c6d-bb42-6e8a-3b1c-ac235cf87151"}]}
+						]
+					},
+					{
+						"name":"vfx_head_glow_add",
+						"pos":[0,-0.11249649,0],
+						"rot":[0,0,0],
+						"scl":[0.7,1.25,1],
+						"components":[
+							{"objectType":5001,"MinDeviceCap":1,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/ruler_attacks/t4/merge_maiden/def/materials/mat_ra_t4_merge_maiden_def_pjt_head_glow_add | c0cd0c6d-ccb1-7bfa-8ce5-b80659818b89"}]}
+						]
+					},
+					{
+						"name":"vfx_h_bubble",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/effects/ruler_attacks/t4/merge_maiden/def/particles/ps_ra_t4_merge_maiden_def_pjt_bubble | 21fb952f-2dfc-7cec-edfc-6b76fc8e139f","FollowAngle":true,"FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+					}
+				],
+				"components":[
+					{"objectType":5014,"timelines":[{"name":"vfx_ra_t4_merge_maiden_def_pjt_timeline","asset":"sc3d/effects/ruler_attacks/t4/merge_maiden/def/vfx_ra_t4_merge_maiden_def_pjt_timeline | 0644802f-fb07-65d1-3b4b-3997a37674b5"}]},
+					{"objectType":5016,"TimelineName":"vfx_ra_t4_merge_maiden_def_pjt_timeline"}
+				]
+			}
+		],
+		"components":[{"objectType":5005},{"objectType":5010,"LifeTime":0.6},{"objectType":5002,"Sound":"soundbanks/ruler_merge_tactics_spirit_empress_def/ruler_spirit_empress_def_atk_projectile | 0e32651a-a3a7-a75b-e3fc-573f9ebfb057"}]
+	}
+}

@@ -1,0 +1,18 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle","Loop":true,"Animation":"sc3d/characters/dummy/animation/chr_dummies_idle | ec79f249-12bb-b136-9252-aa7b03f719bc"},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop",
+			"Animation":"sc3d/characters/dummy/animation/chr_dummies_drop | ec79f249-b263-6ae7-9211-b3491a5d38c1",
+			"Events":[{"Event":"Effect","Effect":"sc3d/characters/dummy/effect/vfx_dummy_deploy | 28de9f14-bc64-a9b4-3cb9-73a61cb101b3","FireAndForget":true,"Frame":3,"NotLooped":true},{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_dummy/unit_merge_tactics_dummy_drop | 0e32651a-9074-af4d-704d-6ab35b9c0b0f"}]
+		},
+		{"Type":"AnimClip","Name":"Death","Animation":"sc3d/characters/dummy/animation/chr_dummies_death | ec79f249-59cb-a9af-9930-326073d1c3e5"},
+		{"Type":"AnimClip","Name":"Onhit01","Animation":"sc3d/characters/dummy/animation/chr_dummies_onhit_01 | ec79f249-870f-a245-c7f4-c072de4baead"},
+		{"Type":"AnimClip","Name":"Onhit02","Animation":"sc3d/characters/dummy/animation/chr_dummies_onhit_02 | ec79f249-4955-b12b-e9a8-57b3be177e58"},
+		{"Type":"AnimClip","Name":"Onhit03","Animation":"sc3d/characters/dummy/animation/chr_dummies_onhit_03 | ec79f249-d13d-aa7d-f1d1-012d3759da02"},
+		{"Type":"Random","Name":"Onhit","SubStates":["Onhit01","Onhit02","Onhit03"]},
+		{"Type":"AnimClip","Name":"Born","Animation":"sc3d/characters/dummy/animation/chr_dummies_spawn | ec79f249-4570-f526-2570-9047caa7f798"}
+	],
+	"DefaultState":"Idle"
+}

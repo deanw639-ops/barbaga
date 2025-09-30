@@ -1,0 +1,18 @@
+{
+	"components":[
+		{"_c":"AutoChessMovement"},
+		{"_c":"Ability","AbilityBaseRef":"logic/autochess/character/gold_dummy/ability/gold_dummy_attack | 9c17865c-0ad2-e3d1-aa38-55aba8c73033","AbilityBornRef":"logic/autochess/character/gold_dummy/ability/gold_dummy_born | 9c17865c-80cf-e9da-6040-1ed81539c7b2"},
+		{"_c":"Display","Prefab":"sc3d/characters/dummy/chr_prefab_dummy | 28de9f14-08fb-3d45-88ee-2e67874a1404"},
+		{"_c":"Behavior","FSMData":"logic/autochess/fsm/shared/normal_character | d81930b5-4f30-e469-af4a-636df46a895f"},
+		{"_c":"Buff"},
+		{"_c":"Hitpoint"},
+		{"_c":"Transform"},
+		{
+			"_c":"Attribute",
+			"AttributeSheet":"logic/autochess/battle_rule/autochess_unit_attributes | ca8ffa0e-668e-7a3b-2682-12f8d3ddf546",
+			"AttributeOverrides":[{"Name":"curhp","Value":[800]},{"Name":"maxhp","Value":[800]}]
+		},
+		{"_c":"AutoChessUnit","Tid":"TID_AUTOCHESS_SET_1_GOLD_DUMMY","Icon":"sc/ui_autochess_icons/ac_dummy | 49e9c85e-8331-4718-9376-849bb65d3576","DoNotOccupyTeamSize":true,"CanNotSell":true},
+		{"_c":"CircleCollision","Radius":500}
+	]
+}

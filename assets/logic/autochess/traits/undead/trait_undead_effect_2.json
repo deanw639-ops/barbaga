@@ -1,0 +1,38 @@
+{
+	"r":{
+		"name":"trait_undead_effect_2",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[67,206],"m_nextNodeID":-1}},
+			{
+				"type":7,
+				"obj":{
+					"name":"Find 3 Highest HP",
+					"id":1002,
+					"pos":[460,310],
+					"ExecNodeID":1004,
+					"EndNodeID":-1,
+					"LoopVariable":"unit",
+					"Range":"logic/autochess/ranges/circle_all | 39ddd5c6-eec5-60db-4e86-2bc5e80dcd55",
+					"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+					"CenterType":2,
+					"TargetSortType":3,
+					"MaxTargetCount":3,
+					"CenterVar":{}
+				}
+			},
+			{
+				"obj":{
+					"name":"Mark",
+					"id":1004,
+					"pos":[650,310],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":6,"node_action_obj":{"m_track":1,"BuffAsset":"logic/autochess/traits/undead/buff/mark_buff | f5fa09ea-7251-3391-32fe-789af89adf16","BuffDuration":-1,"TargetType":2,"CustomTargetVar":{"VariableName":"unit"}}},
+						{"node_action_type":6,"node_action_obj":{"m_track":2,"BuffAsset":"logic/autochess/traits/undead/buff/damage_buff_2 | f5fa09ea-b515-2919-35f3-b278ea50d819","BuffDuration":1000,"TargetType":2,"CustomTargetVar":{"VariableName":"unit"}}}
+					]
+				}
+			},
+			{"type":4,"obj":{"name":"OnBattleStart","id":4000,"pos":[300,310],"m_nextNodeID":1002}}
+		]
+	}
+}

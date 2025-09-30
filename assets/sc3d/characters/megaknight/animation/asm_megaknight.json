@@ -1,0 +1,81 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"AttackWaveup",
+			"Animation":"sc3d/characters/megaknight/animation/chr_megaknight_attack | ec79f249-c869-ec51-8897-25534b82534b",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":0,
+			"EndFrame":19,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_mega_knight/unit_merge_tactics_mega_knight_atk_cast | 0e32651a-0f0a-33ab-6f2e-b2c4fcf81b9b"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"AttackWavedown",
+			"Animation":"sc3d/characters/megaknight/animation/chr_megaknight_attack | ec79f249-c869-ec51-8897-25534b82534b",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":20,
+			"EndFrame":50,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_mega_knight/unit_merge_tactics_mega_knight_atk_hit | 0e32651a-f5b5-e88a-7525-c3ce9dcc0b15"}]
+		},
+		{"Type":"AnimClip","Name":"BasicIdle","Animation":"sc3d/characters/megaknight/animation/chr_megaknight_basicidle | ec79f249-48a5-3699-2869-d85136750e2e","TransInTime":0.2,"TransOutTime":0.2},
+		{"Type":"AnimClip","Name":"Walk","Loop":true,"Animation":"sc3d/characters/megaknight/animation/chr_megaknight_run | ec79f249-2d45-a820-4d0d-cfb4e1d96a19","BaseSpeed":1.2,"TransInTime":0.2,"TransOutTime":1.5},
+		{"Type":"AnimClip","Name":"DizzyStart","Animation":"sc3d/characters/megaknight/animation/chr_megaknight_dizzy | ec79f249-fb5d-73ea-3b37-f0d05847a5a2","BaseSpeed":1.8,"TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":12},
+		{
+			"Type":"AnimClip",
+			"Name":"Victory",
+			"Loop":true,
+			"Animation":"sc3d/characters/megaknight/animation/chr_megaknight_victory | ec79f249-9e16-f043-7eca-b2a25c9da248",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/victory/vfx_general_victory | 28de9f14-4b74-b619-0b3e-9c56a51ba46d","EndFrame":75,"FireAndForget":true,"NotLooped":true}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SkillWaveup",
+			"Animation":"sc3d/characters/megaknight/animation/chr_megaknight_skill | ec79f249-92c0-fd8e-f2dd-2d7b0a025b45",
+			"TransInTime":0.2,
+			"StartFrame":0,
+			"EndFrame":20,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_mega_knight/unit_merge_tactics_mega_knight_skill_cast | 0e32651a-2efc-a586-eecd-d3296b828538"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"SkillWavedown",
+			"Animation":"sc3d/characters/megaknight/animation/chr_megaknight_skill | ec79f249-92c0-fd8e-f2dd-2d7b0a025b45",
+			"TransOutTime":0.2,
+			"StartFrame":21,
+			"EndFrame":60,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_mega_knight/unit_merge_tactics_mega_knight_skill_hit | 0e32651a-0ab6-a03b-ca30-921405849340"}]
+		},
+		{"Type":"AnimClip","Name":"SkillLoop","Loop":true,"Animation":"sc3d/characters/megaknight/animation/chr_megaknight_skill | ec79f249-92c0-fd8e-f2dd-2d7b0a025b45","StartFrame":20,"EndFrame":20},
+		{
+			"Type":"AnimClip",
+			"Name":"DizzyLoop",
+			"Loop":true,
+			"Animation":"sc3d/characters/megaknight/animation/chr_megaknight_dizzy | ec79f249-fb5d-73ea-3b37-f0d05847a5a2",
+			"BaseSpeed":0.4,
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":13,
+			"EndFrame":30
+		},
+		{"Type":"AnimClip","Name":"IdleBreak","Animation":"sc3d/characters/megaknight/animation/chr_megaknight_idle_break | ec79f249-3067-68ee-90b2-38dc7fa86164","BaseSpeed":1.2,"TransInTime":0.1,"TransOutTime":0.1},
+		{"Type":"AnimClip","Name":"InAir","Loop":true,"Animation":"sc3d/characters/megaknight/animation/chr_megaknight_basicidle | ec79f249-48a5-3699-2869-d85136750e2e","StartFrame":0,"EndFrame":0},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop",
+			"Animation":"sc3d/characters/megaknight/animation/chr_megaknight_drop | ec79f249-ce3d-7b96-ae7d-de8e132e198f",
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/buy/vfx_general_buy | 28de9f14-8f86-6fe5-4f32-c48bf8deb2d8","NotLooped":true},{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_mega_knight/unit_merge_tactics_mega_knight_drop | 0e32651a-82eb-feec-2299-cf302cf2e88d"}]
+		},
+		{"Type":"Random","Name":"Idle","Loop":true,"SubStates":["BasicIdle"]},
+		{"Type":"Random","Name":"Prepare","Loop":true,"SubStates":["BasicIdle","BasicIdle","BasicIdle","IdleBreak","BasicIdle"]},
+		{"Type":"Sequence","Name":"Attack","Loop":true,"SubStates":["AttackWaveup","AttackWavedown"]},
+		{"Type":"Sequence","Name":"Skill","Loop":true,"SubStates":["SkillWaveup","SkillLoop","SkillWavedown"]},
+		{"Type":"AnimClip","Name":"Run","Loop":true,"Animation":"sc3d/characters/megaknight/animation/chr_megaknight_run | ec79f249-2d45-a820-4d0d-cfb4e1d96a19","BaseSpeed":0.8,"TransInTime":0.2,"TransOutTime":0.2},
+		{"Type":"Sequence","Name":"Dizzy","SubStates":["DizzyStart","DizzyLoop"]}
+	],
+	"DefaultState":"Prepare"
+}

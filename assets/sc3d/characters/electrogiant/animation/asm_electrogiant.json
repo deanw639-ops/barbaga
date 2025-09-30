@@ -1,0 +1,66 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"AttackWaveup",
+			"Animation":"sc3d/characters/electrogiant/animation/chr_electrogiant_attack01 | ec79f249-b2d2-ba22-d210-90a8675e5346",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":0,
+			"EndFrame":15,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_electro_giant/unit_merge_tactics_electro_giant_atk_cast | 0e32651a-0b41-f654-8bfa-780f4301daef"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"AttackWavedown",
+			"Animation":"sc3d/characters/electrogiant/animation/chr_electrogiant_attack01 | ec79f249-b2d2-ba22-d210-90a8675e5346",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":16,
+			"EndFrame":45,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_electro_giant/unit_merge_tactics_electro_giant_atk_hit | 0e32651a-49f3-ec40-e9b7-2ab8fc85cb11"}]
+		},
+		{"Type":"AnimClip","Name":"BasicIdle","Animation":"sc3d/characters/electrogiant/animation/chr_electrogiant_basic_idle | ec79f249-6034-7d77-00c5-c7cf9d20c44c","TransInTime":0.2,"TransOutTime":0.2},
+		{"Type":"AnimClip","Name":"DizzyStart","Animation":"sc3d/characters/electrogiant/animation/chr_electrogiant_dizzy | ec79f249-4df7-ba8b-ad28-2dfafceac549","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":17},
+		{
+			"Type":"AnimClip",
+			"Name":"VictoryStart",
+			"Animation":"sc3d/characters/electrogiant/animation/chr_electrogiant_victory | ec79f249-9fd0-eaa1-1f2a-773116e3d8ab",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":0,
+			"EndFrame":89,
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/victory/vfx_general_victory | 28de9f14-4b74-b619-0b3e-9c56a51ba46d","NotLooped":true}]
+		},
+		{"Type":"AnimClip","Name":"Walk","Loop":true,"Animation":"sc3d/characters/electrogiant/animation/chr_electrogiant_walk | ec79f249-4399-6cfe-83d8-75b2d22b2904","BaseSpeed":1.5,"TransInTime":0.2,"TransOutTime":1.3},
+		{
+			"Type":"AnimClip",
+			"Name":"DizzyLoop",
+			"Loop":true,
+			"Animation":"sc3d/characters/electrogiant/animation/chr_electrogiant_dizzy | ec79f249-4df7-ba8b-ad28-2dfafceac549",
+			"BaseSpeed":0.5,
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":18,
+			"EndFrame":34
+		},
+		{"Type":"Random","Name":"Idle","Loop":true,"SubStates":["BasicIdle"]},
+		{"Type":"Random","Name":"Prepare","Loop":true,"SubStates":["BasicIdle","BasicIdle","BasicIdle","IdleBreak","BasicIdle","BasicIdle","BasicIdle","BasicIdle"]},
+		{"Type":"AnimClip","Name":"SkillWaveup","Animation":"sc3d/characters/electrogiant/animation/chr_electrogiant_skill | ec79f249-73fd-3bbb-f3e7-abca3eccea3d","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":50},
+		{"Type":"AnimClip","Name":"SkillWavedown","Animation":"sc3d/characters/electrogiant/animation/chr_electrogiant_skill | ec79f249-73fd-3bbb-f3e7-abca3eccea3d","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":51,"EndFrame":65},
+		{"Type":"AnimClip","Name":"IdleBreak","Animation":"sc3d/characters/electrogiant/animation/chr_electrogiant_idle_break | ec79f249-6b71-6004-0b57-a94a54b49701","TransInTime":0.1,"TransOutTime":0.1},
+		{"Type":"AnimClip","Name":"InAir","Loop":true,"Animation":"sc3d/characters/electrogiant/animation/chr_electrogiant_drop | ec79f249-eccd-b416-4c66-42e6f661c14d","StartFrame":0,"EndFrame":0},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop",
+			"Animation":"sc3d/characters/electrogiant/animation/chr_electrogiant_drop | ec79f249-eccd-b416-4c66-42e6f661c14d",
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/buy/vfx_general_buy | 28de9f14-8f86-6fe5-4f32-c48bf8deb2d8","NotLooped":true},{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_electro_giant/unit_merge_tactics_electro_giant_drop | 0e32651a-f604-2177-76e8-cca9e0c9a6b0"}]
+		},
+		{"Type":"Sequence","Name":"Attack"},
+		{"Type":"Sequence","Name":"Skill","SubStates":["SkillWaveup","SkillWavedown"]},
+		{"Type":"AnimClip","Name":"VictoryLoop","Loop":true,"Animation":"sc3d/characters/electrogiant/animation/chr_electrogiant_victory | ec79f249-9fd0-eaa1-1f2a-773116e3d8ab","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":90,"EndFrame":150},
+		{"Type":"Sequence","Name":"Dizzy","SubStates":["DizzyStart","DizzyLoop"]},
+		{"Type":"Sequence","Name":"Victory","SubStates":["VictoryStart","VictoryLoop"]}
+	],
+	"DefaultState":"Prepare"
+}

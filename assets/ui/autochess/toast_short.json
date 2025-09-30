@@ -1,0 +1,60 @@
+{
+	"root":{
+		"uuid":"258fb7ec-585d-c288-7c0c-f272bacf3815",
+		"comps":[
+			{"_t":"Canvas","size":{"x":1,"y":1},"pivot":{},"aspect_ratio_limit":{},"padding_horizontal":{},"padding_vertical":{}},
+			{"_t":"Constraint","rules":[{"_t":"Settings"}]},
+			{"_t":"TimelineManager","timelines":[{"name":"toast_in_and_out","asset":"ui/autochess/timelines/toast_short_timeline_toast_in_and_out | ea16ff43-9925-e03b-9961-8913326da70d"}]}
+		],
+		"children":[
+			{
+				"name":"container",
+				"uuid":"5071cac0-e46f-d44b-378a-c5e2355f734b",
+				"comps":[
+					{"_t":"Canvas","use_content_size":true,"size":{"x":1,"y":1},"pivot":{},"aspect_ratio_limit":{},"padding_horizontal":{},"padding_vertical":{}},
+					{
+						"_t":"Constraint",
+						"rules":[
+							{"_t":"EdgeAlignment","anchor":0.5,"pivot":0.5},
+							{"_t":"Settings","fit_content_width":true,"fit_content_height":true},
+							{"_t":"EdgeAlignment","edge":2,"anchor":0.5,"pivot":0.5}
+						]
+					}
+				],
+				"children":[
+					{
+						"name":"bg",
+						"uuid":"79eba065-dc48-5d28-06cb-7239bf185d9c",
+						"comps":[
+							{"_t":"MovieClip","resource_mc":"sc/ui_common/bg_common | 49e9c85e-9fe7-41bf-8fd1-4ad9f26b9a75","control_color_transform":true,"color_transform":{"multiply":{"a":25}}},
+							{
+								"_t":"Constraint",
+								"rules":[
+									{"_t":"EdgeAlignment","offset":-10},
+									{"_t":"EdgeAlignment","edge":1,"anchor":1,"offset":10,"pivot":1},
+									{"_t":"EdgeAlignment","edge":2,"offset":-10},
+									{"_t":"EdgeAlignment","edge":3,"anchor":1,"offset":10,"pivot":1},
+									{"_t":"Settings","exclude_from_content_size":true}
+								]
+							}
+						]
+					},
+					{
+						"name":"txt",
+						"uuid":"9bfa687d-014b-51fc-6120-4001ee7d18d6",
+						"comps":[
+							{
+								"_t":"TextField",
+								"size":{},
+								"use_content_size":true,
+								"text":"Bench is Full!",
+								"properties":{"font":"Supercell-Magic","font_size":20,"text_color":-1,"h_align":0,"v_align":0,"outline":true}
+							}
+						]
+					}
+				]
+			}
+		]
+	},
+	"version":2
+}

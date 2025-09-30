@@ -1,0 +1,32 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/characters/witch/model/chr_witch_rig_lod1 | ec79f249-81fb-b45f-c16e-09601643129e"},{"objectType":5003,"AsmAsset":"sc3d/characters/witch/animation/asm_witch | defe63bc-540f-a9e2-b4bb-9ce3a918857b"}]
+			},
+			{
+				"name":"Node",
+				"pos":[0,0,0],
+				"rot":[-53,0,-51.4],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":3.5,
+						"Color":{"r":149,"g":149,"b":149,"a":255},
+						"Ambient":{"r":46,"g":78,"b":78,"a":25}
+					}
+				]
+			}
+		]
+	}
+}

@@ -1,0 +1,40 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_glow",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/traits/valkyrie/particles/ps_trait_valkyrie_healing_glow | 21fb952f-ff9b-6351-ff39-02b2115a90b9","Basis":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_aura",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/valkyrie/particles/ps_trait_valkyrie_healing_aura | 21fb952f-3e18-f358-5e45-8240edcef848","Layer":1,"Offset":[0,0,-0.5]}]
+			},
+			{
+				"name":"vfx_feather",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/valkyrie/particles/ps_trait_valkyrie_healing_feather | 21fb952f-2981-314e-e957-9f1bad4af886","Layer":1,"Offset":[0,0,-0.6]}]
+			},
+			{
+				"name":"vfx_spark",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/effects/traits/valkyrie/particles/ps_trait_valkyrie_healing_spark | 21fb952f-1a79-3f1a-3ab7-11514fd6f0ba","Layer":1,"Offset":[0,0,0.1]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

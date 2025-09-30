@@ -1,0 +1,18 @@
+{
+	"components":[
+		{"_c":"Ability","AbilityBaseRef":"logic/autochess/character/musketeer/ability/musketeer_attack | 9c17865c-c8a5-63b8-a876-529c3d434b02","AttackEffect":" | 5819723e-9940-0844-d9e1-7d7aa0f728e9"},
+		{"_c":"AutoChessMovement"},
+		{"_c":"Behavior","FSMData":"logic/autochess/fsm/shared/normal_character | d81930b5-4f30-e469-af4a-636df46a895f"},
+		{"_c":"Hitpoint"},
+		{"_c":"Transform"},
+		{"_c":"AutoChessUnit","Tid":"TID_AUTOCHESS_SET_1_MUSKTEER","Icon":"sc/ui_autochess_icons/ac_musketeer | 49e9c85e-2f08-49b1-8340-cf96f20dad0c","Traits":["logic/autochess/traits/royal/trait_royal | cac04ecf-3391-620e-53d3-8d16338a38d8","logic/autochess/traits/violet/trait_violet | cac04ecf-c828-a5aa-e8cc-e8c9dfaebf4f"]},
+		{"_c":"Buff"},
+		{
+			"_c":"Attribute",
+			"AttributeSheet":"logic/autochess/battle_rule/autochess_unit_attributes | ca8ffa0e-668e-7a3b-2682-12f8d3ddf546",
+			"AttributeOverrides":[{"Name":"movespeed","Value":[3000]},{"Name":"curhp","Value":[769]},{"Name":"maxhp","Value":[769],"LevelUpFactor":200}]
+		},
+		{"_c":"CircleCollision","Radius":500},
+		{"_c":"Display","Prefab":"sc3d/characters/musketeer/chr_prefab_musketeer | 28de9f14-8846-b207-68ac-f1be21e623ad"}
+	]
+}

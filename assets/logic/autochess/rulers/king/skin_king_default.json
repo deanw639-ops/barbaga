@@ -1,0 +1,5 @@
+{
+	"SkinName":"king_default",
+	"NameTID":"king_default",
+	"Entries":[{"FeatureName":"model","Asset":"sc3d/rulers/king/default/rul_prefab_king | 28de9f14-046a-e9db-24e0-b9548c0b472f"},{"FeatureName":"collection","Asset":"sc3d/rulers/king/default/rul_prefab_king_collection | 28de9f14-8f68-7b31-2f4b-a06b4992edfe"},{"FeatureName":"ingame_icon","Asset":"sc/ui_autochess_icons/ac_ruler_ingame_king | 49e9c85e-4e9b-4aa0-bd49-47cb0ab0f489"}]
+}

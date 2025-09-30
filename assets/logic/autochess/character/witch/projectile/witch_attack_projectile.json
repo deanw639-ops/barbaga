@@ -1,0 +1,3 @@
+{
+	"components":[{"_c":"Transform"},{"_c":"Projectile","ProjFlowRef":"logic/autochess/character/witch/projectile/witch_attack_projectile_flow | d88fcdc1-4f40-6554-0fa4-c42b019b50b4","MoveSpeed":1000,"Gravity":200,"ArcHeight":3},{"_c":"Display","Prefab":"sc3d/characters/witch/pjt_prefab_witch | 28de9f14-b00e-34c4-f09c-402fdb85ca59"}]
+}

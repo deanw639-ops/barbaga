@@ -1,0 +1,35 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"Weapon_02",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"children":[
+					{
+						"name":"vfx_gem_idle_aura",
+						"pos":[0,0,-0.03],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"MinDeviceCap":-1,"Particle":"sc3d/rulers/mergemaiden/yellow/effect/particles/ps_rs_t3_mergemaiden_yellow_4_gem_idle_aura | 21fb952f-5fec-32e7-9f5a-3110befebd19","SimulationSpace":1,"Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_gem_idle_glow",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"MinDeviceCap":-1,"Particle":"sc3d/rulers/mergemaiden/yellow/effect/particles/ps_rs_t3_mergemaiden_yellow_4_gem_idle_glow | 21fb952f-f08a-3cff-1026-e052aa12b60b","FollowScale":true,"SimulationSpace":1,"Offset":[0,0,0]}]
+					}
+				],
+				"components":[{"objectType":5012,"BoneName":"Weapon_02"}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

@@ -1,0 +1,47 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_crack",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/witch/effect/particles/ps_witch_def_super_spawn_crack | 21fb952f-06f2-ab39-26d3-8fca22bbc7b0","Basis":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_dust",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/witch/effect/particles/ps_witch_def_super_spawn_dust | 21fb952f-a881-b96f-28c0-a8b50f7ff014","Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_debris",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/witch/effect/particles/ps_witch_def_super_spawn_debris | 21fb952f-995e-a6e5-d98e-1341668024a0","Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_aura",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/witch/effect/particles/ps_witch_def_super_spawn_aura | 21fb952f-2da6-fb1c-cd8f-d2c509b913b7","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_sparks",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/witch/effect/particles/ps_witch_def_super_spawn_sparks | 21fb952f-ad13-b4da-0d1a-035a51ed56ee","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

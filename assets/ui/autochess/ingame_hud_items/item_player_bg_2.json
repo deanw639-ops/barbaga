@@ -1,0 +1,46 @@
+{
+	"root":{
+		"uuid":"bb1683ab-0b0f-dd10-2574-c9293ea70b0e",
+		"comps":[
+			{"_t":"Canvas","size":{"x":74,"y":100},"pivot":{},"aspect_ratio_limit":{},"padding_horizontal":{},"padding_vertical":{},"control_color_transform":true},
+			{"_t":"TimelineManager","timelines":[{"name":"bg_in","asset":"ui/autochess/ingame_hud_items/timelines/item_player_bg_2_timeline_bg_in | ea16ff43-82fc-2af4-228c-2f4983860531"},{"name":"bg_out","asset":"ui/autochess/ingame_hud_items/timelines/item_player_bg_2_timeline_bg_out | ea16ff43-d384-e826-53f3-d74be398137f"}]}
+		],
+		"children":[
+			{
+				"name":"bg_2",
+				"uuid":"1711a707-a604-14b4-a824-304b5a9e358b",
+				"comps":[
+					{"_t":"Canvas","size":{},"pivot":{},"aspect_ratio_limit":{},"padding_horizontal":{},"padding_vertical":{}},
+					{
+						"_t":"Constraint",
+						"rules":[
+							{"_t":"EdgeAlignment"},
+							{"_t":"EdgeAlignment","edge":1,"anchor":1,"pivot":1},
+							{"_t":"EdgeAlignment","edge":2},
+							{"_t":"EdgeAlignment","edge":3,"anchor":1,"pivot":1}
+						]
+					}
+				],
+				"children":[
+					{
+						"name":"bg",
+						"uuid":"9340bf7a-1e25-4d76-4019-907b803a0556",
+						"comps":[
+							{"_t":"MovieClip","resource_mc":"sc/ui_common/bg_common | 49e9c85e-9fe7-41bf-8fd1-4ad9f26b9a75","control_color_transform":true,"color_transform":{"multiply":{"r":23,"g":52,"b":108,"a":255}}},
+							{
+								"_t":"Constraint",
+								"rules":[
+									{"_t":"EdgeAlignment"},
+									{"_t":"EdgeAlignment","edge":1,"anchor":1,"pivot":1},
+									{"_t":"EdgeAlignment","edge":2},
+									{"_t":"EdgeAlignment","edge":3,"anchor":1,"pivot":1}
+								]
+							}
+						]
+					}
+				]
+			}
+		]
+	},
+	"version":2
+}

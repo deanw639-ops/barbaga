@@ -1,0 +1,37 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":50,
+		"lifetime":[0.33333334,0.33333334,0.6666667,0.6666667,0.4,0.8],
+		"lifetimeJitter":0.15,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnRate","duration":0.2,"spawnRate":35},
+			{
+				"__class":"SpawnPlanar",
+				"spawnMinSize":[0.20052084,0.41145834,0.5651042,0.7994792,0.05,0.1],
+				"spawnMaxSize":[0.052083343,0.44270834,0.5182292,0.9322917,0.1,0.15],
+				"maxAngle":360,
+				"maxSpeedXY":0.7,
+				"maxSpeedZ":0.2,
+				"randomAngle":true
+			},
+			{"__class":"Deceleration","deceleration":[0.8,0.8,0.3]},
+			{"__class":"SpawnBurst","bursts":[{"c":3}]}
+		]
+	},
+	"render":{
+		"globalScale":0.1,
+		"scale":0.08,
+		"scaleJitter":0.03,
+		"color":[0.8958334,0.013020843,0.6119792,0.9166667,[0.8,1,1],[0.3,0.5,1]],
+		"alpha":0.35,
+		"gradient":[{"a":1},{"offset":1,"r":1,"g":1,"b":1,"a":1}],
+		"alphaFadeout":0.5,
+		"trailDuration":1,
+		"trailWidth":1,
+		"blendMode":2
+	},
+	"movieclip":["sc/vfx_autochess/vmc_rs_t3_mergemaiden_yellow_twinkle | 49e9c85e-8aaf-420d-878f-7e9325856ec1"]
+}

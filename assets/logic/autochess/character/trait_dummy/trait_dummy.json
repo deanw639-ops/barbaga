@@ -1,0 +1,29 @@
+{
+	"components":[
+		{"_c":"AutoChessMovement"},
+		{"_c":"Behavior","FSMData":"logic/autochess/fsm/shared/normal_character | d81930b5-4f30-e469-af4a-636df46a895f"},
+		{"_c":"Buff"},
+		{"_c":"Ability","AbilityBaseRef":"logic/autochess/character/trait_dummy/ability/trait_dummy_attack | 9c17865c-6791-a383-a7be-e725e5f1c75b","AbilityBornRef":"logic/autochess/character/trait_dummy/ability/trait_dummy_born | 9c17865c-b503-76ab-b509-7df1a83fd817"},
+		{"_c":"Hitpoint"},
+		{
+			"_c":"AutoChessUnit",
+			"Tid":"TID_AUGMENT_TRAIT_DUMMY_TITLE",
+			"Icon":"sc/ui_autochess_icons/ac_dummy | 49e9c85e-8331-4718-9376-849bb65d3576",
+			"KeepTraitsIcon":true,
+			"DoNotOccupyTeamSize":true,
+			"CanNotSell":true,
+			"RandomTraitCount":2,
+			"ElixirCost":2,
+			"Traits":["logic/autochess/traits/ace/trait_ace | cac04ecf-9a75-baac-1ae5-06ca2e07fa55","logic/autochess/traits/assassin/trait_assassin | cac04ecf-b6a1-28ce-5644-4b1f682cd82c","logic/autochess/traits/brawler/trait_brawler | cac04ecf-df94-f083-ffda-b93656cfbdaa","logic/autochess/traits/clan/trait_clan | cac04ecf-b81f-ebd2-f8b7-d21665c82cb1","logic/autochess/traits/l_squad/trait_l_squad | cac04ecf-28ca-202f-88f8-8cc8c129ec55","logic/autochess/traits/thrower/trait_thrower | cac04ecf-4b2f-af4c-2bf6-fe654d46ba73","logic/autochess/traits/undead/trait_undead | cac04ecf-d941-6f0a-790a-2207615ef3ff","logic/autochess/traits/goblin/trait_goblin | cac04ecf-c366-3139-a38b-12051df0a53a","logic/autochess/traits/ranger/trait_ranger | cac04ecf-9058-ad17-9083-3fbc32620c00","logic/autochess/traits/juggernaut/trait_juggernaut | cac04ecf-c413-3f8c-44de-c700f205f44c",
+				"logic/autochess/traits/royal/trait_royal | cac04ecf-3391-620e-53d3-8d16338a38d8"]
+		},
+		{"_c":"Transform"},
+		{"_c":"Display","Prefab":"sc3d/characters/dummy/chr_prefab_dummy | 28de9f14-08fb-3d45-88ee-2e67874a1404"},
+		{
+			"_c":"Attribute",
+			"AttributeSheet":"logic/autochess/battle_rule/autochess_unit_attributes | ca8ffa0e-668e-7a3b-2682-12f8d3ddf546",
+			"AttributeOverrides":[{"Name":"movespeed","Value":[0]},{"Name":"maxhp","Value":[800],"LevelUpFactor":240},{"Name":"curhp","Value":[800]}]
+		},
+		{"_c":"CircleCollision","Radius":500}
+	]
+}

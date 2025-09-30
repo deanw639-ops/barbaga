@@ -1,0 +1,20 @@
+{
+	"description":"TID_SKILL_SET_1_ELECTRO_WIZARD_DES",
+	"GrowthTitles":["TID_AUTOCHESS_SKILL_ATTR_STUN_TITLE","TID_AUTOCHESS_SKILL_ATTR_TARGET_TITLE"],
+	"GrowthAttrNames":["stun","target"],
+	"InheritedTarget":true,
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/electro_wizard/ability/electro_wizard_attack_flow | d88fcdc1-be36-fcf0-be47-4e5e184ff311",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"Attributes":[{"Name":"stun","Value":[1000,1000,1500,3000],"Unit":1},{"Name":"target","Value":[2,3,4,5]}],
+	"AttributeOverrides":[
+		{"Name":"damage","Value":[52],"LevelUpFactor":140},
+		{"Name":"speed","Value":[50]},
+		{"Name":"range","Value":[4]},
+		{"Name":"criticalrate","Value":[15]},
+		{"Name":"criticalvalue","Value":[50]},
+		{"Name":"targetcount","Value":[2,3,4,5]}
+	],
+	"AttackEffect":"sc3d/characters/electrowizard/effect/prefabs/vfx_electrowizard_def_atk | 28de9f14-770d-ad81-b7d0-0b857abd91ab",
+	"HitEffect":"sc3d/characters/electrowizard/effect/prefabs/vfx_electrowizard_def_hit | 28de9f14-e5af-6c76-25c5-97d5673ef9f5"
+}

@@ -1,0 +1,10 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"BasicIdle","Animation":"sc3d/rulers/king/skin_babydragon/animation/rul_king_skin_dragon_basicidle | ec79f249-d6ec-381c-f65a-a4317c935ea5"},
+		{"Type":"AnimClip","Name":"defeat","Animation":"sc3d/rulers/king/skin_babydragon/animation/rul_king_skin_dragon_defeat | ec79f249-18cf-683d-788a-bb26113a6a12"},
+		{"Type":"AnimClip","Name":"onhit","Animation":"sc3d/rulers/king/skin_babydragon/animation/rul_king_skin_dragon_onhit | ec79f249-f276-e5f9-52c2-69c1aec83eaa"},
+		{"Type":"AnimClip","Name":"spawn","Animation":"sc3d/rulers/king/skin_babydragon/animation/rul_king_skin_dragon_spawn | ec79f249-a0be-349b-20c3-789bbcd81c00"},
+		{"Type":"AnimClip","Name":"victory","Animation":"sc3d/rulers/king/skin_babydragon/animation/rul_king_skin_dragon_victory | ec79f249-9833-accd-78c4-3a26bd24c61b"}
+	],
+	"DefaultState":"BasicIdle"
+}

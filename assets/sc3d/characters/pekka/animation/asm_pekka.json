@@ -1,0 +1,38 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"AttackWaveup","Animation":"sc3d/characters/pekka/animation/chr_pekka_attack | ec79f249-a27a-7d0b-6273-2fe63c6b04f4","StartFrame":0,"EndFrame":23,"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_pekka/unit_merge_tactics_pekka_atk_cast | 0e32651a-5dbe-2903-bd31-9fbe62b58af6"}]},
+		{"Type":"AnimClip","Name":"AttackWavedown","Animation":"sc3d/characters/pekka/animation/chr_pekka_attack | ec79f249-a27a-7d0b-6273-2fe63c6b04f4","StartFrame":24,"EndFrame":50,"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_pekka/unit_merge_tactics_pekka_atk_hit | 0e32651a-07d3-f118-474b-956a990a600f"}]},
+		{"Type":"AnimClip","Name":"BasicIdle","Animation":"sc3d/characters/pekka/animation/chr_pekka_basic_idle | ec79f249-7613-6eef-f659-0293611b0bcd"},
+		{"Type":"AnimClip","Name":"Walk","Loop":true,"Animation":"sc3d/characters/pekka/animation/chr_pekka_walk | ec79f249-abe6-3250-6b86-75270af09184","BaseSpeed":1.5,"TransInTime":0.1,"TransOutTime":1},
+		{"Type":"AnimClip","Name":"DizzyStart","Animation":"sc3d/characters/pekka/animation/chr_pekka_dizzy | ec79f249-ae3f-e91c-0e5d-46d8f48b0c5d","BaseSpeed":1.5,"StartFrame":0,"EndFrame":20},
+		{
+			"Type":"AnimClip",
+			"Name":"VictoryStart",
+			"Animation":"sc3d/characters/pekka/animation/chr_pekka_victory | ec79f249-7473-f921-7406-54e5a50c700a",
+			"StartFrame":0,
+			"EndFrame":5,
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/victory/vfx_general_victory | 28de9f14-4b74-b619-0b3e-9c56a51ba46d","NotLooped":true}]
+		},
+		{"Type":"AnimClip","Name":"SkillWaveup","Animation":"sc3d/characters/pekka/animation/chr_pekka_skill | ec79f249-24e9-31af-04a4-bec4a0088c16","StartFrame":37,"EndFrame":56},
+		{"Type":"AnimClip","Name":"SkillWavedown","Animation":"sc3d/characters/pekka/animation/chr_pekka_skill | ec79f249-24e9-31af-04a4-bec4a0088c16","StartFrame":57,"EndFrame":98},
+		{"Type":"AnimClip","Name":"DizzyLoop","Loop":true,"Animation":"sc3d/characters/pekka/animation/chr_pekka_dizzy | ec79f249-ae3f-e91c-0e5d-46d8f48b0c5d","BaseSpeed":0.6,"StartFrame":21,"EndFrame":41},
+		{"Type":"AnimClip","Name":"IdleBreak","Animation":"sc3d/characters/pekka/animation/chr_pekka_idle_break | ec79f249-a487-31ef-442e-ab39adb14a71"},
+		{"Type":"AnimClip","Name":"InAir","Loop":true,"Animation":"sc3d/characters/pekka/animation/chr_pekka_drop | ec79f249-4709-bb05-271d-c319dcab1c60","StartFrame":0,"EndFrame":0},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop",
+			"Animation":"sc3d/characters/pekka/animation/chr_pekka_drop | ec79f249-4709-bb05-271d-c319dcab1c60",
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/buy/vfx_general_buy | 28de9f14-8f86-6fe5-4f32-c48bf8deb2d8","NotLooped":true},{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_pekka/unit_merge_tactics_pekka_drop | 0e32651a-f060-a27f-9094-8d286f4dec0e"}]
+		},
+		{"Type":"Random","Name":"Idle","Loop":true,"SubStates":["BasicIdle"]},
+		{"Type":"Random","Name":"Prepare","Loop":true,"SubStates":["BasicIdle","BasicIdle","BasicIdle","IdleBreak","BasicIdle","BasicIdle"]},
+		{"Type":"Sequence","Name":"Attack","SubStates":["AttackWaveup","AttackWavedown"]},
+		{"Type":"Sequence","Name":"Skill","SubStates":["SkillWaveup","SkillWavedown"]},
+		{"Type":"AnimClip","Name":"SkillStart","Animation":"sc3d/characters/pekka/animation/chr_pekka_skill | ec79f249-24e9-31af-04a4-bec4a0088c16","StartFrame":0,"EndFrame":36},
+		{"Type":"Sequence","Name":"Victory","SubStates":["VictoryStart","VictoryLoop"]},
+		{"Type":"Sequence","Name":"Dizzy","SubStates":["DizzyStart","DizzyLoop"]},
+		{"Type":"AnimClip","Name":"VictoryLoop","Loop":true,"Animation":"sc3d/characters/pekka/animation/chr_pekka_victory | ec79f249-7473-f921-7406-54e5a50c700a","StartFrame":6,"EndFrame":60},
+		{"Type":"AnimClip","Name":"Run","Loop":true,"Animation":"sc3d/characters/pekka/animation/chr_pekka_run | ec79f249-5688-a717-d68a-6694aaf2c271"}
+	],
+	"DefaultState":"Prepare"
+}

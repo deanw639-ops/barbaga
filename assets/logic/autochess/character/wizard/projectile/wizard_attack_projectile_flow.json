@@ -1,0 +1,19 @@
+{
+	"r":{
+		"name":"wizard_attack_projectile_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[330,780],"m_nextNodeID":1001}},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1001,
+					"pos":[520,790],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":9,"node_action_obj":{"m_duration":1000,"m_track":1,"AOEAsset":"logic/autochess/character/wizard/aoe/wizard_aoe_dmg | 4d60853b-9488-f269-f469-dc19f537288a","SpawnPosType":1,"FollowMove":true,"CustomTargetVar":{}}}
+					]
+				}
+			}
+		]
+	}
+}

@@ -1,0 +1,19 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_fire",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/princess/effects/particles/ps_princess_def_atk_hit_fire | 21fb952f-1e99-f83f-5e89-ee67854707b8","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005},{"objectType":5002,"Sound":"soundbanks/unit_merge_tactics_princess/unit_merge_tactics_princess_atk_hit | 0e32651a-a0b7-6cd0-e031-aead0073cb70"}]
+	}
+}

@@ -1,0 +1,54 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_ground",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/archerqueen/effect/particles/ps_archerqueen_def_super_invisible_ground | 21fb952f-64a1-b3ec-6440-bc0e10b7f8b8","Basis":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_aura",
+				"pos":[0,0,1.5],
+				"rot":[-90,180,0],
+				"scl":[1.6308776,2.149974,1],
+				"components":[
+					{"objectType":5001,"MinDeviceCap":1,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/characters/archerqueen/effect/materials/mat_archerqueen_def_super_invisible_aura | c0cd0c6d-4505-b24a-454e-7ee820535ed5"}]}
+				]
+			},
+			{
+				"name":"vfx_glow_add",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/archerqueen/effect/particles/ps_archerqueen_def_super_invisible_glow_add | 21fb952f-502e-2c5f-b089-7436c9a88115","FollowAngle":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_sparks",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/archerqueen/effect/particles/ps_archerqueen_def_super_invisible_sparks | 21fb952f-9615-2193-f639-f754d9d43693","FollowAngle":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"invMat",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5018,"UseImpostorProxy":true,"ImpostorProxyColorMul":-1763989024,"MaterialAsset":"sc3d/shared/materials/mat_invisible | c0cd0c6d-575b-2810-17fd-f2644443044d","Layer":1}]
+			}
+		],
+		"components":[
+			{"objectType":5005},
+			{"objectType":5013,"DelayEntries":[{"NodePath":"vfx_particle","DelayTime":0.2},{"NodePath":"vfx_aura","DelayTime":0.2}]},
+			{"objectType":5014,"timelines":[{"name":"vfx_archerqueen_def_super_invisible_timeline","asset":"sc3d/characters/archerqueen/effect/prefabs/vfx_archerqueen_def_super_invisible_timeline | 0644802f-7f81-22a1-df57-71a52e3db654"}]},
+			{"objectType":5016,"TimelineName":"vfx_archerqueen_def_super_invisible_timeline"}
+		]
+	}
+}

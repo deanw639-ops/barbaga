@@ -1,0 +1,50 @@
+{
+	"root":{
+		"uuid":"383b4615-3d58-0c4f-ab13-572fdd0e973d",
+		"comps":[
+			{"_t":"Canvas","code_class":"AutoChessGUITraitDetailText","size":{"x":290,"y":20},"pivot":{},"aspect_ratio_limit":{},"padding_horizontal":{},"padding_vertical":{},"control_color_transform":true},
+			{"_t":"Constraint","rules":[{"_t":"Settings","fit_content_height":true}]},
+			{"_t":"TimelineManager","timelines":[{"name":"states","asset":"ui/autochess/ingame_hud_items/timelines/item_popover_trait_detail_text_timeline_states | ea16ff43-58fa-b6eb-d86c-66a5a0bfcdb3"}]}
+		],
+		"children":[
+			{
+				"name":"txt_population",
+				"uuid":"f4000824-ce65-934f-d442-a8d77ae91428",
+				"comps":[
+					{
+						"_t":"TextField",
+						"size":{},
+						"use_content_size":true,
+						"text":"[2]",
+						"properties":{"font":"Supercell-Magic","font_size":16,"text_color":-1,"h_align":0,"v_align":1,"outline":true}
+					},
+					{"_t":"Constraint","rules":[{"_t":"EdgeAlignment","edge":2},{"_t":"EdgeAlignment"}]}
+				]
+			},
+			{
+				"name":"txt_desc",
+				"uuid":"27f1ff85-b7d9-d239-242f-1211a971f744",
+				"comps":[
+					{
+						"_t":"TextField",
+						"size":{},
+						"use_content_size":true,
+						"text":"30% Chance to trigger",
+						"properties":{"font":"Supercell-Magic","font_size":16,"text_color":-1,"h_align":0,"v_align":0,"outline":true,"multi_line":true}
+					},
+					{
+						"_t":"Constraint",
+						"rules":[
+							{"_t":"EdgeAlignment","offset":32},
+							{"_t":"EdgeAlignment","edge":1,"anchor":1,"pivot":1},
+							{"_t":"EdgeAlignment","edge":2},
+							{"_t":"EdgeAlignment","edge":3,"anchor":1,"pivot":1},
+							{"_t":"Settings","fit_content_height":true}
+						]
+					}
+				]
+			}
+		]
+	},
+	"version":2
+}

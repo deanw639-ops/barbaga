@@ -1,0 +1,43 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"planer",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[
+					{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/props/uv_animation_test/test_planer | ec79f249-467d-58a3-a6c8-287d8b343860","Geometries":[{"Name":"Material","MaterialOverride":"sc3d/shared/materials/vfx_mask | c0cd0c6d-a375-5179-43b7-c552df1aa7a4"}]}
+				]
+			},
+			{
+				"name":"circle",
+				"pos":[-2.8147967,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[
+					{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/props/uv_animation_test/test_circle | ec79f249-1e84-5f38-5e5f-7a944a7082aa","Geometries":[{"Name":"Material","MaterialOverride":"sc3d/shared/materials/vfx_mask | c0cd0c6d-a375-5179-43b7-c552df1aa7a4"}]}
+				]
+			},
+			{
+				"name":"Node",
+				"pos":[0,0,0],
+				"rot":[-28.199999,0,0],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":2,
+						"Color":{"r":255,"g":255,"b":255,"a":255},
+						"Ambient":{"r":25,"g":25,"b":25,"a":25}
+					}
+				]
+			}
+		]
+	}
+}

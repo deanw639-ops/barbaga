@@ -1,0 +1,19 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"Node",
+				"pos":[0,0,0.85],
+				"rot":[0,0,0],
+				"scl":[2.25,2.25,2.25],
+				"components":[{"objectType":5008,"MovieClip":"sc/effects_autochess/knight_def_super_shield | 49e9c85e-3bed-4114-b7cf-83c853057ec1","Layer":1,"Loop":true}]
+			}
+		],
+		"components":[{"objectType":5005,"Loop":true}]
+	}
+}

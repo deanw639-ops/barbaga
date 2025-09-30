@@ -1,0 +1,47 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_crack",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/skeletonking/effects/particles/ps_skeletonking_def_summon_crack | 21fb952f-d775-bb78-b74b-37e65c8a92af","Basis":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_dust",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/skeletonking/effects/particles/ps_skeletonking_def_summon_dust | 21fb952f-9e83-a83a-deb5-3b01c14864be","Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_debris",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/skeletonking/effects/particles/ps_skeletonking_def_summon_debris | 21fb952f-281a-2881-288e-e22ea6c3f00d","Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_aura",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/skeletonking/effects/particles/ps_skeletonking_def_summon_aura | 21fb952f-14e1-a5d6-b480-db713d8da7f7","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_sparks",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/skeletonking/effects/particles/ps_skeletonking_def_summon_sparks | 21fb952f-5785-ff07-b7b2-845552517478","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

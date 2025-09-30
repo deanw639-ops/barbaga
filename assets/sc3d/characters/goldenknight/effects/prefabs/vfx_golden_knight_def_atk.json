@@ -1,0 +1,19 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_slash",
+				"pos":[0,0,1.2],
+				"rot":[0,0,0],
+				"scl":[1.4,1.4,1.4],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/goldenknight/effects/particles/ps_golden_knight_def_atk | 21fb952f-c9f5-229b-e99d-aecad7fa430b","GroundBasis":true,"FollowAngle":true,"FollowScale":true,"Layer":1}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

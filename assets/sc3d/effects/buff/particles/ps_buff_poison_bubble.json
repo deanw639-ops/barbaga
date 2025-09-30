@@ -1,0 +1,42 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":10,
+		"lifetime":1,
+		"lifetimeJitter":0.5,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnRate","infinite":true,"spawnRate":5},
+			{
+				"__class":"SpawnPlanar",
+				"spawnMinSize":0.9,
+				"spawnMaxSize":0.5,
+				"maxAngle":360,
+				"minSpeedXY":0.2,
+				"maxSpeedXY":0.5,
+				"minSpeedZ":0.8,
+				"maxSpeedZ":1.8,
+				"randomAngle":true
+			}
+		]
+	},
+	"render":{
+		"globalScale":0.1,
+		"scale":0.07,
+		"scaleJitter":0.04,
+		"color":[1,1,1],
+		"alpha":0.6,
+		"gradient":[{"a":1},{"offset":1,"r":1,"g":1,"b":1,"a":1}],
+		"angle":90,
+		"angleJitter":10,
+		"loopMovieClip":true,
+		"alphaFadeout":0.5,
+		"trailEnabled":true,
+		"trailDuration":1,
+		"trailWidth":1,
+		"blendMode":2,
+		"billboardAlign":1
+	},
+	"movieclip":["sc/chr_goblin_blowdart_evolution/dartgoblin_evo_proj_bubble_03 | 49e9c85e-ae21-4fb4-af6b-2da985a3d4ee"]
+}

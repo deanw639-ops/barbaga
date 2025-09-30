@@ -1,0 +1,1 @@
+{"components":[{"_c":"AOE","AoeFlowRef":"logic/autochess/character/electro_wizard/aoe/electro_wizard_energy_aoe_flow | d88fcdc1-d1c5-2340-f1c6-5b093a6c7a7b","Range":"logic/autochess/ranges/horizontal_1 | 39ddd5c6-9a3f-760a-5a0e-1ac6ad315d8a","RefreshTargetInterval":1000,"TargetFilter":"logic/autochess/filter/ally_all | 3508bc9a-b252-aef3-12c2-73ec29ccda32","DestroyDelay":1000}]}

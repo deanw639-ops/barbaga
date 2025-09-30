@@ -1,0 +1,55 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_groundglow",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/effects/traits/lsquad/particles/ps_trait_lsquad_buff_ground_end | 21fb952f-1ef5-b234-1e31-0d12d9206455","Basis":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_backglow",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/traits/lsquad/particles/ps_trait_lsquad_buff_back_end | 21fb952f-fcd8-3d74-bcc1-de2bae5bf81d","Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_aura",
+				"pos":[-5124861e-14,0,1.2],
+				"rot":[-90,0,-180],
+				"scl":[0.6,1.2,1],
+				"components":[
+					{"objectType":5001,"MinDeviceCap":1,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/traits/lsquad/materials/mat_trait_lsquad_buff_aura | c0cd0c6d-55f3-a031-7556-1bccb1f34bf6"}]}
+				]
+			},
+			{
+				"name":"vfx_aura_add",
+				"pos":[-5124861e-14,0,1.2],
+				"rot":[-90,180,0],
+				"scl":[0.6,1.2,1],
+				"components":[
+					{"objectType":5001,"MinDeviceCap":2,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/traits/lsquad/materials/mat_trait_lsquad_buff_aura_add | c0cd0c6d-bd26-22fc-9dd7-02589a93815c"}]}
+				]
+			},
+			{
+				"name":"vfx_glow",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/lsquad/particles/ps_trait_lsquad_buff_glow_end | 21fb952f-42a7-2b56-82aa-6edaedb69dd6","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[
+			{"objectType":5005},
+			{"objectType":5014,"timelines":[{"name":"vfx_trait_lsquad_buff_end_timeline","asset":"sc3d/effects/traits/lsquad/buff/vfx_trait_lsquad_buff_end_timeline | 0644802f-e558-6451-051b-8e220a4c5d71"}],"defaultTimeline":"lsquad_buff_end"},
+			{"objectType":5016,"TimelineName":"vfx_trait_lsquad_buff_end_timeline"}
+		]
+	}
+}

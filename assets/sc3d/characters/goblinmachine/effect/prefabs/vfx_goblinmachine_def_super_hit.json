@@ -1,0 +1,47 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_smoke",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.9,0.9,0.9],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/goblinmachine/effect/particles/ps_goblinmachine_def_super_hit_smoke | 21fb952f-7c9a-f654-7c3f-3a88e9579afd","FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_sparks",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.9,0.9,0.9],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/goblinmachine/effect/particles/ps_goblinmachine_def_super_hit_sparks | 21fb952f-3389-350f-536a-200a9d050f8d","FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_soot",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.85,0.85,0.85],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/goblinmachine/effect/particles/ps_goblinmachine_def_super_hit_soot | 21fb952f-bfe0-e191-bf77-0908e864ffd0","FollowScale":true,"Basis":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_debrics_1",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/goblinmachine/effect/particles/ps_goblinmachine_def_super_fragment_01 | 21fb952f-13df-737f-93a3-d80b8ffce23d","FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_debrics_2",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/goblinmachine/effect/particles/ps_goblinmachine_def_super_fragment_02 | 21fb952f-8dea-fc77-cdea-e75c68c247f4","FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005},{"objectType":5002,"Sound":"soundbanks/unit_merge_tactics_goblin_machine/unit_merge_tactics_goblin_machine_skill_rocket_hit | 0e32651a-7241-b4f6-12a0-7bb8a608c3fe"}]
+	}
+}

@@ -1,0 +1,17 @@
+{
+	"description":"TID_SKILL_SET_1_BANDIT_DES",
+	"GrowthTitles":["TID_AUTOCHESS_SKILL_ATTR_HITREQ_TITLE","TID_AUTOCHESS_SKILL_ATTR_DMG_TITLE"],
+	"GrowthAttrNames":["hit","passivedmg"],
+	"InheritedTarget":true,
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/bandit/ability/bandit_attack_flow | d88fcdc1-122d-e182-722e-d0f1794a3aad",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"Attributes":[{"Name":"hit","Value":[3,2,1,1]},{"Name":"passivedmg","Value":[50,50,80,150],"Unit":9}],
+	"AttributeOverrides":[
+		{"Name":"damage","Value":[69],"LevelUpFactor":140},
+		{"Name":"criticalrate","Value":[15]},
+		{"Name":"criticalvalue","Value":[50]},
+		{"Name":"speed","Value":[90]}
+	],
+	"AttackEffect":"sc3d/characters/bandit/effect/prefabs/vfx_bandit_def_atk | 28de9f14-0c2e-704b-ecd6-924391586e1b"
+}

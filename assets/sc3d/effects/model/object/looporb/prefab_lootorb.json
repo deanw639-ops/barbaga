@@ -1,0 +1,72 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"children":[
+					{
+						"name":"vfx_start_baseground",
+						"pos":[0,0,0.4],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"Particle":"sc3d/effects/model/object/looporb/effect/particles/ps_lootorb_start_baseground | 21fb952f-4f12-3275-6f34-60873aee87e7","Basis":1,"SimulationSpace":1,"Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_glow",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/model/object/looporb/effect/particles/ps_lootorb_glow | 21fb952f-f346-aa45-131e-c4c7d7d03f93","SimulationSpace":1,"Offset":[0,0,1.25]}]
+					},
+					{
+						"name":"vfx_flare",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"Particle":"sc3d/effects/model/object/looporb/effect/particles/ps_lootorb_flare | 21fb952f-8162-63d6-e100-808653365a8d","SimulationSpace":1,"Offset":[0,0,1.25]}]
+					},
+					{
+						"name":"vfx_spark",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/effects/model/object/looporb/effect/particles/ps_lootorb_spark | 21fb952f-dd58-ede7-9db8-ba103233e7c4","Layer":1,"BlendMode":1,"SimulationSpace":1,"Offset":[0,0,1.25]}]
+					}
+				]
+			},
+			{
+				"name":"model",
+				"pos":[0,0,0.5],
+				"rot":[0,0,-179.9999],
+				"scl":[0.8,0.8,0.8],
+				"components":[
+					{"objectType":5001,"Layer":2,"Model":"sc3d/effects/model/object/looporb/model/orb_rig | ec79f249-4dd6-38e2-6d03-41fad718ada2","Geometries":[{"Name":"Icosphere","MaterialOverride":"sc3d/effects/model/object/looporb/model/mat_orb | c0cd0c6d-736e-a18c-d359-5aabb1b86b50"}]},
+					{"objectType":5003,"AsmAsset":"sc3d/effects/model/object/looporb/animation/asm_lootorb | defe63bc-b901-a132-b943-7cd7f855dd47"}
+				]
+			},
+			{
+				"name":"Node",
+				"pos":[0,0,0],
+				"rot":[-28.799997,-179.9999,-121.19998],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":2,
+						"Color":{"r":255,"g":255,"b":255,"a":255},
+						"Ambient":{"r":25,"g":25,"b":25,"a":25}
+					}
+				]
+			}
+		],
+		"components":[{"objectType":5005},{"objectType":5017,"Layer":2}]
+	}
+}

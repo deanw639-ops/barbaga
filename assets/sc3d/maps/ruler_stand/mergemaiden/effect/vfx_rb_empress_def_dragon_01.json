@@ -1,0 +1,58 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"pos_Head",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"children":[
+					{
+						"name":"vfx_glow",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[2,2,2],
+						"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/maps/ruler_stand/mergemaiden/effect/particles/ps_rb_empress_def_dragon_glow_01 | 21fb952f-dc28-b840-bcc4-028e57cdc9e2","FollowAngle":true,"FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_stars",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[6,6,6],
+						"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/maps/ruler_stand/mergemaiden/effect/particles/ps_rb_empress_def_dragon_star_01 | 21fb952f-388d-e2bf-58f1-361107eee968","FollowAngle":true,"FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+					}
+				],
+				"components":[{"objectType":5012,"BoneName":"Head"}]
+			},
+			{
+				"name":"pos_Head.001",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"children":[
+					{
+						"name":"vfx_glow",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[2,2,2],
+						"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/maps/ruler_stand/mergemaiden/effect/particles/ps_rb_empress_def_dragon_glow_01 | 21fb952f-dc28-b840-bcc4-028e57cdc9e2","FollowAngle":true,"FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_stars",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[6,6,6],
+						"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/maps/ruler_stand/mergemaiden/effect/particles/ps_rb_empress_def_dragon_star_01 | 21fb952f-388d-e2bf-58f1-361107eee968","FollowAngle":true,"FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+					}
+				],
+				"components":[{"objectType":5012,"BoneName":"Head.001"}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

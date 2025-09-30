@@ -1,0 +1,20 @@
+{
+	"r":{
+		"name":"skeleton_king_onkill_buff_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[170,420],"m_nextNodeID":-1}},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1001,
+					"pos":[500,470],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":7,"node_action_obj":{"m_duration":1000,"m_track":1,"GameObjectAsset":"logic/autochess/character/skeleton_summon/skeleton | 4d60853b-1678-e53d-9656-31d0ac161e91","SummonEffectAsset":"sc3d/characters/skeletonking/effects/prefabs/vfx_skeletonking_def_summon | 28de9f14-c761-b2c2-27a5-1f80e9010d4d","spawnhost":{"VariableName":"targetGlobalID"}}}
+					]
+				}
+			},
+			{"type":8,"obj":{"name":"OnKill","id":6000,"pos":[320,470],"m_nextNodeID":1001,"uvar":"targetGlobalID"}}
+		]
+	}
+}

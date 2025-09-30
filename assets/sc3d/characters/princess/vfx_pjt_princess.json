@@ -1,0 +1,120 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_headglow.002",
+				"pos":[0,-0.5597362,-0.000967592],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5012,"BoneName":"Bone.002"},{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/princess/effects/particles/ps_princess_def_atk_pjt_glow | 21fb952f-24a9-fee0-8429-0f81a5e84c58","FollowAngle":true,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_spark.002",
+				"pos":[0,-0.07699171,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[
+					{"objectType":5012,"BoneName":"Bone.002"},
+					{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/princess/effects/particles/ps_princess_def_atk_pjt_spark | 21fb952f-dff6-3040-dfe1-4e1ac0c2c1d7","FollowAngle":true,"Layer":1,"Offset":[0,0,0]}
+				]
+			},
+			{
+				"name":"vfx_fire.002",
+				"pos":[0,0,0.003004305],
+				"rot":[0,0,-179.99998],
+				"scl":[1,1,1],
+				"components":[{"objectType":5012,"BoneName":"Bone.002"},{"objectType":5004,"Particle":"sc3d/characters/princess/effects/particles/ps_princess_def_atk_trail_fire_02 | 21fb952f-97f9-b460-770e-77bc8894b3a3","FollowAngle":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_headglow_add.002",
+				"pos":[0,-0.49211863,-0.000967592],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[
+					{"objectType":5012,"BoneName":"Bone.002"},
+					{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/princess/effects/particles/ps_princess_def_atk_pjt_glow_add | 21fb952f-e16c-bc91-c1c3-f631590fabb2","FollowAngle":true,"Layer":1,"Offset":[0,0,0]}
+				]
+			},
+			{
+				"name":"vfx_fire",
+				"pos":[0,0,0.003004305],
+				"rot":[0,0,-179.99998],
+				"scl":[1,1,1],
+				"components":[{"objectType":5012,"BoneName":"Bone.003"},{"objectType":5004,"Particle":"sc3d/characters/princess/effects/particles/ps_princess_def_atk_trail_fire_02 | 21fb952f-97f9-b460-770e-77bc8894b3a3","FollowAngle":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_headglow_add",
+				"pos":[0,-0.49211863,-0.000967592],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[
+					{"objectType":5012,"BoneName":"Bone.003"},
+					{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/princess/effects/particles/ps_princess_def_atk_pjt_glow_add | 21fb952f-e16c-bc91-c1c3-f631590fabb2","FollowAngle":true,"Layer":1,"Offset":[0,0,0]}
+				]
+			},
+			{
+				"name":"vfx_spark",
+				"pos":[0,-0.07699171,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[
+					{"objectType":5012,"BoneName":"Bone.003"},
+					{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/princess/effects/particles/ps_princess_def_atk_pjt_spark | 21fb952f-dff6-3040-dfe1-4e1ac0c2c1d7","FollowAngle":true,"Layer":1,"Offset":[0,0,0]}
+				]
+			},
+			{
+				"name":"vfx_headglow",
+				"pos":[0,-0.5597362,-0.000967592],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5012,"BoneName":"Bone.003"},{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/princess/effects/particles/ps_princess_def_atk_pjt_glow | 21fb952f-24a9-fee0-8429-0f81a5e84c58","FollowAngle":true,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_fire.000",
+				"pos":[15264899e-13,0,0.003004305],
+				"rot":[0,0,-179.99998],
+				"scl":[1,1,1],
+				"components":[{"objectType":5012,"BoneName":"Bone.001"},{"objectType":5004,"Particle":"sc3d/characters/princess/effects/particles/ps_princess_def_atk_trail_fire_02 | 21fb952f-97f9-b460-770e-77bc8894b3a3","FollowAngle":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_headglow_add.000",
+				"pos":[0,-0.49211863,-0.000967592],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[
+					{"objectType":5012,"BoneName":"Bone.001"},
+					{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/princess/effects/particles/ps_princess_def_atk_pjt_glow_add | 21fb952f-e16c-bc91-c1c3-f631590fabb2","FollowAngle":true,"Layer":1,"Offset":[0,0,0]}
+				]
+			},
+			{
+				"name":"vfx_spark.000",
+				"pos":[0,-0.07699171,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[
+					{"objectType":5012,"BoneName":"Bone.001"},
+					{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/princess/effects/particles/ps_princess_def_atk_pjt_spark | 21fb952f-dff6-3040-dfe1-4e1ac0c2c1d7","FollowAngle":true,"Layer":1,"Offset":[0,0,0]}
+				]
+			},
+			{
+				"name":"vfx_headglow.000",
+				"pos":[0,-0.5597362,-0.000967592],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5012,"BoneName":"Bone.001"},{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/princess/effects/particles/ps_princess_def_atk_pjt_glow | 21fb952f-24a9-fee0-8429-0f81a5e84c58","FollowAngle":true,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[
+			{"objectType":5005,"Loop":true},
+			{
+				"objectType":5013,
+				"DelayEntries":[{"NodePath":"vfx_spark.002"},{"NodePath":"vfx_fire.002"},{"NodePath":"vfx_spark"},{"NodePath":"vfx_fire"},{"NodePath":"vfx_spark.000","DelayTime":0.2},{"NodePath":"vfx_fire.000","DelayTime":0.2}]
+			}
+		]
+	}
+}

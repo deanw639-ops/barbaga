@@ -1,0 +1,33 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_dust_01",
+				"pos":[0,0,0.5],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/skeletonking/effects/particles/ps_skeletonking_def_super_dust_01 | 21fb952f-ce44-bef5-8e94-2cff4e6d0b41","Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_dust_02",
+				"pos":[0,0,0.5],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/skeletonking/effects/particles/ps_skeletonking_def_super_dust_02 | 21fb952f-d00d-7dc1-b04b-ee02c02242fc","Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_spin_01",
+				"pos":[0,0,1],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/skeletonking/effects/particles/ps_skeletonking_def_super_slash_01 | 21fb952f-2120-27b5-a11e-acc2c0641134","FollowAngle":true,"Basis":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

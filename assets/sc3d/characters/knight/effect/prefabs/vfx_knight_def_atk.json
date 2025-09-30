@@ -1,0 +1,19 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_slash",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/knight/effect/particles/ps_knight_def_atk_slash | 21fb952f-aaa0-a9da-0a41-c8912e19f425","GroundBasis":true,"FollowAngle":true,"FollowScale":true}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

@@ -1,0 +1,19 @@
+{
+	"r":{
+		"name":"front_aoe_1_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[812,151],"m_nextNodeID":1001}},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1001,
+					"pos":[1010,150],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":4,"node_action_obj":{"m_track":1,"BuffAsset":"logic/autochess/traits/royal/buff/front_buff_1 | f5fa09ea-3779-3d4a-97f2-00decdb62195","BuffDuration":-1,"TargetType":1,"CustomTargetVar":{}}}
+					]
+				}
+			}
+		]
+	}
+}

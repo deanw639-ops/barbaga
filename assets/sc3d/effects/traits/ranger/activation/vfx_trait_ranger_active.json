@@ -1,0 +1,40 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_floor",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/traits/ranger/particles/ps_trait_ranger_active_floor | 21fb952f-4c12-f670-6cff-4fd59ea37013","Basis":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_wind",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/traits/ranger/particles/ps_trait_ranger_active_wind_02 | 21fb952f-144e-b3a4-d4ff-c4c324d580ed","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_wind_add",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/ranger/particles/ps_trait_ranger_active_wind_01 | 21fb952f-994b-2c40-196b-dc664ad5645f","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_impact",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/ranger/particles/ps_trait_ranger_active_impact | 21fb952f-09c0-ee29-e9d7-7288b7f51dda","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

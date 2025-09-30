@@ -1,0 +1,19 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_slash",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/pekka/effect/particles/ps_pekka_def_atk_slash | 21fb952f-d668-b14c-f658-58a42cc36e88","GroundBasis":true,"FollowAngle":true,"FollowScale":true}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

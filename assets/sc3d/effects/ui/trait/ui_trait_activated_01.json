@@ -1,0 +1,19 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"Node",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5008,"MovieClip":"sc/ui_autochess_ingame/vfx_trait_activated_flowing | 49e9c85e-4bc5-4fbd-b260-182fd3c8727e","Layer":2,"BlendMode":1,"FollowScale":true,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005},{"objectType":5002,"Sound":"soundbanks/merge_tactics_ui/ui_merge_tactics_trait_activated_common | 0e32651a-3846-3b8b-b8a4-33e61fb974d3"}]
+	}
+}

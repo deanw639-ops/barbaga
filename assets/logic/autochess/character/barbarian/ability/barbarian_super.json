@@ -1,0 +1,10 @@
+{
+	"description":"TID_SUPER_SET_1_BARBARIAN_DES",
+	"GrowthTitles":["TID_AUTOCHESS_SUPER_ATTR_DMG_TITLE"],
+	"GrowthAttrNames":["superbonusdmg"],
+	"Filter":"logic/autochess/filter/ally_all | 3508bc9a-b252-aef3-12c2-73ec29ccda32",
+	"AbilityFlow":"logic/autochess/character/barbarian/ability/barbarian_super_flow | d88fcdc1-4ea9-bb1e-eec7-dfe8e67c95c6",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"Attributes":[{"Name":"superbonusdmg","FormatTID":"TID_AUTOCHESS_CUSTOMFORMAT_AD_TITLE","Value":[80,120,200,400],"Unit":10}],
+	"AttributeOverrides":[{"Name":"energycost","Value":[50]}]
+}

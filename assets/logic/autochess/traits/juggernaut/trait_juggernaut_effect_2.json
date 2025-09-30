@@ -1,0 +1,49 @@
+{
+	"r":{
+		"name":"trait_juggernaut_effect_2",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[553,151],"m_nextNodeID":-1}},
+			{
+				"type":1,
+				"obj":{
+					"name":"Condition",
+					"id":1001,
+					"pos":[820,370],
+					"m_trueNodeID":1002,
+					"m_falseNodeID":-1,
+					"conditions":[
+						{"type":4,"obj":{"TraitReq":"logic/autochess/traits/juggernaut/trait_juggernaut | cac04ecf-c413-3f8c-44de-c700f205f44c","CustomTargetVar":{}}}
+					]
+				}
+			},
+			{
+				"type":6,
+				"obj":{
+					"name":"ForEachInRange",
+					"id":1002,
+					"pos":[1020,370],
+					"ExecNodeID":1003,
+					"EndNodeID":-1,
+					"LoopVariable":"unit_var",
+					"Range":"logic/autochess/ranges/sidecone_1 | 39ddd5c6-0a8e-6b5a-0abd-f0f7ac0e0107",
+					"Filter":"logic/autochess/filter/ally_all | 3508bc9a-b252-aef3-12c2-73ec29ccda32",
+					"FlipDirOnAway":true,
+					"RangeDirection":3,
+					"CenterVar":{}
+				}
+			},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1003,
+					"pos":[1300,370],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":4,"node_action_obj":{"m_track":1,"BuffAsset":"logic/autochess/traits/juggernaut/trait_juggernaut_buff_2 | f5fa09ea-faf1-a055-ba0e-5f0a4ad488b2","BuffDuration":12000,"TargetType":2,"CustomTargetVar":{"VariableName":"unit_var"}}}
+					]
+				}
+			},
+			{"type":4,"obj":{"name":"OnBattleStart","id":4000,"pos":[550,370],"m_nextNodeID":1001}}
+		]
+	}
+}

@@ -1,0 +1,19 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_butterfly",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/pekka/effect/particles/ps_pekka_def_buff_butterfly | 21fb952f-fb7a-7027-3bf8-4cc40e844770","Layer":1}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

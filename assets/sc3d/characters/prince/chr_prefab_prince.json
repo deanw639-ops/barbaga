@@ -1,0 +1,32 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.75,0.75,0.75],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/characters/prince/model/chr_prince_rig_lod1 | ec79f249-f799-3f3f-578e-6a6a23f7bd5b"},{"objectType":5003,"AsmAsset":"sc3d/characters/prince/animation/asm_prince | defe63bc-9719-b1eb-f7ec-40c5880b2471"}]
+			},
+			{
+				"name":"Node",
+				"pos":[0,0,0],
+				"rot":[-67.799995,0,0],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":2,
+						"Color":{"r":255,"g":255,"b":255,"a":255},
+						"Ambient":{"r":25,"g":25,"b":25,"a":25}
+					}
+				]
+			}
+		]
+	}
+}

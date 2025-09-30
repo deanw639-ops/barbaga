@@ -1,0 +1,31 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":50,
+		"emitterDelay":0.1,
+		"lifetime":0.65,
+		"lifetimeJitter":0.3,
+		"mass":1,
+		"spawnPointOffset":{"z":0.2},
+		"gravity":[0,0,1],
+		"components":[
+			{"__class":"SpawnRate","duration":0.5,"spawnRate":10,"spawnRateJitter":1},
+			{"__class":"SpawnPlanar","spawnMaxSize":0.3,"maxAngle":360,"minSpeedZ":1,"maxSpeedZ":2,"randomAngle":true},
+			{"__class":"CurlNoise","frequency":10,"strength":[5,3]},
+			{"__class":"Deceleration","deceleration":[1,1,1]}
+		]
+	},
+	"render":{
+		"globalScale":0.1,
+		"scale":[0.6458334,-0.6119791,1,-0.23958331,0.02,0.005],
+		"color":[1,1,1],
+		"alpha":[0.09375,0.8333334,0.033854187,0.9713542,0,1],
+		"gradient":[{"a":1},{"offset":1,"r":1,"g":1,"b":1,"a":1}],
+		"angleJitter":30,
+		"alphaFadeout":0.1,
+		"trailDuration":1,
+		"trailWidth":1,
+		"blendMode":2
+	},
+	"movieclip":["sc/vfx_autochess/vmc_witch_def_super_spawn_spark | 49e9c85e-f739-44ba-bbd8-b2ad2978fb9e"]
+}

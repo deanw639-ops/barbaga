@@ -1,0 +1,52 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"AttackWaveup",
+			"Animation":"sc3d/characters/skeleton/animation/chr_skeleton_attack | ec79f249-4e3b-76c4-0e04-5efd9d355a28",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":0,
+			"EndFrame":17,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_skeleton/unit_merge_tactics_skeleton_atk_cast | 0e32651a-d851-7da8-3842-d225cbef7840"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"AttackWavedown",
+			"Animation":"sc3d/characters/skeleton/animation/chr_skeleton_attack | ec79f249-4e3b-76c4-0e04-5efd9d355a28",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":18,
+			"EndFrame":36,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_skeleton/unit_merge_tactics_skeleton_atk_hit | 0e32651a-8872-6d09-a80a-c9aaf6532673"}]
+		},
+		{"Type":"AnimClip","Name":"Victory","Loop":true,"Animation":"sc3d/characters/skeleton/animation/chr_skeleton_victory | ec79f249-abba-685d-eba4-95d23c76221e","TransInTime":0.2,"TransOutTime":0.2},
+		{"Type":"AnimClip","Name":"BasicIdle","Loop":true,"Animation":"sc3d/characters/skeleton/animation/chr_skeleton_basic_idle | ec79f249-737d-f8e8-136d-5c470d7f524f","TransInTime":0.2,"TransOutTime":0.2},
+		{"Type":"AnimClip","Name":"Walk","Loop":true,"Animation":"sc3d/characters/skeleton/animation/chr_skeleton_run | ec79f249-c8cc-ec03-48ef-cc37979838f7","BaseSpeed":1.3,"TransInTime":0.2,"TransOutTime":1},
+		{"Type":"AnimClip","Name":"DizzyStart","Animation":"sc3d/characters/skeleton/animation/chr_skeleton_dizzy | ec79f249-08d1-f0c1-c81c-2618cfeb95bf","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":15},
+		{
+			"Type":"AnimClip",
+			"Name":"DizzyLoop",
+			"Loop":true,
+			"Animation":"sc3d/characters/skeleton/animation/chr_skeleton_dizzy | ec79f249-08d1-f0c1-c81c-2618cfeb95bf",
+			"BaseSpeed":0.6,
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":16,
+			"EndFrame":32
+		},
+		{"Type":"Random","Name":"Idle","Loop":true,"SubStates":["BasicIdle"]},
+		{"Type":"Sequence","Name":"Attack","SubStates":["AttackWaveup","AttackWavedown"]},
+		{
+			"Type":"AnimClip",
+			"Name":"Born",
+			"Animation":"sc3d/characters/skeleton/animation/chr_skeleton_spawn | ec79f249-2f4c-e5fe-afc4-2850920e228a",
+			"BaseSpeed":0.5,
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_skeleton/unit_merge_tactics_skeleton_summon | 0e32651a-03c5-225a-23b8-05bd3920f14f"}]
+		},
+		{"Type":"Sequence","Name":"Dizzy","SubStates":["DizzyStart","DizzyLoop"]}
+	],
+	"DefaultState":"Idle"
+}

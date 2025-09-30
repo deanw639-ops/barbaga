@@ -1,0 +1,64 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"AttackWaveup",
+			"Animation":"sc3d/characters/giantskeleton/animation/chr_giantskeleton_attack | ec79f249-c963-e36d-6991-c2666e8cbdcd",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":0,
+			"EndFrame":23,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_skeleton_giant/unit_merge_tactics_skeleton_giant_atk_cast | 0e32651a-5e7a-7047-be3e-c20d770548ca"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"AttackWavedown",
+			"Animation":"sc3d/characters/giantskeleton/animation/chr_giantskeleton_attack | ec79f249-c963-e36d-6991-c2666e8cbdcd",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":24,
+			"EndFrame":53,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_skeleton_giant/unit_merge_tactics_skeleton_giant_atk_hit | 0e32651a-fa6f-6128-da74-abf753c3b400"}]
+		},
+		{"Type":"AnimClip","Name":"BasicIdle","Animation":"sc3d/characters/giantskeleton/animation/chr_giantskeleton_basic_idle | ec79f249-eb7c-37a1-2b01-925166e0add9","TransInTime":0.2,"TransOutTime":0.2},
+		{
+			"Type":"AnimClip",
+			"Name":"VictoryStart",
+			"Animation":"sc3d/characters/giantskeleton/animation/chr_giantskeleton_victory | ec79f249-63fd-3dc1-c3f2-092645433d84",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":0,
+			"EndFrame":82,
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/victory/vfx_general_victory | 28de9f14-4b74-b619-0b3e-9c56a51ba46d","NotLooped":true}]
+		},
+		{"Type":"AnimClip","Name":"Walk","Loop":true,"Animation":"sc3d/characters/giantskeleton/animation/chr_giantskeleton_walk | ec79f249-b157-605b-71aa-dfe0e8d66b2d","BaseSpeed":1.2,"TransInTime":0.2,"TransOutTime":1},
+		{"Type":"AnimClip","Name":"IdleBreak","Animation":"sc3d/characters/giantskeleton/animation/chr_giantskeleton_idle_break | ec79f249-9374-6656-1368-83ae364dbfd5","TransInTime":0.1,"TransOutTime":0.1},
+		{"Type":"AnimClip","Name":"InAir","Loop":true,"Animation":"sc3d/characters/giantskeleton/animation/chr_giantskeleton_drop | ec79f249-87fe-7c8c-0769-77bdb84f6fa2","StartFrame":0,"EndFrame":0},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop",
+			"Animation":"sc3d/characters/giantskeleton/animation/chr_giantskeleton_drop | ec79f249-87fe-7c8c-0769-77bdb84f6fa2",
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/buy/vfx_general_buy | 28de9f14-8f86-6fe5-4f32-c48bf8deb2d8","NotLooped":true},{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_skeleton_giant/unit_merge_tactics_skeleton_giant_drop | 0e32651a-ab63-7d43-8b2a-e11c51c01025"}]
+		},
+		{"Type":"Random","Name":"Idle","Loop":true,"SubStates":["BasicIdle"]},
+		{"Type":"Random","Name":"Prepare","SubStates":["BasicIdle","BasicIdle","BasicIdle","IdleBreak","BasicIdle","BasicIdle","BasicIdle","BasicIdle"]},
+		{"Type":"AnimClip","Name":"VictoryLoop","Loop":true,"Animation":"sc3d/characters/giantskeleton/animation/chr_giantskeleton_victory | ec79f249-63fd-3dc1-c3f2-092645433d84","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":83,"EndFrame":143},
+		{"Type":"Sequence","Name":"Attack","SubStates":["AttackWaveup","AttackWavedown"]},
+		{"Type":"Sequence","Name":"Dizzy","SubStates":["DizzyStart","DizzyLoop"]},
+		{"Type":"AnimClip","Name":"DizzyStart","Animation":"sc3d/characters/giantskeleton/animation/chr_giantskeleton_dizzy | ec79f249-67db-3fc7-a722-ddd5ef0ab9d4","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":23},
+		{
+			"Type":"AnimClip",
+			"Name":"DizzyLoop",
+			"Loop":true,
+			"Animation":"sc3d/characters/giantskeleton/animation/chr_giantskeleton_dizzy | ec79f249-67db-3fc7-a722-ddd5ef0ab9d4",
+			"BaseSpeed":0.7,
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":24,
+			"EndFrame":48
+		},
+		{"Type":"Sequence","Name":"Victory","SubStates":["VictoryStart","VictoryLoop"]},
+		{"Type":"AnimClip","Name":"Run","Loop":true,"Animation":"sc3d/characters/giantskeleton/animation/chr_giantskeleton_run | ec79f249-de18-b5dd-de41-7e71991ac2b4","TransInTime":0.2,"TransOutTime":0.2}
+	],
+	"DefaultState":"Prepare"
+}

@@ -1,0 +1,89 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"children":[
+					{
+						"name":"vfx_gem",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5006,"Prefab":"sc3d/rulers/mergemaiden/green/effect/vfx_rs_t3_mergemaiden_green_screen_gem_idle | 28de9f14-4d79-ae09-4dd8-22f2a00bb1f1"}]
+					}
+				],
+				"components":[
+					{
+						"objectType":5001,
+						"ShadowVisible":true,
+						"Model":"sc3d/rulers/mergemaiden/default/model/chr_mergemaiden_rig_lod1 | ec79f249-6d99-3e5a-2de3-edbedcde6b63",
+						"Geometries":[
+							{"Name":"gem_LOD1.002","MaterialOverride":"sc3d/maps/ruler_stand/mergemaiden/materials/mat_gem_green | c0cd0c6d-dd80-e41b-3da1-f0351f0a41ed","GeomIndex":1},
+							{"Name":"MergeMaiden__LOD1.001","MaterialOverride":"sc3d/rulers/mergemaiden/green/materials/mat_mergemaiden_skin_green | c0cd0c6d-6bfe-b039-0b0d-0aae0eb74fc0","GeomIndex":2},
+							{"Name":"weapon_LOD1.001","MaterialOverride":"sc3d/rulers/mergemaiden/green/materials/mat_mergemaiden_skin_green | c0cd0c6d-6bfe-b039-0b0d-0aae0eb74fc0","GeomIndex":3}
+						]
+					},
+					{"objectType":5003,"AsmAsset":"sc3d/rulers/mergemaiden/green/animation/asm_mergemaiden_skin_green | defe63bc-e2be-38f6-0265-b93537244916"}
+				]
+			},
+			{"name":"light","pos":[0,0,0],"rot":[-23.999983,-112.199875,67.00002],"scl":[1,1,1]},
+			{
+				"name":"cam.000",
+				"pos":[-7.4654713,-9.8805895,18.746523],
+				"rot":[-52.86696,-1.9721925,-37.05397],
+				"scl":[1,1,1],
+				"components":[{"objectType":5011,"Fov":45,"Near":0.83269,"Far":1000}]
+			},
+			{
+				"name":"light.001",
+				"pos":[0,0,0],
+				"rot":[-65.4,0,57.399986],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":5,
+						"Color":{"r":135,"g":155,"b":157,"a":255},
+						"Ambient":{"r":124,"g":107,"b":120,"a":25}
+					}
+				]
+			},
+			{
+				"name":"RulerAttack",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"children":[
+					{
+						"name":"Shoot_Pos",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"children":[
+							{"name":"Shooting_Player","pos":[0,-1.4,1],"rot":[0,0,0],"scl":[1,1,1]},
+							{"name":"Shooting_Enemy","pos":[0,-1.4,1],"rot":[0,0,0],"scl":[1,1,1]}
+						]
+					},
+					{
+						"name":"Hit_Pos",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"children":[
+							{"name":"Hit_Player","pos":[0,0,1],"rot":[0,0,0],"scl":[1,1,1]},
+							{"name":"Hit_Enemy","pos":[0,0,1],"rot":[0,0,0],"scl":[1,1,1]}
+						]
+					}
+				]
+			}
+		]
+	}
+}

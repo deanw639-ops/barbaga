@@ -1,0 +1,40 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_floor",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.8,0.8,0.8],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/traits/brawler/particles/ps_trait_brawler_active_floor | 21fb952f-bc21-aea2-fc42-2b74fa563359","FollowScale":true,"Basis":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_impact",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.8,0.8,0.8],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/brawler/particles/ps_trait_brawler_active_impact | 21fb952f-474b-ad49-877c-912abd67a8ef","FollowScale":true,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_helix",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.8,0.8,0.8],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/brawler/particles/ps_trait_brawler_active_helix | 21fb952f-cfdc-7b32-afc6-1f53c8691a97","FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_flare",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.8,0.8,0.8],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/traits/brawler/particles/ps_trait_brawler_active_flare | 21fb952f-4495-a3a4-c4f1-ad728bd97477","FollowScale":true,"Layer":1,"Basis":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

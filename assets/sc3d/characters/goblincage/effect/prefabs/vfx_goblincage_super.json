@@ -1,0 +1,40 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_smoke_01",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/goblincage/effect/particles/ps_goblincage_def_super_smoke_01 | 21fb952f-d4a6-e694-14f8-cc0ef7e22569","Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_smoke_02",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/goblincage/effect/particles/ps_goblincage_def_super_smoke_02 | 21fb952f-acab-fca6-4cdb-a555eebc4a44","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_smoke_03",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/goblincage/effect/particles/ps_goblincage_def_super_smoke_03 | 21fb952f-31c6-39e8-51a3-6721e84eded1","Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_smoke_04",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/goblincage/effect/particles/ps_goblincage_def_super_smoke_04 | 21fb952f-c593-324e-25d5-06322d62fb37","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

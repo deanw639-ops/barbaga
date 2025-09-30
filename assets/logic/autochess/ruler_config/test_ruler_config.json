@@ -1,0 +1,18 @@
+{
+	"LevelUpCost":[999,999,40,999,999,999],
+	"LevelDamage":[1,1,1,1,1,1],
+	"PartySize":[2,3,4,5,6],
+	"PartySizeForRound":[2,3,4,5,6,7],
+	"DropRates":[
+		{"1/1000":[96,48,30,12,0]},
+		{"1/1000":[96,48,30,12,0]},
+		{"1/1000":[96,48,30,12,0]},
+		{"1/1000":[96,48,30,12,0]},
+		{"1/1000":[0,0,0,1000,0]}
+	],
+	"LevelUpBonus":1,
+	"PartySizeBasedOnRound":true,
+	"DefaultRuler":"logic/autochess/rulers/king/ruler_king | d6d48175-c31f-64ce-c338-6263d731e74a",
+	"DbgRulerPool":["logic/autochess/rulers/king/ruler_king | d6d48175-c31f-64ce-c338-6263d731e74a"],
+	"MergeVisualScaleFactor":[90,90,120]
+}

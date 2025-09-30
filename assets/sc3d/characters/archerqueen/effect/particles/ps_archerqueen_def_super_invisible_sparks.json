@@ -1,0 +1,40 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":11,
+		"emitterDelay":0.05,
+		"lifetime":0.65,
+		"lifetimeJitter":0.2,
+		"mass":1,
+		"spawnPointOffset":{"z":0.2},
+		"components":[
+			{"__class":"SpawnRate","duration":2.3,"spawnRate":11},
+			{
+				"__class":"SpawnPlanar",
+				"spawnMinSize":0.3,
+				"spawnMaxSize":0.8,
+				"maxAngle":360,
+				"minSpeedXY":0.2,
+				"maxSpeedXY":0.5,
+				"minSpeedZ":1.5,
+				"maxSpeedZ":2,
+				"randomAngle":true
+			},
+			{"__class":"Deceleration","deceleration":[1.1,1.1,1.1]},
+			{"__class":"CurlNoise","frequency":1,"strength":2}
+		]
+	},
+	"render":{
+		"globalScale":0.1,
+		"scale":[0.37239584,0.08333334,0.5807292,0.9088542,0.06,0],
+		"scaleJitter":0.02,
+		"color":[0.5911459,0.020833343,0.5104167,0.9947917,[1,1,1],[0.5,0,0.3]],
+		"alpha":[0.41145834,0.013020843,0.4869792,0.99479175,1,0],
+		"gradient":[{"a":1},{"offset":1,"r":1,"g":1,"b":1,"a":1}],
+		"orientToDirection":true,
+		"trailDuration":1,
+		"trailWidth":1,
+		"blendMode":2
+	},
+	"movieclip":["sc/vfx_autochess/vmc_archerqueen_def_super_invisible_particle | 49e9c85e-f4eb-4b4e-9e88-30373c08e555"]
+}

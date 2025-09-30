@@ -1,0 +1,58 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Attack01Waveup","Animation":"sc3d/characters/executioner/animation/chr_executioner_attack | ec79f249-c3bb-ebe4-03a5-ec3dc1bd2e1f","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":9},
+		{"Type":"AnimClip","Name":"Attack01Wavedown","Animation":"sc3d/characters/executioner/animation/chr_executioner_attack | ec79f249-c3bb-ebe4-03a5-ec3dc1bd2e1f","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":10,"EndFrame":40},
+		{"Type":"AnimClip","Name":"BasicIdle","Animation":"sc3d/characters/executioner/animation/chr_executioner_basic_idle | ec79f249-6161-37a0-81c5-288dc614c976","TransInTime":0.2,"TransOutTime":0.2},
+		{"Type":"AnimClip","Name":"DizzyStart","Animation":"sc3d/characters/executioner/animation/chr_executioner_dizzy | ec79f249-5519-b601-75f0-ab79d7f2b234","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":15},
+		{
+			"Type":"AnimClip",
+			"Name":"VictoryStart",
+			"Loop":true,
+			"Animation":"sc3d/characters/executioner/animation/chr_executioner_victory | ec79f249-0693-3899-26ca-59d321c7432c",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/victory/vfx_general_victory | 28de9f14-4b74-b619-0b3e-9c56a51ba46d","NotLooped":true}]
+		},
+		{"Type":"AnimClip","Name":"Walk","Loop":true,"Animation":"sc3d/characters/executioner/animation/chr_executioner_walk | ec79f249-4b35-b7e4-abf0-aa2876c82d95","BaseSpeed":2,"TransInTime":0.2,"TransOutTime":1},
+		{"Type":"AnimClip","Name":"AttackWavedown","Animation":"sc3d/characters/executioner/animation/chr_executioner_skill | ec79f249-eb07-3a25-0b93-29f0605fcb85","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":16,"EndFrame":60},
+		{
+			"Type":"AnimClip",
+			"Name":"AttackWaveup",
+			"Animation":"sc3d/characters/executioner/animation/chr_executioner_skill | ec79f249-eb07-3a25-0b93-29f0605fcb85",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":0,
+			"EndFrame":14,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_executioner/unit_merge_tactics_executioner_atk | 0e32651a-bcdf-fb8e-fcff-d28ff8e7a676"}]
+		},
+		{"Type":"AnimClip","Name":"AttackLoop","Loop":true,"Animation":"sc3d/characters/executioner/animation/chr_executioner_skill | ec79f249-eb07-3a25-0b93-29f0605fcb85","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":15,"EndFrame":15},
+		{
+			"Type":"AnimClip",
+			"Name":"DizzyLoop",
+			"Loop":true,
+			"Animation":"sc3d/characters/executioner/animation/chr_executioner_dizzy | ec79f249-5519-b601-75f0-ab79d7f2b234",
+			"BaseSpeed":0.5,
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":16,
+			"EndFrame":40
+		},
+		{"Type":"AnimClip","Name":"IdleBreak","Animation":"sc3d/characters/executioner/animation/chr_executioner_idle_break | ec79f249-9ec7-a395-5e02-8c914bbefd4a","TransInTime":0.1,"TransOutTime":0.1},
+		{"Type":"AnimClip","Name":"InAir","Loop":true,"Animation":"sc3d/characters/executioner/animation/chr_executioner_drop | ec79f249-e21b-e2bd-c2ae-c59d512cfe36","StartFrame":0,"EndFrame":0},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop",
+			"Animation":"sc3d/characters/executioner/animation/chr_executioner_drop | ec79f249-e21b-e2bd-c2ae-c59d512cfe36",
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/buy/vfx_general_buy | 28de9f14-8f86-6fe5-4f32-c48bf8deb2d8","NotLooped":true},{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_executioner/unit_merge_tactics_executioner_drop | 0e32651a-2f11-6a52-2f64-d593799500b1"}]
+		},
+		{"Type":"Random","Name":"Idle","Loop":true,"SubStates":["BasicIdle"]},
+		{"Type":"Random","Name":"Prepare","Loop":true,"SubStates":["BasicIdle","BasicIdle","BasicIdle","IdleBreak","BasicIdle","BasicIdle","BasicIdle"]},
+		{"Type":"Sequence","Name":"Attack01","SubStates":["AttackWaveup","AttackWavedown"]},
+		{"Type":"Sequence","Name":"Attack","SubStates":["AttackWaveup","AttackLoop","AttackWavedown"]},
+		{"Type":"Sequence","Name":"Dizzy","SubStates":["DizzyStart","DizzyLoop"]},
+		{"Type":"AnimClip","Name":"VictoryLoop","Animation":"sc3d/characters/executioner/animation/chr_executioner_victory | ec79f249-0693-3899-26ca-59d321c7432c","TransInTime":0.2,"TransOutTime":0.2},
+		{"Type":"Sequence","Name":"Victory","SubStates":["VictoryStart"]},
+		{"Type":"AnimClip","Name":"Run","Loop":true,"Animation":"sc3d/characters/executioner/animation/chr_executioner_run | ec79f249-d5ab-e5e3-35c9-247a0a1e1c83","TransInTime":0.2,"TransOutTime":0.2}
+	],
+	"DefaultState":"Prepare"
+}

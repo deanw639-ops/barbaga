@@ -1,0 +1,18 @@
+{
+	"components":[
+		{"_c":"Ability","AbilityBaseRef":"logic/autochess/character/goblin_machine/ability/goblin_machine_attack | 9c17865c-7742-6bd8-77b3-8ba46f5c4dfa","AttackEffect":" | 5819723e-9940-0844-d9e1-7d7aa0f728e9"},
+		{"_c":"AutoChessMovement"},
+		{"_c":"Behavior","FSMData":"logic/autochess/fsm/shared/normal_character | d81930b5-4f30-e469-af4a-636df46a895f"},
+		{"_c":"Hitpoint"},
+		{"_c":"Transform"},
+		{"_c":"AutoChessUnit","Tid":"TID_AUTOCHESS_SET_1_GOBLIN_MACHINE","Icon":"sc/ui_autochess_icons/ac_goblin_machine | 49e9c85e-0bb2-4630-a0aa-0f17dabf07df","Traits":["logic/autochess/traits/goblin/trait_goblin | cac04ecf-c366-3139-a38b-12051df0a53a","logic/autochess/traits/juggernaut/trait_juggernaut | cac04ecf-c413-3f8c-44de-c700f205f44c"]},
+		{"_c":"Buff"},
+		{
+			"_c":"Attribute",
+			"AttributeSheet":"logic/autochess/battle_rule/autochess_unit_attributes | ca8ffa0e-668e-7a3b-2682-12f8d3ddf546",
+			"AttributeOverrides":[{"Name":"movespeed","Value":[3000]},{"Name":"curhp","Value":[948]},{"Name":"maxhp","Value":[948],"LevelUpFactor":180}]
+		},
+		{"_c":"CircleCollision","Radius":500},
+		{"_c":"Display","Prefab":"sc3d/characters/goblinmachine/chr_prefab_goblinmachine | 28de9f14-80a3-a295-a0a5-df1fb3346889"}
+	]
+}

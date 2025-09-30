@@ -1,0 +1,1 @@
+{"NameTID":"TID_AUGMENT_TRAIT_DUMMY_TITLE","DescTID":"TID_AUGMENT_TRAIT_DUMMY_DES","Icon":"sc/ui_autochess_icons/augment_icon_trait_dummy | 49e9c85e-377d-46a5-8af7-52dddf98a595","Weight":40,"Rules":[{"RuleType":2,"FlowAsset":"logic/autochess/augments/augment_basic/trait_dummy/augment_trait_dummy_flow | 7c56ba3f-7e9e-b027-fead-66c26f8a7445"}]}

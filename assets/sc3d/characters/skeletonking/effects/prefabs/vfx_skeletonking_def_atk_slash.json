@@ -1,0 +1,68 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_crack",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/skeletonking/effects/particles/ps_skeletonking_def_atk_crack | 21fb952f-2651-fb29-a61b-3194eca15fc9","FollowAngle":true,"Basis":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_fragment",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/skeletonking/effects/particles/ps_skeletonking_def_atk_fragment | 21fb952f-3481-3b29-740d-073b9145196f","FollowAngle":true,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_dust",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/skeletonking/effects/particles/ps_skeletonking_def_atk_dust | 21fb952f-647a-23f7-c4f0-b25d58ee6c92","FollowAngle":true,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_slash_01",
+				"pos":[-0.1,-0.3,0.2],
+				"rot":[30.000002,-49.999992,39.999985],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/skeletonking/effects/particles/ps_skeletonking_def_atk_slash_01 | 21fb952f-9bec-a3da-dbb4-1edb6dec2150","Layer":1,"Basis":2,"SimulationSpace":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_slash_02",
+				"pos":[-0.1,-0.3,0.2],
+				"rot":[30.000002,-49.999992,39.999985],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/skeletonking/effects/particles/ps_skeletonking_def_atk_slash_02 | 21fb952f-7ea7-74b3-3ed8-608a20aa8ffc","Layer":1,"Basis":2,"SimulationSpace":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_impact_01",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/skeletonking/effects/particles/ps_skeletonking_def_atk_impact_01 | 21fb952f-c685-f3c1-06b3-0657d6b86d2e","FollowAngle":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_impact_02",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/skeletonking/effects/particles/ps_skeletonking_def_atk_impact_02 | 21fb952f-3b0c-7969-1ba9-f707a1e21f90","FollowAngle":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_sparks",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/skeletonking/effects/particles/ps_skeletonking_def_atk_sparks | 21fb952f-4769-a617-c78e-97dc9dda45fe","FollowAngle":true,"Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

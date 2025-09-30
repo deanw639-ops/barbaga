@@ -1,0 +1,90 @@
+{
+	"root":{
+		"uuid":"a39c4fe5-a220-4ff4-d1e4-dae579150420",
+		"comps":[
+			{
+				"_t":"Canvas",
+				"code_class":"AutoChessAugmentIcon",
+				"size":{"x":86,"y":108},
+				"pivot":{"x":43,"y":54},
+				"aspect_ratio_limit":{},
+				"padding_horizontal":{},
+				"padding_vertical":{}
+			}
+		],
+		"children":[
+			{
+				"name":"container",
+				"uuid":"813c2c32-cc51-508d-11c6-1084c3e729fa",
+				"comps":[
+					{"_t":"Canvas","size":{"x":1,"y":1},"pivot":{"x":0.5,"y":0.5},"aspect_ratio_limit":{},"padding_horizontal":{},"padding_vertical":{}},
+					{
+						"_t":"Constraint",
+						"rules":[
+							{"_t":"EdgeAlignment"},
+							{"_t":"EdgeAlignment","edge":1,"anchor":1,"pivot":1},
+							{"_t":"EdgeAlignment","edge":2},
+							{"_t":"EdgeAlignment","edge":3,"anchor":1,"pivot":1}
+						]
+					},
+					{"_t":"Effect","Data":{"Effect":" | a18dfc9b-bee9-4c46-9e0e-145949c3d2e1"}}
+				],
+				"children":[
+					{
+						"name":"icon_placeholder",
+						"uuid":"fa3824dd-65e7-55a1-42af-084f19b42b7e",
+						"comps":[
+							{"_t":"MovieClip","resource_mc":"sc/ui_autochess_icons/augment_icon_legacy | 49e9c85e-2fa4-46a1-b23a-634d6b3ab6e9"},
+							{
+								"_t":"Constraint",
+								"rules":[{"_t":"EdgeAlignment","anchor":0.5,"pivot":0.5},{"_t":"EdgeAlignment","edge":2,"anchor":0.5,"pivot":0.5}]
+							}
+						]
+					},
+					{
+						"name":"vfx_portal",
+						"uuid":"4fdbc593-adce-4fc8-c96f-f718e487d830",
+						"comps":[
+							{"_t":"MovieClip","resource_mc":"sc/ui_autochess_ingame/vfx_augment_icon_portal_rotate | 49e9c85e-2989-4b61-999d-c0ffab9f2ae0","hidden":true},
+							{
+								"_t":"Constraint",
+								"rules":[{"_t":"EdgeAlignment","anchor":0.5,"pivot":0.5},{"_t":"EdgeAlignment","edge":2,"anchor":0.5,"pivot":0.5}]
+							}
+						]
+					},
+					{
+						"name":"frame",
+						"uuid":"e22ae4eb-def6-4c7f-efaa-35a1c1f2581f",
+						"comps":[
+							{"_t":"MovieClip","resource_mc":"sc/ui_autochess_ingame/augment_icon_frame | 49e9c85e-dae4-496e-9331-045667033dc1"},
+							{
+								"_t":"Constraint",
+								"rules":[{"_t":"EdgeAlignment","anchor":0.5,"pivot":0.5},{"_t":"EdgeAlignment","edge":2,"anchor":0.5,"pivot":0.5}]
+							}
+						]
+					},
+					{
+						"name":"vfx_glow",
+						"uuid":"c73c00d7-6ad9-d72b-b818-911e9b10c5d9",
+						"comps":[
+							{"_t":"MovieClip","resource_mc":"sc/ui_autochess_ingame/augment_icon_bg_glow | 49e9c85e-0f95-481d-a91b-e590df7c548c","hidden":true},
+							{
+								"_t":"Constraint",
+								"rules":[{"_t":"EdgeAlignment","anchor":0.5,"pivot":0.5},{"_t":"EdgeAlignment","edge":2,"anchor":0.5,"pivot":0.5}]
+							}
+						]
+					},
+					{
+						"name":"vfx_particle",
+						"uuid":"c034d0b9-3e68-8b08-9140-eb76b18476f7",
+						"comps":[
+							{"_t":"Canvas","size":{},"pivot":{},"aspect_ratio_limit":{},"padding_horizontal":{},"padding_vertical":{},"hidden":true},
+							{"_t":"Effect","Data":{"Effect":"sc3d/effects/ui/augment/ui_augment_icon_01 | 28de9f14-72d7-27ab-d2b1-a3c206950043","AutoPlay":2,"ScaleFactor":0.8}}
+						]
+					}
+				]
+			}
+		]
+	},
+	"version":2
+}

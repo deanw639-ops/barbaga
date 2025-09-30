@@ -1,0 +1,30 @@
+{
+	"r":{
+		"name":"undeadh_damage_up_buff_1_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[290,140],"m_nextNodeID":1001}},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1001,
+					"pos":[520,140],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{
+							"node_action_type":3,
+							"node_action_obj":{"m_duration":1000,"m_track":1,"ModifyAttrName":"abi_born_damage","ResetOnReset":true,"modifyvalue":{"Value":30},"modifierId":{},"ModifyValueType":"BonusPercent"}
+						},
+						{
+							"node_action_type":3,
+							"node_action_obj":{"m_duration":1000,"m_track":2,"ModifyAttrName":"abi_attack_damage","ResetOnReset":true,"modifyvalue":{"Value":30},"modifierId":{},"ModifyValueType":"BonusPercent"}
+						},
+						{
+							"node_action_type":3,
+							"node_action_obj":{"m_duration":1000,"m_track":3,"ModifyAttrName":"abi_death_damage","ResetOnReset":true,"modifyvalue":{"Value":30},"modifierId":{},"ModifyValueType":"BonusPercent"}
+						}
+					]
+				}
+			}
+		]
+	}
+}

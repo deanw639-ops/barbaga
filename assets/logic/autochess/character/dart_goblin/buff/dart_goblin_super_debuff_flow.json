@@ -1,0 +1,31 @@
+{
+	"r":{
+		"name":"dart_goblin_super_debuff",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[460,570],"m_nextNodeID":1001}},
+			{
+				"obj":{
+					"name":"domath",
+					"id":1001,
+					"pos":[770,580],
+					"m_nextNodeID":1002,
+					"node_actions":[
+						{"node_action_type":6,"node_action_obj":{"m_duration":300,"m_track":1,"UseGiver":true,"Expression":{"m_raw":"abi_super_damage/6"},"Result":{"VariableName":"dart_goblin_debuff"}}}
+					]
+				}
+			},
+			{
+				"obj":{
+					"name":"dodmg",
+					"id":1002,
+					"pos":[1070,330],
+					"m_duration":1050,
+					"m_nextNodeID":1001,
+					"node_actions":[
+						{"node_action_type":1,"node_action_obj":{"m_duration":1000,"m_track":1,"UseCustomDamage":true,"Damage":{"VariableName":"dart_goblin_debuff"}}}
+					]
+				}
+			}
+		]
+	}
+}

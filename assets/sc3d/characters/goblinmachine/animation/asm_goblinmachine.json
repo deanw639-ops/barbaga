@@ -1,0 +1,49 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"AttackWaveup",
+			"Animation":"sc3d/characters/goblinmachine/animation/chr_goblinmachine_attack01 | ec79f249-d2cc-a4e4-92d7-dfcc91496920",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":0,
+			"EndFrame":13,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_goblin_machine/unit_merge_tactics_goblin_machine_atk | 0e32651a-2869-3b3c-48f2-9a4c8c6053d9"}]
+		},
+		{"Type":"AnimClip","Name":"AttackWavedown","Animation":"sc3d/characters/goblinmachine/animation/chr_goblinmachine_attack01 | ec79f249-d2cc-a4e4-92d7-dfcc91496920","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":14,"EndFrame":42},
+		{"Type":"AnimClip","Name":"BasicIdle","Animation":"sc3d/characters/goblinmachine/animation/chr_goblinmachine_basic_idle | ec79f249-d623-fef5-d615-354535e16a5a","TransInTime":0.2,"TransOutTime":0.2},
+		{"Type":"AnimClip","Name":"DizzyStart","Animation":"sc3d/characters/goblinmachine/animation/chr_goblinmachine_dizzy | ec79f249-1a2b-6718-faed-5674a31025ba","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":21},
+		{
+			"Type":"AnimClip",
+			"Name":"VictoryStart",
+			"Animation":"sc3d/characters/goblinmachine/animation/chr_goblinmachine_victory | ec79f249-ef2b-fa9b-4f6b-a7ca96a00812",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":0,
+			"EndFrame":89,
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/victory/vfx_general_victory | 28de9f14-4b74-b619-0b3e-9c56a51ba46d","NotLooped":true}]
+		},
+		{"Type":"AnimClip","Name":"Walk","Loop":true,"Animation":"sc3d/characters/goblinmachine/animation/chr_goblinmachine_run | ec79f249-d5a7-a0c1-b579-6abf9f895c7b","TransInTime":0.2,"TransOutTime":1},
+		{"Type":"AnimClip","Name":"SkillWaveup","Animation":"sc3d/characters/goblinmachine/animation/chr_goblinmachine_skill | ec79f249-01cb-e12a-01f3-af3c80bb1754","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":33},
+		{"Type":"AnimClip","Name":"SkillWavedown","Animation":"sc3d/characters/goblinmachine/animation/chr_goblinmachine_skill | ec79f249-01cb-e12a-01f3-af3c80bb1754","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":34,"EndFrame":73},
+		{"Type":"AnimClip","Name":"DizzyLoop","Loop":true,"Animation":"sc3d/characters/goblinmachine/animation/chr_goblinmachine_dizzy | ec79f249-1a2b-6718-faed-5674a31025ba","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":22,"EndFrame":40},
+		{"Type":"AnimClip","Name":"IdleBreak","Animation":"sc3d/characters/goblinmachine/animation/chr_goblinmachine_idle_break | ec79f249-02ff-380f-a263-b13b8097793f","TransInTime":0.1,"TransOutTime":0.1},
+		{"Type":"AnimClip","Name":"InAir","Loop":true,"Animation":"sc3d/characters/goblinmachine/animation/chr_goblinmachine_drop | ec79f249-e8a3-2b25-e8a2-94558fa03ef0","StartFrame":0,"EndFrame":0},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop",
+			"Animation":"sc3d/characters/goblinmachine/animation/chr_goblinmachine_drop | ec79f249-e8a3-2b25-e8a2-94558fa03ef0",
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/buy/vfx_general_buy | 28de9f14-8f86-6fe5-4f32-c48bf8deb2d8","NotLooped":true},{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_goblin_machine/unit_merge_tactics_goblin_machine_drop | 0e32651a-ab1a-e5f6-8b0c-0f883cec69d7"}]
+		},
+		{"Type":"Random","Name":"Idle","Loop":true,"SubStates":["BasicIdle"]},
+		{"Type":"Random","Name":"Prepare","Loop":true,"SubStates":["BasicIdle","BasicIdle","BasicIdle","IdleBreak","BasicIdle","BasicIdle","BasicIdle"]},
+		{"Type":"AnimClip","Name":"VictoryLoop","Loop":true,"Animation":"sc3d/characters/goblinmachine/animation/chr_goblinmachine_victory | ec79f249-ef2b-fa9b-4f6b-a7ca96a00812","TransInTime":0.1,"TransOutTime":0.1,"StartFrame":90,"EndFrame":150},
+		{"Type":"Sequence","Name":"Attack","SubStates":["AttackWaveup","AttackWavedown"]},
+		{"Type":"Sequence","Name":"Skill","SubStates":["SkillWaveup","SkillWavedown"]},
+		{"Type":"Sequence","Name":"Victory","SubStates":["VictoryStart","VictoryLoop"]},
+		{"Type":"Sequence","Name":"Dizzy","SubStates":["DizzyStart","DizzyLoop"]},
+		{"Type":"AnimClip","Name":"SkillLoop","Loop":true,"Animation":"sc3d/characters/goblinmachine/animation/chr_goblinmachine_skill | ec79f249-01cb-e12a-01f3-af3c80bb1754","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":33,"EndFrame":33},
+		{"Type":"AnimClip","Name":"Run","Loop":true,"Animation":"sc3d/characters/goblinmachine/animation/chr_goblinmachine_run | ec79f249-d5a7-a0c1-b579-6abf9f895c7b","TransInTime":0.2,"TransOutTime":0.2}
+	],
+	"DefaultState":"Prepare"
+}

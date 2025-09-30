@@ -1,0 +1,26 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_baseground",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1.1,1.1,1.1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/augment/ascension/bench/particles/ps_bench_ascension_baseground | 21fb952f-df52-2c63-5f44-6be6b4a3b712","FollowScale":true,"Basis":1,"SimulationSpace":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_aura",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1.1,1.1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/augment/ascension/bench/particles/ps_bench_ascension_aura | 21fb952f-bfea-b2fb-9f20-4d2db175fd2e","FollowScale":true,"Basis":1,"SimulationSpace":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

@@ -1,0 +1,25 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"lifetime":0.6,
+		"mass":1,
+		"spawnPointOffset":{},
+		"followEmitter":true,
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"c":1}]}
+		]
+	},
+	"render":{
+		"globalScale":0.1,
+		"scale":1.7,
+		"color":[1,1,1],
+		"alpha":[0.078125,1,0,1,0,1],
+		"gradient":[{"a":1},{"offset":1,"r":1,"g":1,"b":1,"a":1}],
+		"angle":-90,
+		"orientToDirection":true,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/vfx_autochess/vmc_ra_t3_king_levelup_01_pjt_backglow | 49e9c85e-637d-4b76-81ca-992d7339235a"]
+}

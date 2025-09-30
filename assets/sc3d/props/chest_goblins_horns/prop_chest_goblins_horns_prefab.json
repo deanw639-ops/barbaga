@@ -1,0 +1,39 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5001,
+						"ShadowVisible":true,
+						"Model":"sc3d/props/chest_goblins_horns/model/prop_chest_goblins_horns | ec79f249-2884-5ad7-e877-f8f35741aac3",
+						"Geometries":[{"Name":"Chest_bot_triang_low","MaterialOverride":"sc3d/props/chest_goblins_horns/materials/mat_goblin_chests | c0cd0c6d-4614-473b-86fd-4c142cdfa165"},{"Name":"Chest_top_triang_low","MaterialOverride":"sc3d/props/chest_goblins_horns/materials/mat_goblin_chests | c0cd0c6d-4614-473b-86fd-4c142cdfa165","GeomIndex":2}]
+					}
+				]
+			},
+			{
+				"name":"light",
+				"pos":[0,0,0],
+				"rot":[-48.721107,179.75258,-3.508559],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":2,
+						"Color":{"r":255,"g":255,"b":255,"a":255},
+						"Ambient":{"r":25,"g":25,"b":25,"a":25}
+					}
+				]
+			}
+		]
+	}
+}

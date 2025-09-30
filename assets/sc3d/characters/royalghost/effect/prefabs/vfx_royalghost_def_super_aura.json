@@ -1,0 +1,75 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"f_ring.01.L",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"children":[
+					{
+						"name":"vfx_aura_hand_01",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"Particle":"sc3d/characters/royalghost/effect/particles/ps_royalghost_def_super_aura_hand_01 | 21fb952f-28be-24a0-c8a4-09461047efd7","Layer":1,"Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_aura_hand_normal_01",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/royalghost/effect/particles/ps_royalghost_def_super_aura_hand_smoke_02 | 21fb952f-9dc0-f33b-1dd8-b5f7575855e4","Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_aura_hand_02",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/royalghost/effect/particles/ps_royalghost_def_super_aura_hand_smoke_01 | 21fb952f-10d9-70ea-f0e0-3179c92b8826","Layer":1,"Offset":[0,0,0]}]
+					}
+				],
+				"components":[{"objectType":5012,"BoneName":"f_ring.01.L"}]
+			},
+			{
+				"name":"f_ring.01.R",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"children":[
+					{
+						"name":"vfx_aura_hand_03",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"Particle":"sc3d/characters/royalghost/effect/particles/ps_royalghost_def_super_aura_hand_01 | 21fb952f-28be-24a0-c8a4-09461047efd7","Layer":1,"Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_aura_hand_normal_02",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/royalghost/effect/particles/ps_royalghost_def_super_aura_hand_smoke_02 | 21fb952f-9dc0-f33b-1dd8-b5f7575855e4","Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_aura_hand_04",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/royalghost/effect/particles/ps_royalghost_def_super_aura_hand_smoke_01 | 21fb952f-10d9-70ea-f0e0-3179c92b8826","Layer":1,"Offset":[0,0,0]}]
+					}
+				],
+				"components":[{"objectType":5012,"BoneName":"f_ring.01.R"}]
+			}
+		],
+		"components":[
+			{"objectType":5005,"Loop":true},
+			{"objectType":5013,"DelayEntries":[{"NodePath":"f_ring.01.L/vfx_aura_hand_02","DelayTime":0.9},{"NodePath":"f_ring.01.R/vfx_aura_hand_04","DelayTime":0.9}]}
+		]
+	}
+}

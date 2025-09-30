@@ -1,0 +1,19 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_hit_01",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/dartgoblin/effect/particles/ps_dartgoblin_def_atk_hit | 21fb952f-793e-a1f2-9982-87385413af7d","FollowAngle":true,"Layer":1}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

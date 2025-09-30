@@ -1,0 +1,22 @@
+{
+	"r":{
+		"name":"back_buff_2_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[551,151],"m_nextNodeID":1001}},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1001,
+					"pos":[760,150],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":6,"node_action_obj":{"m_track":1,"Expression":{"m_raw":"40"},"Result":{"VariableName":"dmg_mod"}}},
+						{"node_action_type":3,"node_action_obj":{"m_track":2,"ModifyAttrName":"abi_attack_damage","ResetOnReset":true,"modifyvalue":{"VariableName":"dmg_mod"},"modifierId":{},"ModifyValueType":"BonusPercent"}},
+						{"node_action_type":3,"node_action_obj":{"m_track":3,"ModifyAttrName":"abi_born_damage","ResetOnReset":true,"modifyvalue":{"VariableName":"dmg_mod"},"modifierId":{},"ModifyValueType":"BonusPercent"}},
+						{"node_action_type":3,"node_action_obj":{"m_track":4,"ModifyAttrName":"abi_death_damage","ResetOnReset":true,"modifyvalue":{"VariableName":"dmg_mod"},"modifierId":{},"ModifyValueType":"BonusPercent"}}
+					]
+				}
+			}
+		]
+	}
+}

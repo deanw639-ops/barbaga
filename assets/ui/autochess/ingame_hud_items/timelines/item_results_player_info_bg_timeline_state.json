@@ -1,0 +1,33 @@
+{
+	"anims":{
+		"nodes":["bg_list","bg_list_self"],
+		"data":[
+			{
+				"anims":[
+					{
+						"prop":"hidden",
+						"value":{
+							"_v":{
+								"timelineValue":{"keys":[{"e":0.5},{"s":0.5,"e":0.5,"c":1}]}
+							}
+						}
+					}
+				]
+			},
+			{
+				"anims":[
+					{
+						"prop":"hidden",
+						"value":{
+							"_v":{
+								"timelineValue":{"keys":[{"e":0.5,"c":1},{"s":0.5,"e":0.5}]}
+							}
+						}
+					}
+				]
+			}
+		]
+	},
+	"labels":[[0,"others"],[0.5,"self"]],
+	"total_time":0.5
+}

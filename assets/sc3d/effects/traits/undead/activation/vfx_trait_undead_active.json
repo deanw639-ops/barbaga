@@ -1,0 +1,47 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_glow_normal",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/undead/particles/ps_trait_undead_active_glow_normal | 21fb952f-ae26-a2f0-8ec9-259db4bca2d2","Basis":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_ground",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/effects/traits/undead/particles/ps_trait_undead_active_ground | 21fb952f-eaa0-f1c5-aa3f-706e0e5447de","Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_aura",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/undead/particles/ps_trait_undead_active_aura | 21fb952f-1707-6687-d754-2752363564c1","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_flare",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/traits/undead/particles/ps_trait_undead_active_flare | 21fb952f-8c74-e736-0c0e-0430b2b596c3","Layer":1,"Basis":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_particle",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/effects/traits/undead/particles/ps_trait_undead_active_particle | 21fb952f-4575-f506-2542-22a2576e3abf","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

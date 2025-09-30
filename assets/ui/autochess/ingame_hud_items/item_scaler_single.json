@@ -1,0 +1,25 @@
+{
+	"root":{
+		"uuid":"38ce1be2-cba0-c49e-d5db-1122f01295a9",
+		"comps":[{"_t":"Canvas","size":{"x":4,"y":24},"pivot":{},"aspect_ratio_limit":{},"padding_horizontal":{},"padding_vertical":{}}],
+		"children":[
+			{
+				"name":"bg",
+				"uuid":"36068efc-f8c0-1f0a-813f-e041a2ed2936",
+				"comps":[
+					{"_t":"MovieClip","resource_mc":"sc/ui_common/bg_common | 49e9c85e-9fe7-41bf-8fd1-4ad9f26b9a75","control_color_transform":true,"color_transform":{"multiply":{"a":60}}},
+					{
+						"_t":"Constraint",
+						"rules":[
+							{"_t":"EdgeAlignment"},
+							{"_t":"EdgeAlignment","edge":1,"anchor":1,"pivot":1},
+							{"_t":"EdgeAlignment","edge":2},
+							{"_t":"EdgeAlignment","edge":3,"anchor":1,"pivot":1}
+						]
+					}
+				]
+			}
+		]
+	},
+	"version":2
+}

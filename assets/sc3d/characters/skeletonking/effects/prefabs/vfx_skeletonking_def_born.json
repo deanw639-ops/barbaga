@@ -1,0 +1,82 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_born_aura_03",
+				"pos":[0,0,0.01],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/skeletonking/effects/particles/ps_skeletonking_def_super_aura_03 | 21fb952f-4bb3-69ca-eb12-338b70059fe6","Basis":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_born_aura_00",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/skeletonking/effects/particles/ps_skeletonking_def_super_aura_01_02 | 21fb952f-5ce9-f9e6-7cd6-3d5c934db90c","Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_born_aura_01",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/skeletonking/effects/particles/ps_skeletonking_def_super_aura_01 | 21fb952f-691f-7767-298e-f4f104eceeb1","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_born_ghost_01",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/skeletonking/effects/particles/ps_skeletonking_def_super_ghost_01 | 21fb952f-920d-f512-d2cb-b70f4c27736e","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_born_aura_02",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/skeletonking/effects/particles/ps_skeletonking_def_super_aura_02 | 21fb952f-183c-fdbf-d849-86d6ba53c21d","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_born_particle_02",
+				"pos":[0,0,0.3],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/skeletonking/effects/particles/ps_skeletonking_def_super_particle_02 | 21fb952f-b079-7549-d0a5-d688842877d3","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_born_aura_02_add",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/skeletonking/effects/particles/ps_skeletonking_def_super_aura_02_add | 21fb952f-44d5-6326-2463-2d5ce41e5a55","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_born_flash_01",
+				"pos":[0,0,0.8],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/skeletonking/effects/particles/ps_skeletonking_def_super_flash_01 | 21fb952f-407c-7a61-60de-84d6435284ec","Layer":1,"BlendMode":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_born_particle_01",
+				"pos":[0,0,0.8],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/skeletonking/effects/particles/ps_skeletonking_def_super_particle_01 | 21fb952f-d687-ab7c-96f9-256fe003e84d","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_born_flash_02",
+				"pos":[0,0,0.8],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/skeletonking/effects/particles/ps_skeletonking_def_super_flash_02 | 21fb952f-b3c6-3f66-9385-600bb35475ce","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

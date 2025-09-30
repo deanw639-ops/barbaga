@@ -1,0 +1,3 @@
+{
+	"components":[{"_c":"Transform"},{"_c":"AOE","AoeFlowRef":"logic/autochess/character/bomber/aoe/bomber_aoe_dmg_flow | d88fcdc1-de3f-39e2-1eb0-164c27aa3eb5","Range":"logic/autochess/ranges/circle_1 | 39ddd5c6-e3e0-280c-6377-bf17b8189bb6","TargetFilter":"logic/autochess/filter/enemy_with_invisible | 3508bc9a-9e58-a5f6-5e4b-8e7dcaf3da2c","DestroyDelay":1500},{"_c":"Display","Prefab":"sc3d/characters/bomber/effect/prefab/vfx_bomber_def_atk_hit | 28de9f14-ec70-f778-accb-842a8694a3f5"}]
+}

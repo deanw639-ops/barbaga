@@ -1,0 +1,41 @@
+{
+	"r":{
+		"name":"bomber_super_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[210,420],"m_nextNodeID":1001}},
+			{
+				"obj":{
+					"name":"windup",
+					"id":1001,
+					"pos":[460,420],
+					"m_duration":600,
+					"m_nextNodeID":1002,
+					"node_actions":[{"node_action_type":2,"node_action_obj":{"m_duration":600,"m_track":1,"AnimName":"SkillWaveup"}},{"node_action_type":39,"node_action_obj":{"m_track":2,"ability_phase":"PHASE_WINDUP"}}]
+				}
+			},
+			{
+				"obj":{
+					"name":"loop",
+					"id":1002,
+					"pos":[660,420],
+					"m_nextNodeID":1003,
+					"node_actions":[{"node_action_type":39,"node_action_obj":{"m_track":2,"ability_phase":"PHASE_LOOP"}}]
+				}
+			},
+			{
+				"obj":{
+					"name":"winddown",
+					"id":1003,
+					"pos":[880,420],
+					"m_duration":500,
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":2,"node_action_obj":{"m_duration":500,"m_track":1,"AnimName":"SkillWavedown"}},
+						{"node_action_type":8,"node_action_obj":{"m_duration":500,"m_track":2,"ProjectileAsset":"logic/autochess/character/wizard/projectile/wizard_attack_projectile | 4d60853b-5ce8-62d9-1c29-810acb6b0bc2","CustomProjectileCount":{"Value":1}}},
+						{"node_action_type":39,"node_action_obj":{"m_track":3,"ability_phase":"PHASE_WINDDOWN"}}
+					]
+				}
+			}
+		]
+	}
+}

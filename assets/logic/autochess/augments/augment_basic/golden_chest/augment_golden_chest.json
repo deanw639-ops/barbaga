@@ -1,0 +1,7 @@
+{
+	"NameTID":"TID_AUGMENT_GOLDEN_CHEST_TITLE",
+	"DescTID":"TID_AUGMENT_GOLDEN_CHEST_DES",
+	"Icon":"sc/ui_autochess_icons/augment_icon_elixir_collector | 49e9c85e-e172-4bc5-9b84-747f1b052588",
+	"Weight":20,
+	"Rules":[{"AttributeName":"StartPiggyChest","AttributeValueType":4,"AttributeValue":{"Value":true}},{"AttributeName":"PiggyChestDraftUnitAsset","AttributeValueType":3,"AttributeValue":{"Value":"logic/autochess/draft_units/chess_piggy_chest | 0d6456f0-6ac3-a204-ea0e-09e86f6da2c5"}}]
+}

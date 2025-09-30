@@ -1,0 +1,15 @@
+{
+	"description":"TID_SKILL_SET_1_ARCHER_DES",
+	"InheritedTarget":true,
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/archer/ability/archer_attack_flow | d88fcdc1-19bf-aa15-593d-6f2d9c755d54",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"AttributeOverrides":[
+		{"Name":"damage","Value":[70],"LevelUpFactor":160},
+		{"Name":"speed","Value":[100]},
+		{"Name":"range","Value":[4]},
+		{"Name":"criticalrate","Value":[15]},
+		{"Name":"criticalvalue","Value":[50]}
+	],
+	"HitEffect":"sc3d/characters/archer/effect/prefabs/vfx_archer_def_atk_hit | 28de9f14-5663-ac38-b69a-2c1c8822923a"
+}

@@ -1,0 +1,36 @@
+{
+	"anims":{
+		"nodes":[""],
+		"data":[
+			{
+				"anims":[
+					{
+						"prop":"scale_x",
+						"value":{
+							"_v":{
+								"timelineValue":{"keys":[{"t":1,"e":0.5,"lf":1,"lt":0.3},{"s":0.5,"e":0.5,"c":0.3}]}
+							}
+						}
+					},
+					{
+						"prop":"scale_y",
+						"value":{
+							"_v":{
+								"timelineValue":{"keys":[{"t":1,"e":0.5,"lf":1,"lt":0.3},{"s":0.5,"e":0.5,"c":0.3}]}
+							}
+						}
+					},
+					{
+						"prop":"alpha",
+						"value":{
+							"_v":{
+								"timelineValue":{"keys":[{"t":1,"e":0.5,"lf":1},{"s":0.5,"e":0.5}]}
+							}
+						}
+					}
+				]
+			}
+		]
+	},
+	"total_time":0.5
+}

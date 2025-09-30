@@ -1,0 +1,47 @@
+{
+	"r":{
+		"name":"trait_assassin_effect_1",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[60,210],"m_nextNodeID":-1}},
+			{
+				"type":1,
+				"obj":{
+					"name":"Condition",
+					"id":1001,
+					"pos":[260,410],
+					"m_trueNodeID":1002,
+					"m_falseNodeID":-1,
+					"conditions":[
+						{"type":4,"obj":{"TraitReq":"logic/autochess/traits/assassin/trait_assassin | cac04ecf-b6a1-28ce-5644-4b1f682cd82c","CustomTargetVar":{}}}
+					]
+				}
+			},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1002,
+					"pos":[430,410],
+					"m_duration":800,
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{
+							"node_action_type":3,
+							"node_action_obj":{"m_duration":800,"m_track":1,"ModifyAttrName":"abi_attack_criticalrate","ResetOnReset":true,"modifyvalue":{"Value":35},"modifierId":{},"ModifyValueType":"RawValue"}
+						},
+						{
+							"node_action_type":3,
+							"node_action_obj":{"m_duration":800,"m_track":2,"ModifyAttrName":"abi_attack_criticalvalue","ResetOnReset":true,"modifyvalue":{"Value":35},"modifierId":{},"ModifyValueType":"RawValue"}
+						},
+						{
+							"node_action_type":18,
+							"node_action_obj":{"m_duration":800,"m_track":3,"PositionType":5,"JumpToEmptyCell":true,"JumpDuration":800,"JumpHeight":2000,"JumpCount":1}
+						},
+						{"node_action_type":11,"node_action_obj":{"m_duration":800,"m_track":4,"ResetOnExit":true,"FlagType":18}},
+						{"node_action_type":11,"node_action_obj":{"m_duration":800,"m_track":5,"ResetOnExit":true,"FlagType":2}}
+					]
+				}
+			},
+			{"type":4,"obj":{"name":"OnBattleStart","id":4000,"pos":[60,410],"m_nextNodeID":1001}}
+		]
+	}
+}

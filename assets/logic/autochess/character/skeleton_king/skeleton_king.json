@@ -1,0 +1,18 @@
+{
+	"components":[
+		{"_c":"Ability","AbilityBaseRef":"logic/autochess/character/skeleton_king/ability/skeleton_king_attack | 9c17865c-49b0-f9b6-0929-a825c7613bbb","AbilityBornRef":"logic/autochess/character/skeleton_king/ability/skeleton_king_born | 9c17865c-f5ef-bdab-b592-7b83f2629da2","AttackEffect":" | 5819723e-9940-0844-d9e1-7d7aa0f728e9"},
+		{"_c":"AutoChessMovement"},
+		{"_c":"Behavior","FSMData":"logic/autochess/fsm/shared/normal_character | d81930b5-4f30-e469-af4a-636df46a895f"},
+		{"_c":"Hitpoint"},
+		{"_c":"Transform"},
+		{"_c":"AutoChessUnit","Tid":"TID_AUTOCHESS_SET_1_SKELETON_KING","Icon":"sc/ui_autochess_icons/ac_skeleton_king | 49e9c85e-c32a-4104-9aa7-62f35e3e65cc","Traits":["logic/autochess/traits/undead/trait_undead | cac04ecf-d941-6f0a-790a-2207615ef3ff","logic/autochess/traits/juggernaut/trait_juggernaut | cac04ecf-c413-3f8c-44de-c700f205f44c"]},
+		{"_c":"Buff"},
+		{
+			"_c":"Attribute",
+			"AttributeSheet":"logic/autochess/battle_rule/autochess_unit_attributes | ca8ffa0e-668e-7a3b-2682-12f8d3ddf546",
+			"AttributeOverrides":[{"Name":"movespeed","Value":[2000]},{"Name":"curhp","Value":[1167]},{"Name":"maxhp","Value":[1167],"LevelUpFactor":200}]
+		},
+		{"_c":"CircleCollision","Radius":500},
+		{"_c":"Display","Prefab":"sc3d/characters/skeletonking/chr_prefab_skeletonking | 28de9f14-6458-211c-64a2-eb0a50dc94b9"}
+	]
+}

@@ -1,0 +1,18 @@
+{
+	"components":[
+		{"_c":"Ability","AbilityBaseRef":"logic/autochess/character/executioner/ability/executioner_attack | 9c17865c-cbda-2601-cb46-b9b61b633f0d","AttackEffect":" | 5819723e-9940-0844-d9e1-7d7aa0f728e9"},
+		{"_c":"AutoChessMovement"},
+		{"_c":"Behavior","FSMData":"logic/autochess/fsm/shared/normal_character | d81930b5-4f30-e469-af4a-636df46a895f"},
+		{"_c":"Hitpoint"},
+		{"_c":"Transform"},
+		{"_c":"AutoChessUnit","Tid":"TID_AUTOCHESS_SET_1_EXECUTIONER","Icon":"sc/ui_autochess_icons/ac_executioner | 49e9c85e-b57e-4edb-9189-f6aacade17d3","Traits":["logic/autochess/traits/ace/trait_ace | cac04ecf-9a75-baac-1ae5-06ca2e07fa55","logic/autochess/traits/thrower/trait_thrower | cac04ecf-4b2f-af4c-2bf6-fe654d46ba73"]},
+		{"_c":"Buff"},
+		{
+			"_c":"Attribute",
+			"AttributeSheet":"logic/autochess/battle_rule/autochess_unit_attributes | ca8ffa0e-668e-7a3b-2682-12f8d3ddf546",
+			"AttributeOverrides":[{"Name":"movespeed","Value":[3000]},{"Name":"curhp","Value":[636]},{"Name":"maxhp","Value":[636],"LevelUpFactor":180}]
+		},
+		{"_c":"CircleCollision","Radius":500},
+		{"_c":"Display","Prefab":"sc3d/characters/executioner/chr_prefab_executioner | 28de9f14-b9ac-313a-398a-4e6a32fef646"}
+	]
+}

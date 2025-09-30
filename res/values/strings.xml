@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Null’s Royale</string>
+    <string name="crash_close">Close and send</string>
+    <string name="crash_hint">Example: it crashes when I open the clan war menu…</string>
+    <string name="crash_message">It looks like %1$s has crashed during the last run. If you want, you can tell us more details about this situation so we can take a look at the problem:</string>
+    <string name="crash_title">Crash report</string>
+    <string name="error_basic">%1$s failed to start due to unexpected error (%2$s). Try again later.</string>
+    <string name="error_close">Close and exit</string>
+    <string name="error_detail_generic">unknown error (%1$d)</string>
+    <string name="error_device">Sorry, but it seems you are using potentially unsupported device or emulator. %1$s may not work properly. Continue?</string>
+    <string name="error_emulator">"%1$s can't be run: current binary translator is not supported. If you use emulator, follow instructions by link: https://dnull.xyz/emulator/en.html"</string>
+    <string name="error_force_run">Run anyway</string>
+    <string name="error_loading_failed_end">"Check your internet connection and try again.
+If internet connection is present, but you still get this error, you can visit https://error.nulls.gg for more info."</string>
+    <string name="error_loading_failed_start">Failed to load data from the server. The following error(s) happened:</string>
+    <string name="error_maintenance">Maintenance. Please, try again in 15 minutes.</string>
+    <string name="error_title">Error</string>
+    <string name="intro"><b>Private server created by <a href="#">"Null's Team"</a></b></string>
+    <string name="manage_space_cache">Some game files optimized for faster loading and smooth user experience.</string>
+    <string name="manage_space_cache_button">Delete game cache</string>
+    <string name="manage_space_cache_title">Game cache</string>
+    <string name="manage_space_everything">Full app data deletion (including data required to log in your account).</string>
+    <string name="manage_space_everything_button">Delete all data</string>
+    <string name="manage_space_everything_title">All data</string>
+    <string name="manage_space_mods">User modifications are installed by the user and work like additional game assets patches.</string>
+    <string name="manage_space_mods_button">Delete user modifications</string>
+    <string name="manage_space_mods_button_manage">Manage modifications…</string>
+    <string name="manage_space_mods_title">User modifications</string>
+    <string name="manage_space_patch">Patches of game assets necessary for the game to work correctly. They will be downloaded again upon deletion at the first launch.</string>
+    <string name="manage_space_patch_button">Delete game resource patch</string>
+    <string name="manage_space_patch_title">Game assets patch</string>
+    <string name="manage_space_wildcat">The scripts responsible for the correct operation of the client when connecting to our server. They will be downloaded again upon deletion at the first launch.</string>
+    <string name="manage_space_wildcat_button">Delete Wildcat data</string>
+    <string name="manage_space_wildcat_title">Wildcat data</string>
+    <string name="mods_activity_class" />
+    <string name="ntc_friend_not_available">Friend requests are not available at the moment.</string>
+    <string name="ntc_profile_failure">Player profile is not available. Please try again later.</string>
+    <string name="ntc_public_profile_cancel">Cancel</string>
+    <string name="ntc_public_profile_continue">Open</string>
+    <string name="ntc_public_profile_message">Player %s has added a link to a profile in an external app. Would you like to open it?</string>
+    <string name="ntc_public_profile_not_set">This player does not have linked profile.</string>
+    <string name="ntc_qr_scan_close">Understandable</string>
+    <string name="ntc_qr_scan_message">Unfortunately, QR-code scanner is not available for now. You can use system camera app or special third-party apps to scan QR-codes!</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+</resources>

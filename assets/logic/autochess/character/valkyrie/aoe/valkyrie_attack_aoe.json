@@ -1,0 +1,1 @@
+{"components":[{"_c":"AOE","AoeFlowRef":"logic/autochess/character/valkyrie/aoe/valkyrie_attack_aoe_flow | d88fcdc1-3141-a122-51e8-cbf136714ce4","Range":"logic/autochess/ranges/circle_1 | 39ddd5c6-e3e0-280c-6377-bf17b8189bb6","RefreshTargetInterval":200,"TargetFilter":"logic/autochess/filter/enemy_with_invisible | 3508bc9a-9e58-a5f6-5e4b-8e7dcaf3da2c"},{"_c":"Display"}]}

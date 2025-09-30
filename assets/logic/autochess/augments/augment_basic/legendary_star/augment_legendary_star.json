@@ -1,0 +1,7 @@
+{
+	"NameTID":"TID_AUGMENT_LEGENDARY_STAR_TITLE",
+	"DescTID":"TID_AUGMENT_LEGENDARY_STAR_DES",
+	"Icon":"sc/ui_autochess_icons/augment_icon_legendary_star | 49e9c85e-f7b2-4356-86d0-4e8118f9b594",
+	"Weight":10,
+	"Rules":[{"RuleType":2,"FlowAsset":"logic/autochess/augments/augment_basic/legendary_star/augment_legendary_star_flow | 7c56ba3f-e894-f620-48c4-e384a363ec7f"},{"AttributeName":"StartUnitCount","AttributeValue":{}}]
+}

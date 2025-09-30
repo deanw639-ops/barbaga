@@ -1,0 +1,4 @@
+{
+	"DefaultSkinName":"king_default",
+	"Entries":[{"SkinName":"king_default","Asset":"logic/autochess/rulers/king/skin_king_default | b1b9cb87-a328-68b8-2322-8f86aa52da40"},{"SkinName":"king_purple","Asset":"logic/autochess/rulers/king/skin_king_purple | b1b9cb87-59a4-f5aa-f9af-1a52e6c8f387"},{"SkinName":"king_white","Asset":"logic/autochess/rulers/king/skin_king_white | b1b9cb87-41af-e69c-215b-2a93af772c95"},{"SkinName":"king_ghost","Asset":"logic/autochess/rulers/king/skin_king_ghost | b1b9cb87-aacb-7574-8ad4-927c40bbfca5"}]
+}

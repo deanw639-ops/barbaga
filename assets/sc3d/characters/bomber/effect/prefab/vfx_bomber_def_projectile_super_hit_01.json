@@ -1,0 +1,40 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_soot",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1.1,1.1,1.1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/bomber/effect/particle/ps_bomber_def_atk_hit_soot_01 | 21fb952f-d296-ff81-32f7-f25dad8623ef","FollowScale":true,"Basis":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_smoke",
+				"pos":[0,0,0.2],
+				"rot":[0,0,0],
+				"scl":[1.1,1.1,1.1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/bomber/effect/particle/ps_bomber_def_atk_hit_smoke_02 | 21fb952f-1d38-f62b-5d64-8303f22d740e","FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_impact",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1.1,1.1,1.1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/bomber/effect/particle/ps_bomber_def_atk_hit_impact_02 | 21fb952f-53e4-2a2c-331f-c2c359fa29ed","FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_spark",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1.1,1.1,1.1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/bomber/effect/particle/ps_bomber_def_atk_hit_spark_02 | 21fb952f-1e72-efb0-ded4-34d6aeccadae","FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005},{"objectType":5002,"Sound":"soundbanks/unit_merge_tactics_bomber/unit_merge_tactics_bomber_atk_hit | 0e32651a-3863-2446-58b0-f3ae44334822"}]
+	}
+}

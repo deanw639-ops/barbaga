@@ -1,0 +1,17 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{"maxParticleCount":1,"lifetime":0.5,"mass":1,"spawnPointOffset":{},"followEmitter":true,"components":[{"__class":"SpawnRate","duration":30,"spawnRate":300}]},
+	"render":{
+		"globalScale":0.1,
+		"scale":[0.025,0.21],
+		"color":[1,1,1],
+		"alpha":1,
+		"gradient":[{"a":1},{"offset":1,"r":1,"g":1,"b":1,"a":1}],
+		"angleJitter":360,
+		"loopMovieClip":true,
+		"alphaFadeout":0.2,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/vfx_autochess/vmc_electrogiant_def_super_area_elec | 49e9c85e-86ce-4f39-92b6-56824a0c6cdd"]
+}

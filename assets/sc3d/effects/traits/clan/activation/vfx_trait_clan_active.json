@@ -1,0 +1,26 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_backglow",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/clan/particles/ps_trait_clan_active_backglow | 21fb952f-a2af-7bf8-c25e-99e07e737bea","Offset":[0,0,1.6]}]
+			},
+			{
+				"name":"vfx_impact",
+				"pos":[0,0,-0.4],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/clan/particles/ps_trait_clan_active_flash | 21fb952f-f5a6-f005-b51d-a04a08952ae6","Layer":1,"Offset":[0,0,-0.2]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

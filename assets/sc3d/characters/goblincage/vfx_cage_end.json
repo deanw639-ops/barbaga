@@ -1,0 +1,33 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/characters/goblincage/model/pjt_cage_rig | ec79f249-e53c-7829-e51b-d39941e011e0"},{"objectType":5003,"AsmAsset":"sc3d/characters/goblincage/animation/asm_cage_end | defe63bc-5006-f6a4-108e-d97746ed0821"},{"objectType":5015,"Lifetime":1}]
+			},
+			{
+				"name":"Node",
+				"pos":[0,0,0],
+				"rot":[-72.8,0,0],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":2,
+						"Color":{"r":255,"g":255,"b":255,"a":255},
+						"Ambient":{"r":25,"g":25,"b":25,"a":25}
+					}
+				]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

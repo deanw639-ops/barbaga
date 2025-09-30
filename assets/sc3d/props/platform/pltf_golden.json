@@ -1,0 +1,34 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"pltf_wooden",
+				"pos":[0,0,0.06],
+				"rot":[0,0,0],
+				"scl":[1.5,1.5,1.5],
+				"components":[
+					{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/props/platform/model/pltf_golden | ec79f249-f91c-310f-b921-206314c9a305","Geometries":[{"Name":"Gold_02_low.001","MaterialOverride":"sc3d/props/platform/gold/materials/mat_pltf_gold | c0cd0c6d-3799-acd5-d77f-230ffceb8e7f"}]}
+				]
+			},
+			{
+				"name":"Node",
+				"pos":[0,0,0],
+				"rot":[-72.4,0,173],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":2,
+						"Color":{"r":255,"g":255,"b":255,"a":255},
+						"Ambient":{"r":25,"g":25,"b":25,"a":25}
+					}
+				]
+			}
+		]
+	}
+}

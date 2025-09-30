@@ -1,0 +1,30 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":4,
+		"lifetime":0.15,
+		"lifetimeJitter":0.03,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{
+				"__class":"SpawnBurst",
+				"bursts":[{"c":1},{"t":0.33,"c":1},{"t":0.7,"c":1},{"t":1,"c":1}]
+			},
+			{"__class":"SpawnLocation","spawnShape":1,"spawnMinSize":0.01,"spawnMaxSize":0.03}
+		]
+	},
+	"render":{
+		"globalScale":0.1,
+		"scale":0.22,
+		"scaleJitter":0.01,
+		"color":[1,0.95,0.45],
+		"alpha":1,
+		"gradient":[{"a":1},{"offset":1,"r":1,"g":1,"b":1,"a":1}],
+		"angle":-10,
+		"angleJitter":13,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/vfx_autochess/vmc_rs_t4_king_def_2_clap_01 | 49e9c85e-addc-4f08-ba8f-6fae7cfb573b","sc/vfx_autochess/vmc_rs_t4_king_def_2_clap_02 | 49e9c85e-b557-4682-af96-f19fd7215d39"]
+}

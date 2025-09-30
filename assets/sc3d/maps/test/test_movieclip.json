@@ -1,0 +1,25 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"Node",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5008,"MovieClip":"sc/level_barbarian_arena/barbarian_arena_bgr | 49e9c85e-e0b2-4e75-bd71-6d54ae59d83b","GroundBasis":true,"Loop":true,"ShadowScaleX":1,"ShadowScaleY":0.6,"ShadowSkew":0.13}]
+			},
+			{
+				"name":"Node.000",
+				"pos":[0,11.751756,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5008,"MovieClip":"sc/level_goblinTR_mudpit/mudpit_arena_base_2v2 | 49e9c85e-1750-43d0-91fb-c250f9b700a0","GroundBasis":true,"Loop":true,"ShadowScaleX":1,"ShadowScaleY":0.6,"ShadowSkew":0.13}]
+			}
+		]
+	}
+}

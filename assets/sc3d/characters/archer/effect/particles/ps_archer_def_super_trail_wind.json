@@ -1,0 +1,29 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":100,
+		"lifetime":0.3,
+		"lifetimeJitter":0.1,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnRate","duration":2,"spawnRate":30},
+			{"__class":"SpawnCone","direction":[0,-1,0],"velocity":5},
+			{"__class":"Deceleration","deceleration":[0,5,0]}
+		]
+	},
+	"render":{
+		"globalScale":0.1,
+		"scale":[0.06770834,0.41145834,0.08072919,0.9244792,0.075,0.1],
+		"scaleJitter":0.05,
+		"color":[1,1,1],
+		"alpha":1,
+		"gradient":[{"a":1},{"offset":1,"r":1,"g":1,"b":1,"a":1}],
+		"angle":-90,
+		"orientToDirection":true,
+		"alphaFadeout":0.2,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/vfx_autochess/vmc_archer_def_super_trail_wind_01 | 49e9c85e-0b70-47e4-aaa4-74e79d5a85ef","sc/vfx_autochess/vmc_archer_def_super_trail_wind_02 | 49e9c85e-3dfe-41f2-b707-9852af4225a1"]
+}

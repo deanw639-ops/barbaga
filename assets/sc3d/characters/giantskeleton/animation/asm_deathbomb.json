@@ -1,0 +1,8 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Spawn","Animation":"sc3d/characters/giantskeleton/animation/fx_deathbomb | ec79f249-e189-f9e7-a1c0-80a56b45cb63","StartFrame":0,"EndFrame":45},
+		{"Type":"AnimClip","Name":"Loop","Loop":true,"Animation":"sc3d/characters/giantskeleton/animation/fx_deathbomb | ec79f249-e189-f9e7-a1c0-80a56b45cb63","StartFrame":45,"EndFrame":45},
+		{"Type":"Sequence","Name":"Drop","Loop":true,"SubStates":["Spawn","Loop"]}
+	],
+	"DefaultState":"Spawn"
+}

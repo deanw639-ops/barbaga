@@ -1,0 +1,15 @@
+{
+	"description":"TID_SUPER_SET_1_ELECTRO_WIZARD_DES",
+	"GrowthTitles":["TID_AUTOCHESS_SUPER_ATTR_ABILITYDMG_TITLE","TID_AUTOCHESS_SUPER_ATTR_STUN_TITLE","TID_AUTOCHESS_SUPER_ATTR_TARGET_TITLE"],
+	"GrowthAttrNames":["damage","stunduration","Target"],
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/electro_wizard/ability/electro_wizard_super_flow | d88fcdc1-38f6-3d1f-5867-1e8fe4e16114",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"Attributes":[{"Name":"stunduration","Value":[1000,1000,2000,20000],"Unit":1}],
+	"AttributeOverrides":[
+		{"Name":"damage","Value":[300,400,700,2000]},
+		{"Name":"range","Value":[10]},
+		{"Name":"energycost","Value":[70]},
+		{"Name":"targetcount","Value":[4,4,4,10]}
+	]
+}

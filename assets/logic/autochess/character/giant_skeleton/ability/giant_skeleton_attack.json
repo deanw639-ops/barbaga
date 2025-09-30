@@ -1,0 +1,18 @@
+{
+	"description":"TID_SKILL_SET_1_GIANT_SKELETON_DES",
+	"GrowthTitles":["TID_AUTOCHESS_SKILL_ATTR_BOMBDMG_TITLE","TID_AUTOCHESS_SKILL_ATTR_AREA_TITLE"],
+	"GrowthAttrNames":["bombdmg","area"],
+	"InheritedTarget":true,
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/giant_skeleton/ability/giant_skeleton_attack_flow | d88fcdc1-6307-e6ab-8382-334cf93f2aa6",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"Attributes":[{"Name":"bombdmg","Value":[200,400,800,1600]},{"Name":"area","Value":[2,3,4,5]}],
+	"AttributeOverrides":[
+		{"Name":"damage","Value":[45],"LevelUpFactor":140},
+		{"Name":"speed","Value":[60]},
+		{"Name":"criticalrate","Value":[15]},
+		{"Name":"criticalvalue","Value":[50]}
+	],
+	"AttackEffect":"sc3d/characters/giantskeleton/effect/prefabs/vfx_giantskeleton_def_atk | 28de9f14-99ed-668a-d9c3-add0eebba90e",
+	"HitEffect":"sc3d/characters/giantskeleton/effect/prefabs/vfx_giantskeleton_def_atk_hit | 28de9f14-387d-36b0-b8e9-2f29eddfb7af"
+}

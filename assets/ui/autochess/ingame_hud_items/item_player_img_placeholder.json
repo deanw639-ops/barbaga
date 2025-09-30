@@ -1,0 +1,49 @@
+{
+	"root":{
+		"uuid":"234bd79c-5389-15dc-703a-ca3224b34c50",
+		"comps":[
+			{"_t":"Canvas","size":{"x":74,"y":100},"pivot":{},"aspect_ratio_limit":{},"padding_horizontal":{},"padding_vertical":{}},
+			{"_t":"TimelineManager","timelines":[{"name":"img_in","asset":"ui/autochess/ingame_hud_items/timelines/item_player_img_placeholder_timeline_img_in | ea16ff43-76d9-b067-76a9-aa593b988018"},{"name":"img_out","asset":"ui/autochess/ingame_hud_items/timelines/item_player_img_placeholder_timeline_img_out | ea16ff43-47e1-ff58-a730-e1d302ccecd8"},{"name":"img_scale","asset":"ui/autochess/ingame_hud_items/timelines/item_player_img_placeholder_timeline_img_scale | ea16ff43-4fbf-b381-6f6b-29e81468395b"}]}
+		],
+		"children":[
+			{
+				"name":"img_placeholder",
+				"uuid":"b2afbbb0-f5cc-942b-ae5f-192dadd2e4b4",
+				"comps":[
+					{
+						"_t":"Canvas",
+						"size":{"x":1,"y":1},
+						"pivot":{"x":0.5,"y":1},
+						"aspect_ratio_limit":{},
+						"padding_horizontal":{},
+						"padding_vertical":{},
+						"control_transform":true
+					},
+					{
+						"_t":"Constraint",
+						"rules":[
+							{"_t":"EdgeAlignment"},
+							{"_t":"EdgeAlignment","edge":1,"anchor":1,"pivot":1},
+							{"_t":"EdgeAlignment","edge":2,"offset":-60},
+							{"_t":"EdgeAlignment","edge":3,"anchor":1,"pivot":1}
+						]
+					}
+				],
+				"children":[
+					{
+						"name":"img",
+						"uuid":"bca13088-34a0-c459-a120-925858f8d2b0",
+						"comps":[
+							{"_t":"MovieClip","resource_mc":"sc/ui_autochess_ingame/img_king_potrait | 49e9c85e-259a-47e4-b01a-847223ecf4fb","control_transform":true,"transform":{"translate":{},"scale":{"x":0.4,"y":0.4}}},
+							{
+								"_t":"Constraint",
+								"rules":[{"_t":"EdgeAlignment","anchor":0.5,"pivot":0.5},{"_t":"EdgeAlignment","edge":3,"anchor":1,"offset":18,"pivot":1}]
+							}
+						]
+					}
+				]
+			}
+		]
+	},
+	"version":2
+}

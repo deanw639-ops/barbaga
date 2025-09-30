@@ -1,0 +1,18 @@
+{
+	"components":[
+		{"_c":"Ability","AbilityBaseRef":"logic/autochess/character/spear_goblin/ability/spear_goblin_attack | 9c17865c-e93d-ef35-49dd-2424d3df3deb"},
+		{"_c":"AutoChessMovement"},
+		{"_c":"Behavior","FSMData":"logic/autochess/fsm/shared/normal_character | d81930b5-4f30-e469-af4a-636df46a895f"},
+		{"_c":"Hitpoint"},
+		{"_c":"Transform"},
+		{"_c":"AutoChessUnit","Tid":"TID_AUTOCHESS_SET_1_SPEAR_GOBLIN","Icon":"sc/ui_autochess_icons/ac_spear_goblin | 49e9c85e-3d70-43eb-99b7-261dac823baa","Traits":["logic/autochess/traits/goblin/trait_goblin | cac04ecf-c366-3139-a38b-12051df0a53a","logic/autochess/traits/thrower/trait_thrower | cac04ecf-4b2f-af4c-2bf6-fe654d46ba73"]},
+		{"_c":"Buff"},
+		{
+			"_c":"Attribute",
+			"AttributeSheet":"logic/autochess/battle_rule/autochess_unit_attributes | ca8ffa0e-668e-7a3b-2682-12f8d3ddf546",
+			"AttributeOverrides":[{"Name":"movespeed","Value":[3000]},{"Name":"curhp","Value":[300]},{"Name":"maxhp","Value":[300],"LevelUpFactor":200}]
+		},
+		{"_c":"CircleCollision","Radius":500},
+		{"_c":"Display","Prefab":"sc3d/characters/speargoblin/chr_prefab_speargoblin | 28de9f14-08a9-3cdd-a8ab-05f45edd6018"}
+	]
+}

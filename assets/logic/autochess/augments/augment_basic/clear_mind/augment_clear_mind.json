@@ -1,0 +1,1 @@
+{"NameTID":"TID_AUGMENT_CLEAR_MIND_TITLE","DescTID":"TID_AUGMENT_CLEAR_MIND_DES","Icon":"sc/ui_autochess_icons/augment_icon_clear_mind | 49e9c85e-63f7-4120-bbe9-5ab5ebf12839","Weight":40,"Rules":[{"RuleType":2,"FlowAsset":"logic/autochess/augments/augment_basic/clear_mind/augment_clear_mind_flow | 7c56ba3f-8e5a-763b-2e59-55bf0c2c649e"}]}

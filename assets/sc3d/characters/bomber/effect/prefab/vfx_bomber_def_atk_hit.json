@@ -1,0 +1,54 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_baseground",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/bomber/effect/particle/ps_bomber_def_atk_hit_baseground | 21fb952f-6b69-f841-0bd6-abc4103313aa","Basis":1,"SimulationSpace":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_shockwave",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[2.3,2.3,1],
+				"components":[
+					{"objectType":5001,"MatLODCap":-1,"MinDeviceCap":1,"ShadowVisible":true,"Model":"sc3d/effects/mesh/ring/sm_ring_01 | ec79f249-9a94-fb91-3a6e-ab4796607dae","Geometries":[{"Name":"sm_ring_01","MaterialOverride":"sc3d/characters/bomber/effect/material/mat_bomber_def_atk_hit_shockwave | c0cd0c6d-b0ca-6e94-903d-6880cc621ad5"}]}
+				]
+			},
+			{
+				"name":"vfx_spark_01",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/bomber/effect/particle/ps_bomber_def_atk_hit_spark_01 | 21fb952f-9f17-b1cd-bf69-2e8bb9a06c7b","Layer":1,"SimulationSpace":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_impact",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/bomber/effect/particle/ps_bomber_def_atk_hit_impact | 21fb952f-0e16-7199-4eb7-72b7008ae202","Layer":1,"SimulationSpace":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_spark_02",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/bomber/effect/particle/ps_bomber_def_atk_hit_spark_02 | 21fb952f-1e72-efb0-ded4-34d6aeccadae","Layer":1,"SimulationSpace":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[
+			{"objectType":5005},
+			{"objectType":5014,"timelines":[{"name":"vfx_bomber_def_atk_hit_timeline","asset":"sc3d/characters/bomber/effect/prefab/vfx_bomber_def_atk_hit_timeline | 0644802f-4e31-7988-0e4b-d8ef431f1721"}]},
+			{"objectType":5016,"TimelineName":"vfx_bomber_def_atk_hit_timeline"},
+			{"objectType":5002,"Sound":"soundbanks/unit_merge_tactics_bomber/unit_merge_tactics_bomber_atk_hit | 0e32651a-3863-2446-58b0-f3ae44334822"}
+		]
+	}
+}

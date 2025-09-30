@@ -1,0 +1,44 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"CollectionIdle",
+			"Animation":"sc3d/rulers/mergemaiden/default/animation/chr_mergemaiden_collection_idle | ec79f249-424f-f705-e294-19de19f77134",
+			"Events":[{"Event":"Effect","Effect":"sc3d/rulers/mergemaiden/yellow/effect/vfx_rs_t3_mergemaiden_yellow_screen_gem_idle | 28de9f14-77c5-f437-9717-2a94e1935523","HasEndFrame":true,"EndFrame":80,"NotLooped":true}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"CollectionIdleBreak01",
+			"Animation":"sc3d/rulers/mergemaiden/default/animation/chr_mergemaiden_collection_idlebreak01 | ec79f249-4b56-ad6c-abeb-f503bf8e2320",
+			"Events":[{"Event":"Effect","Effect":"sc3d/rulers/mergemaiden/yellow/effect/vfx_rs_t3_mergemaiden_yellow_screen_gem_idle | 28de9f14-77c5-f437-9717-2a94e1935523","HasEndFrame":true,"EndFrame":67,"NotLooped":true}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"CollectionIdleBreak02",
+			"Animation":"sc3d/rulers/mergemaiden/default/animation/chr_mergemaiden_collection_idlebreak02 | ec79f249-3ba6-2794-fb3e-e38698155a08",
+			"Events":[{"Event":"Effect","Effect":"sc3d/rulers/mergemaiden/yellow/effect/vfx_rs_t3_mergemaiden_yellow_screen_gem_idle | 28de9f14-77c5-f437-9717-2a94e1935523","HasEndFrame":true,"EndFrame":124,"NotLooped":true}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"CollectionIdleBreak03",
+			"Animation":"sc3d/rulers/mergemaiden/default/animation/chr_mergemaiden_collection_idlebreak03 | ec79f249-dc81-7da9-1c24-1256571a4fd0",
+			"StartFrame":0,
+			"EndFrame":135,
+			"Events":[
+				{"Event":"Effect","Effect":"sc3d/rulers/mergemaiden/yellow/effect/vfx_rs_t3_mergemaiden_yellow_screen_glow | 28de9f14-67df-b920-4753-81835dec2aa6","NotLooped":true},
+				{"Event":"Effect","Effect":"sc3d/rulers/mergemaiden/yellow/effect/vfx_rs_t3_mergemaiden_yellow_screen_flare_01 | 28de9f14-9710-3d6d-974a-ec2d88c7f2d8","Frame":10,"NotLooped":true},
+				{"Event":"Effect","Effect":"sc3d/rulers/mergemaiden/yellow/effect/vfx_rs_t3_mergemaiden_yellow_screen_flare_02 | 28de9f14-bfcf-224b-9f45-3a8970d74e38","Frame":39,"NotLooped":true},
+				{"Event":"Effect","Effect":"sc3d/rulers/mergemaiden/yellow/effect/vfx_rs_t3_mergemaiden_yellow_screen_flare_03 | 28de9f14-a2d0-a335-c20d-6f759ea72100","Frame":106,"NotLooped":true},
+				{"Event":"Effect","Effect":"sc3d/rulers/mergemaiden/yellow/effect/vfx_rs_t3_mergemaiden_yellow_screen_gem_idle | 28de9f14-77c5-f437-9717-2a94e1935523","HasEndFrame":true,"EndFrame":107,"NotLooped":true}
+			]
+		},
+		{"Type":"AnimClip","Name":"CollectionIntro","Animation":"sc3d/rulers/mergemaiden/default/animation/chr_mergemaiden_collection_intro | ec79f249-2a56-7d07-ca4e-6ea9800ec824"},
+		{
+			"Type":"Random",
+			"Name":"Collection",
+			"SubStates":["CollectionIdle","CollectionIdleBreak01","CollectionIdle","CollectionIdle","CollectionIdleBreak02","CollectionIdle","CollectionIdleBreak03","CollectionIdle","CollectionIdle","CollectionIdle",
+				"CollectionIdle","CollectionIdle","CollectionIdle","CollectionIdle","CollectionIdle","CollectionIdle"]
+		}
+	],
+	"DefaultState":"Collection"
+}

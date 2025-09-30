@@ -1,0 +1,14 @@
+{
+	"Tags":["logic/autochess/ability_tag/invisible | b520a106-942c-31a1-9481-56be5c470706"],
+	"description":"TID_SUPER_SET_1_ROYAL_GHOST_DES",
+	"GrowthTitles":["TID_AUTOCHESS_SUPER_ATTR_ABILITYDMG_TITLE","TID_AUTOCHESS_SUPER_ATTR_AD_TITLE"],
+	"GrowthAttrNames":["damage","bonusdmg"],
+	"InheritedTarget":true,
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/royal_ghost/ability/royal_ghost_super_flow | d88fcdc1-cf74-f8e1-0fe0-6024f977155f",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"Attributes":[{"Name":"bonusdmg","Value":[40,50,80,120]}],
+	"AttributeOverrides":[{"Name":"damage","Value":[400,500,800,1200]},{"Name":"energycost","Value":[40]}],
+	"AttackEffect":"sc3d/characters/royalghost/effect/prefabs/vfx_royalghost_def_super | 28de9f14-0ab7-764e-ea7c-85f31f30cc8c",
+	"HitEffect":"sc3d/characters/royalghost/effect/prefabs/vfx_royalghost_def_super_hit | 28de9f14-61e5-2248-c138-cb22638c4b90"
+}

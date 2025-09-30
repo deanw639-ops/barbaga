@@ -1,0 +1,8 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"BasicIdle","Loop":true,"Animation":"sc3d/effects/model/object/looporb/animation/lootorb_idle | ec79f249-79e3-b632-1997-cfc543a54def"},
+		{"Type":"AnimClip","Name":"Drop","Animation":"sc3d/effects/model/object/looporb/animation/lootorb_drop | ec79f249-ca65-fa8d-6a68-2bc5786836ab","Events":[{"Event":"Audio","Sound":"soundbanks/merge_tactics_ui/ui_merge_tactics_lootorb_drop | 0e32651a-b15f-f2d6-5119-1aeb1f3fbdf0"}]},
+		{"Type":"Sequence","Name":"Idle","SubStates":["Drop","BasicIdle"]}
+	],
+	"DefaultState":"Idle"
+}

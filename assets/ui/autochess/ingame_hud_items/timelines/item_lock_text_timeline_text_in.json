@@ -1,0 +1,30 @@
+{
+	"anims":{
+		"nodes":["text_container"],
+		"data":[
+			{
+				"anims":[
+					{
+						"prop":"Constraint.left.offset",
+						"value":{
+							"_v":{
+								"timelineValue":{
+									"keys":[{"t":2,"e":0.3,"b":[0.5,1,0.89000005,1,-20,0]},{"s":0.3,"e":0.3}]
+								}
+							}
+						}
+					},
+					{
+						"prop":"alpha",
+						"value":{
+							"_v":{
+								"timelineValue":{"keys":[{"t":1,"e":0.3,"lt":1},{"s":0.3,"e":0.3,"c":1}]}
+							}
+						}
+					}
+				]
+			}
+		]
+	},
+	"total_time":0.3
+}

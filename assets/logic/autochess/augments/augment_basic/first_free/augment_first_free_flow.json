@@ -1,0 +1,28 @@
+{
+	"r":{
+		"name":"augment_first_free_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[330,480],"m_nextNodeID":-1}},
+			{"type":9,"obj":{"name":"OnBuyChess","id":1001,"pos":[330,280],"m_nextNodeID":1003,"EventId":700869046}},
+			{
+				"obj":{
+					"name":"ZeroCost",
+					"id":1002,
+					"pos":[690,160],
+					"m_nextNodeID":-1,
+					"node_actions":[{"node_action_type":12,"node_action_obj":{"m_duration":1000,"m_track":1,"ModiferType":1,"ResetOnRoundEnd":true}}]
+				}
+			},
+			{
+				"obj":{
+					"name":"ResetCost",
+					"id":1003,
+					"pos":[660,280],
+					"m_nextNodeID":-1,
+					"node_actions":[{"node_action_type":12,"node_action_obj":{"m_duration":1000,"m_track":1,"ModiferType":1,"Reset":true}}]
+				}
+			},
+			{"type":3,"obj":{"name":"OnRoundStart","id":3000,"pos":[330,170],"m_nextNodeID":1002}}
+		]
+	}
+}

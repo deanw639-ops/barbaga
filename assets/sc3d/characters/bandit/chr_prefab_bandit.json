@@ -1,0 +1,32 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0.0031383187,0,0],
+				"rot":[0,0,0],
+				"scl":[0.9,0.9,0.9],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/characters/bandit/model/chr_bandit_rig_lod1 | ec79f249-9bf7-f823-db21-51989a1b2238"},{"objectType":5003,"AsmAsset":"sc3d/characters/bandit/animation/asm_bandit | defe63bc-4cc7-2639-4c9f-ed026aa2a460"}]
+			},
+			{
+				"name":"Node",
+				"pos":[0,0,0],
+				"rot":[-80.20001,-179.99994,-13.999997],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":6.0241,
+						"Color":{"r":165,"g":165,"b":165,"a":255},
+						"Ambient":{"r":96,"g":96,"b":96,"a":25}
+					}
+				]
+			}
+		]
+	}
+}

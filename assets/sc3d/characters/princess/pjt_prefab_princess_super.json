@@ -1,0 +1,19 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1.4,1.4000001,1.4000001],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/characters/princess/model/pjt_princess_rig | ec79f249-0ea7-6c5e-4e4b-8d9c599453cc"},{"objectType":5003,"AsmAsset":"sc3d/characters/princess/animation/asm_pjt_princess | defe63bc-7ee3-ef92-7eb6-3e69bc9c5872"}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

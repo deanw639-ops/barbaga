@@ -1,0 +1,28 @@
+{
+	"root":{
+		"uuid":"5b8c9887-ac0f-dae2-d155-2a81213bdb84",
+		"comps":[
+			{"_t":"Canvas","code_class":"AutoChessIncomeInfoPopup","size":{"x":280,"y":342},"pivot":{},"aspect_ratio_limit":{},"padding_horizontal":{},"padding_vertical":{}},
+			{"_t":"StackPanel","direction":2,"child_spacing":10,"fill_type":2,"wrap_direction":2},
+			{"_t":"Constraint","rules":[{"_t":"Settings","fit_content_height":true}]}
+		],
+		"children":[
+			{
+				"name":"elixir_detail",
+				"uuid":"682239d4-7766-4c6b-8ec0-a09dbe822608",
+				"base":"ui/autochess/ingame_hud_items/popover_elixir_detail | 1a94981f-f05f-fd8b-90d2-61c87ffcb352",
+				"comps":[{"_t":"Canvas","size":{"x":280,"y":217},"pivot":{},"aspect_ratio_limit":{},"padding_horizontal":{},"padding_vertical":{"x":20,"y":20}}]
+			},
+			{
+				"name":"streak_detail",
+				"uuid":"f63cfb82-e917-d1bd-33fd-70d7989a7e38",
+				"base":"ui/autochess/ingame_hud_items/item_streak_detail | 1a94981f-3a3c-2b24-9aa1-a61d88978f7e",
+				"comps":[
+					{"_t":"Canvas","size":{"x":160,"y":28},"pivot":{},"aspect_ratio_limit":{},"padding_horizontal":{},"padding_vertical":{}},
+					{"_t":"Constraint","rules":[{"_t":"Settings"}]}
+				]
+			}
+		]
+	},
+	"version":2
+}

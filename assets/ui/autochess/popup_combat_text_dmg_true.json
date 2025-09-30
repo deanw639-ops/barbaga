@@ -1,0 +1,43 @@
+{
+	"root":{
+		"uuid":"242b65bb-63dc-c7ff-2916-7cd27d7e24dd",
+		"comps":[
+			{"_t":"Canvas","code_class":"AutoChessGUIHitpoint","size":{"x":1,"y":1},"pivot":{},"aspect_ratio_limit":{},"padding_horizontal":{},"padding_vertical":{}},
+			{"_t":"TimelineManager","timelines":[{"name":"jump_in_and_out","asset":"ui/autochess/timelines/popup_combat_text_healing_timeline_jump_in_and_out | ea16ff43-fc39-230b-9c8c-82077c52c813"}]}
+		],
+		"children":[
+			{
+				"name":"container",
+				"uuid":"d1e30bf9-67a9-4d7e-44a8-d72267b49118",
+				"comps":[
+					{"_t":"Canvas","size":{"x":32,"y":32},"pivot":{},"aspect_ratio_limit":{},"padding_horizontal":{},"padding_vertical":{}},
+					{
+						"_t":"Constraint",
+						"rules":[
+							{"_t":"EdgeAlignment","anchor":0.5,"pivot":0.5},
+							{"_t":"EdgeAlignment","edge":2,"anchor":0.5,"pivot":0.5},
+							{"_t":"Settings","fit_content_width":true,"fit_content_height":true}
+						]
+					}
+				],
+				"children":[
+					{
+						"name":"txt",
+						"uuid":"d7408745-03dd-9c07-8942-d2b8c446ddd5",
+						"comps":[
+							{
+								"_t":"TextField",
+								"size":{},
+								"text":"100",
+								"control_color_transform":true,
+								"properties":{"font":"Supercell-Magic","font_size":24,"text_color":-1,"outline":true,"h_align":2,"v_align":1}
+							},
+							{"_t":"Constraint","rules":[{"_t":"Settings","fit_content_width":true,"fit_content_height":true}]}
+						]
+					}
+				]
+			}
+		]
+	},
+	"version":2
+}

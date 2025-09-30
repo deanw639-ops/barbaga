@@ -1,0 +1,89 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_crack",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/megaknight/effect/particles/ps_mega_knight_def_super_crack | 21fb952f-4a0f-679a-2af3-984c98a26b9f","FollowScale":true,"Basis":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_ringwave",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/megaknight/effect/particles/ps_mega_knight_def_super_ringwave | 21fb952f-2140-f923-61f1-29fe58164d85","FollowScale":true,"Basis":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_fragment",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/megaknight/effect/particles/ps_mega_knight_def_super_fragment | 21fb952f-2e35-bf5c-2ea3-a211515a0cb5","FollowScale":true,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_uppersmoke",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/megaknight/effect/particles/ps_mega_knight_def_super_uppersmoke | 21fb952f-eff0-3052-8f4a-c80d7a513843","FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_smoke_01",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/megaknight/effect/particles/ps_mega_knight_def_super_smoke_01 | 21fb952f-2f09-e595-2fbf-ab654e0b8dcf","FollowScale":true,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_smoke_02",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/megaknight/effect/particles/ps_mega_knight_def_super_smoke_02 | 21fb952f-8a07-3be1-2a15-93a48e28c1e9","FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_smoke_03",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/megaknight/effect/particles/ps_mega_knight_def_super_smoke_03 | 21fb952f-6627-67e4-a6fd-d32d5e4dd777","FollowScale":true,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_smoke_04",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/megaknight/effect/particles/ps_mega_knight_def_super_smoke_04 | 21fb952f-7dba-a643-1df0-d508711d9f38","FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_pillar_02",
+				"pos":[0,0,-0.5],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/megaknight/effect/particles/ps_mega_knight_def_super_pillar_02 | 21fb952f-99a0-f125-1925-1b1ba34f92af","FollowScale":true,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_pillar_01",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/megaknight/effect/particles/ps_mega_knight_def_super_pillar_01 | 21fb952f-def4-66c1-1e5b-dcb12d3eadbd","FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_flare_decal",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/megaknight/effect/particles/ps_mega_knight_def_super_flare | 21fb952f-c11b-a01f-c19a-49b639096b81","FollowScale":true,"Basis":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

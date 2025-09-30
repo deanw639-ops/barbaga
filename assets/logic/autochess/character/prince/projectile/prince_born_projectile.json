@@ -1,0 +1,3 @@
+{
+	"components":[{"_c":"Transform"},{"_c":"Projectile","ProjFlowRef":"logic/autochess/character/prince/projectile/prince_born_projectile_flow | d88fcdc1-bdcd-f14e-fd59-43123ed2af1a","MoveSpeed":500,"Radius":400,"MaxRange":-1,"CheckCollision":true,"DestroyOnCollision":true}]
+}

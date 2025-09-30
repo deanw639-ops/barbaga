@@ -1,0 +1,18 @@
+{
+	"components":[
+		{"_c":"Ability","AbilityBaseRef":"logic/autochess/character/royal_ghost/ability/royal_ghost_attack | 9c17865c-959e-b03b-9544-85c96f6c49a4","AttackEffect":" | 5819723e-9940-0844-d9e1-7d7aa0f728e9"},
+		{"_c":"AutoChessMovement"},
+		{"_c":"Behavior","FSMData":"logic/autochess/fsm/shared/normal_character | d81930b5-4f30-e469-af4a-636df46a895f"},
+		{"_c":"Hitpoint"},
+		{"_c":"Transform"},
+		{"_c":"AutoChessUnit","Tid":"TID_AUTOCHESS_SET_1_ROYAL_GHOST","Icon":"sc/ui_autochess_icons/ac_royal_ghost | 49e9c85e-7fee-45ae-b31a-c8917dfd9f8d","Traits":["logic/autochess/traits/undead/trait_undead | cac04ecf-d941-6f0a-790a-2207615ef3ff","logic/autochess/traits/assassin/trait_assassin | cac04ecf-b6a1-28ce-5644-4b1f682cd82c"]},
+		{"_c":"Buff"},
+		{
+			"_c":"Attribute",
+			"AttributeSheet":"logic/autochess/battle_rule/autochess_unit_attributes | ca8ffa0e-668e-7a3b-2682-12f8d3ddf546",
+			"AttributeOverrides":[{"Name":"movespeed","Value":[3000]},{"Name":"curhp","Value":[733]},{"Name":"maxhp","Value":[733],"LevelUpFactor":180}]
+		},
+		{"_c":"CircleCollision","Radius":500},
+		{"_c":"Display","Prefab":"sc3d/characters/royalghost/chr_prefab_royalghost | 28de9f14-0080-3730-00bd-262d9bd7bfdc"}
+	]
+}

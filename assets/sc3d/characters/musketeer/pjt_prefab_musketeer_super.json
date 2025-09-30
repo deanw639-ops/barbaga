@@ -1,0 +1,37 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_shadow",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/musketeer/effect/particles/ps_musketeer_def_atk_bullet_shadow | 21fb952f-30b0-b8b6-d059-0efa8cb6e68d","Basis":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_dust",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/musketeer/effect/particles/ps_musketeer_def_atk_bullet_dust | 21fb952f-e995-edce-2978-39ce22cae55c","FollowAngle":true,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_projectile",
+				"pos":[0,0,0],
+				"rot":[0,0,180],
+				"scl":[1.5,1.5,1.5],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/musketeer/effect/particles/ps_musketeer_def_atk_bullet | 21fb952f-f1b3-36c9-5181-c33d972c5b27","FollowAngle":true,"Offset":[0,0,0]}]
+			},
+			{"name":"vfx_ringwave","pos":[0,0,0],"rot":[0,0,0],"scl":[1,1,1]}
+		],
+		"components":[
+			{"objectType":5005},
+			{"objectType":5013,"DelayEntries":[{"NodePath":"vfx_ringwave","DelayTime":1.5},{"NodePath":"vfx_dust","DelayTime":2},{"NodePath":"vfx_dust.000","DelayTime":2}]}
+		]
+	}
+}

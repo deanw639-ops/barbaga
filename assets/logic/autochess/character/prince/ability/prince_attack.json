@@ -1,0 +1,18 @@
+{
+	"description":"TID_SKILL_SET_1_PRINCE_DES",
+	"GrowthTitles":["TID_AUTOCHESS_SKILL_ATTR_HEX_TITLE"],
+	"GrowthAttrNames":["hex"],
+	"InheritedTarget":true,
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/prince/ability/prince_attack_flow | d88fcdc1-c6a4-3f60-06af-bfd79d8b554d",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"Attributes":[{"Name":"hex","Value":[2,3,4,5]}],
+	"AttributeOverrides":[
+		{"Name":"damage","Value":[100],"LevelUpFactor":140},
+		{"Name":"speed","Value":[80]},
+		{"Name":"criticalrate","Value":[15]},
+		{"Name":"criticalvalue","Value":[50]}
+	],
+	"AttackEffect":"sc3d/characters/prince/effect/prefabs/vfx_prince_def_atk | 28de9f14-3c0a-a55e-7cc3-2102ccf22197",
+	"HitEffect":"sc3d/characters/prince/effect/prefabs/vfx_prince_def_atk_hit | 28de9f14-92ed-65b2-923b-c8d741b5870f"
+}

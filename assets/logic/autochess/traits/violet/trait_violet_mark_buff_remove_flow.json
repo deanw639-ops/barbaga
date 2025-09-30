@@ -1,0 +1,21 @@
+{
+	"r":{
+		"name":"trait_violet_mark_buff_remove_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[258,292],"m_nextNodeID":1001}},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1001,
+					"pos":[430,290],
+					"m_duration":50,
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":19,"node_action_obj":{"m_startTime":50,"m_duration":100,"m_track":1,"BuffAsset":"logic/autochess/traits/violet/trait_violet_mark_buff_1 | f5fa09ea-e2c5-f94a-8217-95efae74fe99","FlagTyupe":-1}},
+						{"node_action_type":19,"node_action_obj":{"m_startTime":50,"m_duration":100,"m_track":2,"BuffAsset":"logic/autochess/traits/violet/trait_violet_mark_buff_2 | f5fa09ea-e1b1-710a-8126-d58046aa3a63","FlagTyupe":-1}}
+					]
+				}
+			}
+		]
+	}
+}

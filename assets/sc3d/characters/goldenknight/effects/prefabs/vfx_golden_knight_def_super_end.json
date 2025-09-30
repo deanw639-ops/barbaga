@@ -1,0 +1,26 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_dash_speedline",
+				"pos":[0,-0.8,0.5],
+				"rot":[0,0,-90],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/goldenknight/effects/particles/ps_golden_knight_def_super_speedline_end | 21fb952f-39b6-265c-799c-ac1cc6b8dd76","Layer":1,"Basis":2,"SimulationSpace":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_dash_headglow",
+				"pos":[0,-1.3,0.5],
+				"rot":[0,0,-90],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/goldenknight/effects/particles/ps_golden_knight_def_super_headglow_end | 21fb952f-8b30-7c18-6bb3-c944562228c9","Layer":1,"Basis":2,"SimulationSpace":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

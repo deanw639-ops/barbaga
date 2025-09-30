@@ -1,0 +1,20 @@
+{
+	"r":{
+		"name":"royal_ghost_born_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[120,270],"m_nextNodeID":1001}},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1001,
+					"pos":[340,270],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":4,"node_action_obj":{"m_track":1,"BuffAsset":"logic/autochess/character/royal_ghost/buff/royal_ghost_invisible | f5fa09ea-e6c3-fa94-e679-9d697872c133","BuffDuration":1000,"CustomTargetVar":{}}},
+						{"node_action_type":4,"node_action_obj":{"m_track":2,"BuffAsset":"logic/autochess/character/royal_ghost/buff/royal_ghost_inv_on_move | f5fa09ea-8e47-3b11-ae39-29cc7d06a52e","BuffDuration":-1,"CustomTargetVar":{}}}
+					]
+				}
+			}
+		]
+	}
+}

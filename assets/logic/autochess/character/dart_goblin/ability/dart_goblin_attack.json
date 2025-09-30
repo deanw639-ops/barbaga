@@ -1,0 +1,15 @@
+{
+	"description":"TID_SKILL_SET_1_DART_GOBLIN_DES",
+	"InheritedTarget":true,
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/dart_goblin/ability/dart_goblin_attack_flow | d88fcdc1-8cf0-a6c9-8cb8-2f76e2b75c19",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"AttributeOverrides":[
+		{"Name":"damage","Value":[67],"LevelUpFactor":160},
+		{"Name":"speed","Value":[120]},
+		{"Name":"range","Value":[4]},
+		{"Name":"criticalrate","Value":[15]},
+		{"Name":"criticalvalue","Value":[50]}
+	],
+	"HitEffect":"sc3d/characters/dartgoblin/effect/prefabs/vfx_dartgoblin_def_super_hit | 28de9f14-745d-aadf-3474-25690bec94f0"
+}

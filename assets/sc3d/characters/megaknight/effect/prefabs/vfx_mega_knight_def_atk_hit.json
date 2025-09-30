@@ -1,0 +1,40 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_fragment",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/megaknight/effect/particles/ps_mega_knight_def_atk_hit_fragment | 21fb952f-d9ec-7362-39a1-5ea053008364","Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_smoke",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/megaknight/effect/particles/ps_mega_knight_def_atk_hit_smoke_01 | 21fb952f-71e2-625a-d1a0-2f941668f04f","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_sparks",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/megaknight/effect/particles/ps_mega_knight_def_atk_hit_sparks | 21fb952f-48aa-eaf6-6812-30ad28833c78","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_impact",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/megaknight/effect/particles/ps_mega_knight_def_atk_hit_impact | 21fb952f-fd66-be9b-9d3c-1c6c254f677e","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

@@ -1,0 +1,26 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_floor",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/electrogiant/effect/particles/ps_electrogiant_def_super_area_floor | 21fb952f-f261-fe13-b254-4e19c86b5e68","Basis":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_elec",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/electrogiant/effect/particles/ps_electrogiant_def_super_area_elec | 21fb952f-6f71-78e0-6fbd-4ee434b19c77","Basis":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

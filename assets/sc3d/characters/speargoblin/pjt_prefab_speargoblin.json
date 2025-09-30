@@ -1,0 +1,18 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/characters/speargoblin/model/pjt_speargoblin_rig | ec79f249-461e-afed-c64a-6a2be161de27"}]
+			}
+		]
+	}
+}

@@ -1,0 +1,32 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"light",
+				"pos":[0,0,0],
+				"rot":[-77.59999,0,65.59999],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":2,
+						"Color":{"r":255,"g":226,"b":226,"a":255},
+						"Ambient":{"r":59,"g":72,"b":139,"a":25}
+					}
+				]
+			},
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.78,0.78,0.78],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/characters/megaknight/model/chr_megaknight_rig_lod1 | ec79f249-6717-bcd1-476f-f197bca29b7e"},{"objectType":5003,"AsmAsset":"sc3d/characters/megaknight/animation/asm_megaknight | defe63bc-fa59-7bb0-dae5-8a3f70b8d6e8"}]
+			}
+		]
+	}
+}

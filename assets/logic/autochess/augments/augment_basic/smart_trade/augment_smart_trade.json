@@ -1,0 +1,1 @@
+{"NameTID":"TID_AUGMENT_SMART_TRADE_TITLE","DescTID":"TID_AUGMENT_SMART_TRADE_DES","Icon":"sc/ui_autochess_icons/augment_icon_smart_trade | 49e9c85e-bf16-4da2-8911-02aceaac6cae","Weight":20,"Rules":[{"RuleType":2,"FlowAsset":"logic/autochess/augments/augment_basic/smart_trade/augment_smart_trade_flow | 7c56ba3f-ce2c-3b80-4ea3-161a930d85ac"}]}

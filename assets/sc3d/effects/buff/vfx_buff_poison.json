@@ -1,0 +1,26 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"bubble",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/buff/particles/ps_buff_poison_bubble | 21fb952f-0fcd-6ec3-ef1b-f2b92e2e8899","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"smoke",
+				"pos":[0,0,0],
+				"rot":[0,0,0.49999997],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/buff/particles/ps_buff_poison_smoke | 21fb952f-020b-a818-a2d2-dfdc69432e07","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

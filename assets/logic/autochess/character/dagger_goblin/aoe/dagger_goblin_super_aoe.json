@@ -1,0 +1,3 @@
+{
+	"components":[{"_c":"Transform"},{"_c":"AOE","AoeFlowRef":"logic/autochess/character/dagger_goblin/aoe/dagger_goblin_super_aoe_flow | d88fcdc1-f765-3576-17fe-3b2c18211241","AoeCellVfxPrefab":" | 5819723e-fe0c-dc4e-9e9d-1312f904950d","Range":"logic/autochess/ranges/circle_0 | 39ddd5c6-39df-fc96-d97d-81029e455b6a","TargetFilter":"logic/autochess/filter/enemy_with_invisible | 3508bc9a-9e58-a5f6-5e4b-8e7dcaf3da2c"},{"_c":"Display","Prefab":" | 5819723e-fe0c-dc4e-9e9d-1312f904950d"}]
+}

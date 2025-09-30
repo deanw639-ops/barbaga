@@ -1,0 +1,5 @@
+{
+	"SkinName":"king_white",
+	"NameTID":"king_white",
+	"Entries":[{"FeatureName":"model","Asset":"sc3d/rulers/king/white/rul_prefab_king_skin_white | 28de9f14-c0d2-f95d-c0b6-f6577786a36a"},{"FeatureName":"collection","Asset":"sc3d/rulers/king/white/rul_prefab_king_skin_white_collection | 28de9f14-0aa3-7620-ca70-5734f9427b25"},{"FeatureName":"ingame_icon","Asset":"sc/ui_autochess_icons/ac_ruler_ingame_king_recolor_white | 49e9c85e-cfec-4afa-82a1-85a1b04bff25"}]
+}

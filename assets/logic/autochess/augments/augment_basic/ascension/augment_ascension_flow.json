@@ -1,0 +1,33 @@
+{
+	"r":{
+		"name":"augment_ascension_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[250,250],"m_nextNodeID":1002}},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1001,
+					"pos":[580,400],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":13,"node_action_obj":{"m_duration":1000,"m_track":1,"BenchSlot":4,"UnitIDVarName":"unit"}},
+						{"node_action_type":14,"node_action_obj":{"m_duration":1000,"m_track":2,"CostOp":1,"CostModified":1,"CustomTargetVar":{"VariableName":"unit"}}}
+					]
+				}
+			},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1002,
+					"pos":[540,260],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":16,"node_action_obj":{"m_duration":1000,"m_track":1,"EffectPrefab":"sc3d/effects/bench/showup/vfx_bench_showup | 28de9f14-f161-bb51-d17c-323eb17a346d","BenchSlot":4}},
+						{"node_action_type":16,"node_action_obj":{"m_duration":1000,"m_track":2,"EffectPrefab":"sc3d/effects/bench/ascension/vfx_bench_ascension | 28de9f14-7165-b5ee-7122-d633cefc4e04","BenchSlot":4,"Loop":true}}
+					]
+				}
+			},
+			{"type":11,"obj":{"name":"OnPreparing","id":3200,"pos":[240,400],"m_nextNodeID":1001}}
+		]
+	}
+}

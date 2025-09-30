@@ -1,0 +1,12 @@
+{
+	"description":"TID_SUPER_SET_1_GOBLIN_DES",
+	"GrowthTitles":["TID_AUTOCHESS_SUPER_ATTR_DMG_TITLE"],
+	"GrowthAttrNames":["elixirdmg"],
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/dagger_goblin/ability/dagger_goblin_super_flow | d88fcdc1-03f3-f2a4-03cf-dae11c520b53",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"Attributes":[{"Name":"elixirdmg","FormatTID":"TID_AUTOCHESS_CUSTOMFORMAT_ELIXIR_TITLE","Value":[50,75,100,150]}],
+	"AttributeOverrides":[{"Name":"damage","Value":[60]},{"Name":"energycost","Value":[60]}],
+	"AttackEffect":"sc3d/characters/daggergoblin/effects/prefabs/vfx_goblin_def_super | 28de9f14-de65-26d6-9ec3-eb2a9e68a929",
+	"HitEffect":"sc3d/characters/daggergoblin/effects/prefabs/vfx_goblin_def_super_hit | 28de9f14-90a2-652d-d08d-1edf6f616b73"
+}

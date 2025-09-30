@@ -1,0 +1,28 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"CollectionIdle","Animation":"sc3d/rulers/mergemaiden/default/animation/chr_mergemaiden_collection_idle | ec79f249-424f-f705-e294-19de19f77134"},
+		{"Type":"AnimClip","Name":"CollectionIdleBreak01","Animation":"sc3d/rulers/mergemaiden/default/animation/chr_mergemaiden_collection_idlebreak01 | ec79f249-4b56-ad6c-abeb-f503bf8e2320"},
+		{"Type":"AnimClip","Name":"CollectionIdleBreak02","Animation":"sc3d/rulers/mergemaiden/default/animation/chr_mergemaiden_collection_idlebreak02 | ec79f249-3ba6-2794-fb3e-e38698155a08"},
+		{
+			"Type":"AnimClip",
+			"Name":"CollectionIdleBreak03",
+			"Animation":"sc3d/rulers/mergemaiden/default/animation/chr_mergemaiden_collection_idlebreak03 | ec79f249-dc81-7da9-1c24-1256571a4fd0",
+			"StartFrame":0,
+			"EndFrame":135,
+			"Events":[
+				{"Event":"Effect","Effect":"sc3d/rulers/mergemaiden/default/effect/vfx_rs_t4_mergemaiden_def_screen_glow | 28de9f14-713d-7c32-d184-8dd203a07e7c","NotLooped":true},
+				{"Event":"Effect","Effect":"sc3d/rulers/mergemaiden/default/effect/vfx_rs_t4_mergemaiden_def_screen_flare_03 | 28de9f14-ae39-2434-8e01-c183dd4f7a8a","Frame":106,"NotLooped":true},
+				{"Event":"Effect","Effect":"sc3d/rulers/mergemaiden/default/effect/vfx_rs_t4_mergemaiden_def_screen_flare_02 | 28de9f14-b88f-ffbd-1843-95cb3b6ac52c","Frame":39,"NotLooped":true},
+				{"Event":"Effect","Effect":"sc3d/rulers/mergemaiden/default/effect/vfx_rs_t4_mergemaiden_def_screen_flare_01 | 28de9f14-aa6e-6505-6a38-c632427c4e58","Frame":10,"NotLooped":true}
+			]
+		},
+		{"Type":"AnimClip","Name":"CollectionIntro","Animation":"sc3d/rulers/mergemaiden/default/animation/chr_mergemaiden_collection_intro | ec79f249-2a56-7d07-ca4e-6ea9800ec824"},
+		{
+			"Type":"Random",
+			"Name":"Collection",
+			"SubStates":["CollectionIdle","CollectionIdleBreak01","CollectionIdle","CollectionIdle","CollectionIdleBreak02","CollectionIdle","CollectionIdleBreak03","CollectionIdle","CollectionIdle","CollectionIdle",
+				"CollectionIdle","CollectionIdle","CollectionIdle"]
+		}
+	],
+	"DefaultState":"Collection"
+}

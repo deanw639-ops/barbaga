@@ -1,0 +1,55 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_baseground",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/effects/augment/ascendedstar/bench/particles/ps_bench_ascendedstar_levelup_baseground | 21fb952f-6357-2d23-03b9-f572bd43252d","Layer":1,"Basis":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_backglow",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/augment/ascendedstar/bench/particles/ps_bench_ascendedstar_levelup_backglow | 21fb952f-8cc5-eadf-8c9d-4bc1d4ca6bc6","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_aura",
+				"pos":[0,0,1.8],
+				"rot":[0,90,-90.00008],
+				"scl":[1.5,0.7,0],
+				"components":[
+					{"objectType":5001,"MinDeviceCap":1,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/augment/ascendedstar/bench/materials/mat_bench_ascendedstar_aura | c0cd0c6d-ea15-2eeb-aa66-fcf96cb34cd1"}]}
+				]
+			},
+			{
+				"name":"vfx_aura_add",
+				"pos":[0,0,1.8],
+				"rot":[0,90,-90.00008],
+				"scl":[1.5,0.7,0],
+				"components":[
+					{"objectType":5001,"MinDeviceCap":2,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/augment/ascendedstar/bench/materials/mat_bench_ascendedstar_aura_add | c0cd0c6d-bea4-6b0c-de94-0b490a0f92ba"}]}
+				]
+			},
+			{
+				"name":"vfx_impact",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/augment/ascendedstar/bench/particles/ps_bench_ascendedstar_levelup_impact | 21fb952f-3848-7aff-3885-90dccd2cf76d","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[
+			{"objectType":5005,"GlobalDelay":0.28},
+			{"objectType":5014,"timelines":[{"name":"vfx_bench_ascendedstar_levelup_timeline","asset":"sc3d/effects/augment/ascendedstar/bench/vfx_bench_ascendedstar_levelup_timeline | 0644802f-3aeb-39e8-7a13-810086feb3d1"}]},
+			{"objectType":5016,"TimelineName":"vfx_bench_ascendedstar_levelup_timeline"}
+		]
+	}
+}

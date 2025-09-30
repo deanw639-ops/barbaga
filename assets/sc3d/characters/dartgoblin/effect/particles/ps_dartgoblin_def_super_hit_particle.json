@@ -1,0 +1,26 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"lifetime":0.8,
+		"mass":1,
+		"spawnPointOffset":{"z":0.5},
+		"followEmitter":true,
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"t":0.001,"c":1}]}
+		]
+	},
+	"render":{
+		"globalScale":0.1,
+		"scale":0.1,
+		"scaleJitter":0.025,
+		"color":[0.33333334,0.33333334,0.6666667,0.6666667,[1,1,1],[0.2,0.5,0]],
+		"alpha":0.7,
+		"gradient":[{"a":1},{"offset":1,"r":1,"g":1,"b":1,"a":1}],
+		"orientToDirection":true,
+		"trailDuration":1,
+		"trailWidth":1,
+		"blendMode":2
+	},
+	"movieclip":["sc/vfx_autochess/vmc_dartgoblin_def_super_hit_bubble_01 | 49e9c85e-2636-4293-baad-e9e45aa29fc3","sc/vfx_autochess/vmc_dartgoblin_def_super_hit_bubble_02 | 49e9c85e-3b11-4190-b0e9-d7b9d12ea767"]
+}

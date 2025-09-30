@@ -1,0 +1,25 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":1,
+		"lifetime":0.25,
+		"mass":1,
+		"spawnPointOffset":{"z":0.75},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"c":1}]}
+		]
+	},
+	"render":{
+		"globalScale":0.1,
+		"scale":0.2,
+		"color":[1,1,1],
+		"alpha":1,
+		"gradient":[{"a":1},{"offset":1,"r":1,"g":1,"b":1,"a":1}],
+		"angle":215,
+		"angleJitter":15,
+		"alphaFadeout":0.2,
+		"trailDuration":1,
+		"trailWidth":1
+	},
+	"movieclip":["sc/vfx_autochess/vmc_royalghost_def_super_hit | 49e9c85e-5b23-45b7-afd9-cea8cadce708"]
+}

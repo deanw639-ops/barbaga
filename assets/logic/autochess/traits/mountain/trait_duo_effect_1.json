@@ -1,0 +1,47 @@
+{
+	"r":{
+		"name":"trait_mountain_effect_1",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[110,170],"m_nextNodeID":-1}},
+			{
+				"type":1,
+				"obj":{
+					"name":"ConditionNode",
+					"id":1001,
+					"pos":[400,260],
+					"m_trueNodeID":1003,
+					"m_falseNodeID":-1,
+					"conditions":[
+						{"type":4,"obj":{"TraitReq":"logic/autochess/traits/mountain/trait_mountain | cac04ecf-e01a-3dc0-a09d-a1fa2d0f7c29","CustomTargetVar":{}}}
+					]
+				}
+			},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1002,
+					"pos":[950,260],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":4,"node_action_obj":{"m_track":1,"BuffAsset":"logic/autochess/traits/mountain/trait_mountain_immune_buff | f5fa09ea-6047-a238-a01a-920262667e9c","BuffDuration":10000,"TargetType":2,"CustomTargetVar":{"VariableName":"unit"}}}
+					]
+				}
+			},
+			{
+				"type":6,
+				"obj":{
+					"name":"ForEachInRange",
+					"id":1003,
+					"pos":[690,260],
+					"ExecNodeID":1002,
+					"EndNodeID":-1,
+					"LoopVariable":"unit",
+					"Range":"logic/autochess/ranges/circle_1 | 39ddd5c6-a3b7-2904-6315-07a1048f025c",
+					"Filter":"logic/autochess/filter/ally_all | 3508bc9a-1134-60eb-31eb-e99b02ee8af7",
+					"CenterVar":{}
+				}
+			},
+			{"type":4,"obj":{"name":"OnBattleStartNode","id":4000,"pos":[110,260],"m_nextNodeID":1001}}
+		]
+	}
+}

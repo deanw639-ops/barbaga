@@ -1,0 +1,48 @@
+{
+	"r":{
+		"name":"augment_echo_bench_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[220,280],"m_nextNodeID":1006}},
+			{
+				"obj":{
+					"name":"Clone",
+					"id":1001,
+					"pos":[710,490],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":13,"node_action_obj":{"m_duration":1000,"m_track":1,"BenchSlot":4,"UnitIDVarName":"unit"}},
+						{
+							"node_action_type":3,
+							"node_action_obj":{"m_duration":1000,"m_track":2,"RandomFunc":3,"Star":1,"SpawnOrb":true,"NotUsePool":true,"CustomTargetVar":{"VariableName":"unit"}}
+						}
+					]
+				}
+			},
+			{
+				"obj":{
+					"name":"clearoldunit",
+					"id":1002,
+					"pos":[460,490],
+					"m_nextNodeID":1001,
+					"node_actions":[
+						{"node_action_type":1,"node_action_obj":{"m_duration":100,"m_track":1,"Expression":{"m_raw":"0"},"Result":{"VariableName":"unit"}}}
+					]
+				}
+			},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1006,
+					"pos":[620,280],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":16,"node_action_obj":{"m_duration":1000,"m_track":1,"EffectPrefab":"sc3d/effects/bench/showup/vfx_bench_showup | 28de9f14-f161-bb51-d17c-323eb17a346d","BenchSlot":4}},
+						{"node_action_type":16,"node_action_obj":{"m_duration":1000,"m_track":2,"EffectPrefab":"sc3d/effects/bench/echo/vfx_bench_echo | 28de9f14-0c20-a4ca-0c9e-beca79e94583","BenchSlot":4,"Loop":true}},
+						{"node_action_type":1,"node_action_obj":{"m_duration":1000,"m_track":3,"Expression":{"m_raw":"0"},"Result":{"VariableName":"round_index"}}}
+					]
+				}
+			},
+			{"type":11,"obj":{"name":"OnPreparing","id":3200,"pos":[220,480],"m_nextNodeID":1002}}
+		]
+	}
+}

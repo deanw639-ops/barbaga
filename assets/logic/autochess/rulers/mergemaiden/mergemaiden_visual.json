@@ -1,0 +1,4 @@
+{
+	"DefaultSkinName":"mergemaiden_default",
+	"Entries":[{"SkinName":"mergemaiden_default","Asset":"logic/autochess/rulers/mergemaiden/skin_mergemaiden_default | b1b9cb87-6bab-3947-cb92-17d54daa150d"},{"SkinName":"mergemaiden_red","Asset":"logic/autochess/rulers/mergemaiden/skin_mergemaiden_red | b1b9cb87-85ea-eb09-4555-dfbe4172faab"},{"SkinName":"mergemaiden_green","Asset":"logic/autochess/rulers/mergemaiden/skin_mergemaiden_green | b1b9cb87-09d2-f355-296e-4bdacb6836b9"},{"SkinName":"mergemaiden_yellow","Asset":"logic/autochess/rulers/mergemaiden/skin_mergemaiden_yellow | b1b9cb87-9e4b-2571-1e28-a33724ce569c"}]
+}

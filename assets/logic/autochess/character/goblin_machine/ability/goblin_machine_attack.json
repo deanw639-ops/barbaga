@@ -1,0 +1,12 @@
+{
+	"description":"TID_SKILL_SET_1_GOBLIN_MACHINE_DES",
+	"GrowthTitles":["TID_AUTOCHESS_SKILL_ATTR_TARGET_TITLE","TID_AUTOCHESS_SKILL_ATTR_HITREQ_TITLE"],
+	"GrowthAttrNames":["count","hitcount"],
+	"InheritedTarget":true,
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/goblin_machine/ability/goblin_machine_attack_flow | d88fcdc1-2c55-3ef5-8c8e-08fdf2b56bd4",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"Attributes":[{"Name":"hitcount","Value":[3,2,1,1]},{"Name":"count","Value":[1,2,3,6]}],
+	"AttributeOverrides":[{"Name":"damage","Value":[69],"LevelUpFactor":140},{"Name":"criticalrate","Value":[15]},{"Name":"criticalvalue","Value":[50]}],
+	"HitEffect":"sc3d/characters/goblinmachine/effect/prefabs/vfx_goblinmachine_def_atk_hit | 28de9f14-9c14-f72e-3cc7-0c6f121c5ead"
+}

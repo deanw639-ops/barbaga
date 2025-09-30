@@ -1,0 +1,7 @@
+{
+	"NameTID":"TID_RULER_GOBLIN_QUEEN_PASSIVE_TITLE",
+	"DescTID":"TID_RULER_GOBLIN_QUEEN_PASSIVE_DES",
+	"Icon":"sc/ui_autochess_icons/ruler_ability_goblin_in_game | 49e9c85e-67b3-456e-8943-53767fdfd2e4",
+	"IconLarge":"sc/ui_autochess_icons/ruler_ability_goblin_queen | 49e9c85e-1590-47e2-8f1e-44d5d9ada0d1",
+	"Rules":[{"AttributeName":"EnemyUnitKilledDropElixirRate","AttributeValue":{"Value":30,"IsBonus":true}},{"AttributeName":"EnemyUnitKilledDropElixirCount","AttributeValue":{"Value":1,"IsBonus":true}}]
+}

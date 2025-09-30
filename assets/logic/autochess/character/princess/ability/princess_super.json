@@ -1,0 +1,17 @@
+{
+	"Tags":["logic/autochess/ability_tag/burning | b520a106-ce95-b0a7-0e9e-1c8c678e1ba8","logic/autochess/ability_tag/wound | b520a106-588a-6ea8-785a-57e633eca6dd"],
+	"description":"TID_SUPER_SET_1_PRINCESS_DES",
+	"GrowthTitles":["TID_AUTOCHESS_SUPER_ATTR_ABILITYDMG_TITLE","TID_AUTOCHESS_SUPER_ATTR_TARGET_TITLE"],
+	"GrowthAttrNames":["damage","targetcount"],
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/princess/ability/princess_super_flow | d88fcdc1-b574-3f58-f5cd-88c04c8d09bb",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"AttributeOverrides":[
+		{"Name":"damage","Value":[400,500,800,1600]},
+		{"Name":"range","Value":[8]},
+		{"Name":"energycost","Value":[90]},
+		{"Name":"targetcount","Value":[3,3,3,6]}
+	],
+	"HitEffect":"sc3d/characters/princess/effects/prefabs/vfx_princess_def_atk_hit | 28de9f14-7ab7-b7a8-fa5d-c7e4cb605b94",
+	"TargetAlgorithm":8
+}

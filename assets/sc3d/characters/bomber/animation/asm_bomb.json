@@ -1,0 +1,6 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle","Loop":true,"Animation":"sc3d/characters/bomber/animation/pjt_bomber_idle | ec79f249-386c-6cbc-98be-9a4d5aa7def5","BaseSpeed":1.2,"Events":[{"Event":"Effect","Effect":"sc3d/characters/bomber/vfx_pjt_bomb | 28de9f14-56b4-fb09-163c-c580bae1ca98"}]}
+	],
+	"DefaultState":"Idle"
+}

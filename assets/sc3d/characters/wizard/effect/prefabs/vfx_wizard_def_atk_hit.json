@@ -1,0 +1,72 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_baseground",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/wizard/effect/particles/ps_wizard_def_atk_hit_baseground | 21fb952f-32ab-3b43-d2a1-415d62f45f05","Basis":1,"SimulationSpace":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_shockwave",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[2.4,2.4,1],
+				"components":[
+					{"objectType":5001,"MinDeviceCap":2,"ShadowVisible":true,"Model":"sc3d/effects/mesh/ring/sm_ring_02 | ec79f249-6d64-ef6a-ed6f-1e35f76c34ff","Geometries":[{"Name":"sm_ring_02","MaterialOverride":"sc3d/characters/wizard/effect/materials/mat_wizard_def_atk_hit_shockwave | c0cd0c6d-b49d-fff3-f420-82e8a286d19a"}]}
+				]
+			},
+			{
+				"name":"vfx_fire",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[2.2,2.2,1.3],
+				"components":[
+					{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/effects/mesh/shockwave/sm_bowl_01 | ec79f249-332a-b4f5-53e4-1d6d9ee6ba27","Geometries":[{"Name":"sm_bowl_01","MaterialOverride":"sc3d/characters/wizard/effect/materials/mat_wizard_def_atk_hit_fire | c0cd0c6d-15b2-27ec-3598-6304f5a28b1c"}]}
+				]
+			},
+			{
+				"name":"vfx_impact",
+				"pos":[0,0,0.6],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/wizard/effect/particles/ps_wizard_def_atk_hit_impact | 21fb952f-524d-f5e7-325d-386b0bd495c3","Layer":1,"SimulationSpace":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_spark_01",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/wizard/effect/particles/ps_wizard_def_atk_hit_sparks_01 | 21fb952f-f3a9-ba61-d364-3c9301fb939c","Layer":1,"SimulationSpace":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_spark_02",
+				"pos":[0,0,0.5],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/wizard/effect/particles/ps_wizard_def_atk_hit_sparks_02 | 21fb952f-a6d3-6c01-c67d-2994e511b6f7","Layer":1,"SimulationSpace":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_fire_up",
+				"pos":[-8971077e-21,-5130869e-14,1.6],
+				"rot":[90,0,0],
+				"scl":[1.3,2.2,1],
+				"components":[
+					{"objectType":5001,"MinDeviceCap":1,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/characters/wizard/effect/materials/mat_wizard_def_atk_hit_fire_up | c0cd0c6d-9a4e-efe9-da4e-e7a83b1299df"}]}
+				]
+			}
+		],
+		"components":[
+			{"objectType":5005},
+			{"objectType":5016,"TimelineName":"vfx_wizard_def_atk_hit_timeline"},
+			{"objectType":5014,"timelines":[{"name":"vfx_wizard_def_atk_hit_timeline","asset":"sc3d/characters/wizard/effect/prefabs/vfx_wizard_def_atk_hit_timeline | 0644802f-efef-2035-8f9a-9d0ebd591ea5"}]},
+			{"objectType":5002,"Sound":"soundbanks/unit_merge_tactics_wizard/unit_merge_tactics_wizard_atk_hit | 0e32651a-3879-600d-78c5-31804d1bb36e"}
+		]
+	}
+}

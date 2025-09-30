@@ -1,0 +1,36 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"BasicIdle","Loop":true,"Animation":"sc3d/rulers/king/default/animation/rul_king_basic_idle | ec79f249-900f-311f-707c-01804f2345d5"},
+		{"Type":"AnimClip","Name":"Attack01","Animation":"sc3d/rulers/king/default/animation/rul_king_attack03 | ec79f249-61b8-6f0a-818c-a600c1cbfd56","BaseSpeed":1.3},
+		{"Type":"AnimClip","Name":"AttackWaveup","Animation":"sc3d/rulers/king/default/animation/rul_king_attack03 | ec79f249-61b8-6f0a-818c-a600c1cbfd56","StartFrame":0,"EndFrame":26},
+		{
+			"Type":"AnimClip",
+			"Name":"AttackWavedown",
+			"Animation":"sc3d/rulers/king/default/animation/rul_king_attack03 | ec79f249-61b8-6f0a-818c-a600c1cbfd56",
+			"StartFrame":27,
+			"EndFrame":55,
+			"Events":[{"Event":"Marker","Name":"attack","Frame":28}]
+		},
+		{"Type":"AnimClip","Name":"IdleBreak01","Animation":"sc3d/rulers/king/default/animation/rul_king_idle_break01 | ec79f249-b769-39ce-77f6-597c27da2a89"},
+		{"Type":"AnimClip","Name":"IdleBreak02","Animation":"sc3d/rulers/king/default/animation/rul_king_idle_break02 | ec79f249-cfc6-6a71-cf9f-11474063374a"},
+		{"Type":"AnimClip","Name":"IdleBreak03","Animation":"sc3d/rulers/king/default/animation/rul_king_idle_break03 | ec79f249-4c09-677e-2cc3-59a2de349fa5"},
+		{"Type":"AnimClip","Name":"IdleBreak04","Animation":"sc3d/rulers/king/default/animation/rul_king_idle_break04 | ec79f249-12de-b576-d250-f42d7e8b0f43"},
+		{"Type":"AnimClip","Name":"DefeatedStart","Animation":"sc3d/rulers/king/default/animation/rul_king_defeat | ec79f249-47c6-fdf7-e7f5-9cbcf7f811e2","StartFrame":0,"EndFrame":84},
+		{"Type":"AnimClip","Name":"OnHit","Animation":"sc3d/rulers/king/default/animation/rul_king_on_hit | ec79f249-b55c-3333-d5aa-f3220d6193a5"},
+		{"Type":"AnimClip","Name":"Spawn01","Animation":"sc3d/rulers/king/default/animation/rul_king_spawn_01 | ec79f249-dd12-2861-bde7-9004e485ea3a"},
+		{"Type":"AnimClip","Name":"Spawn02","Animation":"sc3d/rulers/king/default/animation/rul_king_spawn_02 | ec79f249-cc99-3d21-cc4a-f49dfc79348f"},
+		{"Type":"AnimClip","Name":"Victory","Loop":true,"Animation":"sc3d/rulers/king/default/animation/rul_king_win | ec79f249-602f-3e32-807e-0c97c3755581"},
+		{"Type":"Sequence","Name":"Attack","SubStates":["AttackWaveup","AttackWavedown"]},
+		{
+			"Type":"Random",
+			"Name":"Idle",
+			"Loop":true,
+			"SubStates":["BasicIdle","BasicIdle","BasicIdle","IdleBreak01","IdleBreak02","IdleBreak03","IdleBreak04","BasicIdle","BasicIdle","BasicIdle",
+				"BasicIdle","BasicIdle"]
+		},
+		{"Type":"Random","Name":"Spawn","SubStates":["Spawn01","Spawn02"]},
+		{"Type":"AnimClip","Name":"DefeatedLoop","Loop":true,"Animation":"sc3d/rulers/king/default/animation/rul_king_defeat | ec79f249-47c6-fdf7-e7f5-9cbcf7f811e2","StartFrame":84,"EndFrame":85},
+		{"Type":"Sequence","Name":"Defeated","Loop":true,"SubStates":["DefeatedStart","DefeatedLoop"]}
+	],
+	"DefaultState":"Idle"
+}

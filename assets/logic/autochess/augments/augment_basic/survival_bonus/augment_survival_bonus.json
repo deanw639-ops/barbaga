@@ -1,0 +1,1 @@
+{"NameTID":"TID_AUGMENT_SURVIVAL_BONUS_TITLE","DescTID":"TID_AUGMENT_SURVIVAL_BONUS_DES","Icon":"sc/ui_autochess_icons/augment_icon_just_keep_living | 49e9c85e-bfd3-4bb1-8598-9d7c0628fea2","Weight":40,"Rules":[{"RuleType":2,"FlowAsset":"logic/autochess/augments/augment_basic/survival_bonus/augment_survival_bonus_flow | 7c56ba3f-5861-2ecf-b848-7786756cfe27"}]}

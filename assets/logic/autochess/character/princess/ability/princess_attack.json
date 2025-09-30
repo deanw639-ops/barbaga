@@ -1,0 +1,16 @@
+{
+	"description":"TID_SKILL_SET_1_PRINCESS_DES",
+	"InheritedTarget":true,
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/princess/ability/princess_attack_flow | d88fcdc1-ddeb-f9b3-7df1-8aca66165e1a",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"AttributeOverrides":[
+		{"Name":"damage","Value":[138],"LevelUpFactor":160},
+		{"Name":"speed","Value":[50]},
+		{"Name":"range","Value":[6]},
+		{"Name":"criticalrate","Value":[15]},
+		{"Name":"criticalvalue","Value":[50]}
+	],
+	"HitEffect":"sc3d/characters/princess/effects/prefabs/vfx_princess_def_atk_hit | 28de9f14-7ab7-b7a8-fa5d-c7e4cb605b94",
+	"TargetAlgorithm":10
+}

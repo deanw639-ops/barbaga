@@ -1,0 +1,10 @@
+{
+	"NameTID":"TID_AUGMENT_PANDORA_BENCH_TITLE",
+	"DescTID":"TID_AUGMENT_PANDORA_BENCH_DES",
+	"Icon":"sc/ui_autochess_icons/augment_icon_pandora_bench | 49e9c85e-c333-43d4-88b3-6bcebdeb0561",
+	"Weight":20,
+	"Rules":[
+		{"RuleType":2,"FlowAsset":"logic/autochess/augments/augment_basic/pandora_bench/augment_pandora_bench_flow | 7c56ba3f-08ec-3722-28bb-37c539dd0f8c"},
+		{"RuleType":4,"AttributeName":"NoAutoFillBenchSlots","AttributeValueType":1,"AttributeValue":{"Value":[4]}}
+	]
+}

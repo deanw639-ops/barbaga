@@ -1,0 +1,32 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"pltf_wooden",
+				"pos":[0,0,0.06],
+				"rot":[0,0,0],
+				"scl":[1.5,1.5,1.5],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/props/platform/model/pltf_sliver | ec79f249-e25a-a859-62d1-6dd431e5d2b9"}]
+			},
+			{
+				"name":"Node",
+				"pos":[0,0,0],
+				"rot":[-63.600006,180,71.19999],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":4,
+						"Color":{"r":255,"g":255,"b":255,"a":255},
+						"Ambient":{"r":25,"g":25,"b":25,"a":25}
+					}
+				]
+			}
+		]
+	}
+}

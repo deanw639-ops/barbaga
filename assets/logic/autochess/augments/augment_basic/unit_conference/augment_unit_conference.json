@@ -1,0 +1,1 @@
+{"NameTID":"TID_AUGMENT_UNIT_CONFERENCE_TITLE","DescTID":"TID_AUGMENT_UNIT_CONFERENCE_DES","Icon":"sc/ui_autochess_icons/augment_icon_huddle_up | 49e9c85e-9bef-4152-a382-97e6602520d5","Weight":40,"Rules":[{"RuleType":2,"FlowAsset":"logic/autochess/augments/augment_basic/unit_conference/augment_unit_conference_flow | 7c56ba3f-36e0-a262-d64f-4f85ab14a1ed"}]}

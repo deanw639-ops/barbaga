@@ -1,0 +1,56 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"AttackWaveup",
+			"Animation":"sc3d/characters/knight/animation/chr_knight_attack01 | ec79f249-dcea-7595-1cd8-5b60df75e030",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":0,
+			"EndFrame":18,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_knight/unit_merge_tactics_knight_atk | 0e32651a-48b1-bf6c-e815-8166f9cc734d"}]
+		},
+		{"Type":"AnimClip","Name":"AttackWavedown","Animation":"sc3d/characters/knight/animation/chr_knight_attack01 | ec79f249-dcea-7595-1cd8-5b60df75e030","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":19,"EndFrame":38},
+		{"Type":"AnimClip","Name":"BasicIdle","Animation":"sc3d/characters/knight/animation/chr_knight_basic_idle | ec79f249-40d7-70bc-206b-7fec551c16c2","TransInTime":0.2,"TransOutTime":0.2},
+		{"Type":"AnimClip","Name":"DizzyStart","Animation":"sc3d/characters/knight/animation/chr_knight_dizzy | ec79f249-1238-b6dd-d2a2-19d6334e86fc","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":12},
+		{
+			"Type":"AnimClip",
+			"Name":"VictoryStart",
+			"Animation":"sc3d/characters/knight/animation/chr_knight_victory | ec79f249-be89-7519-be76-ee8ad16a7a29",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":0,
+			"EndFrame":69,
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/victory/vfx_general_victory | 28de9f14-4b74-b619-0b3e-9c56a51ba46d","NotLooped":true}]
+		},
+		{"Type":"AnimClip","Name":"Walk","Loop":true,"Animation":"sc3d/characters/knight/animation/chr_knight_walk | ec79f249-6750-7183-0760-cfaa7cf802b8","TransInTime":0.2,"TransOutTime":1},
+		{"Type":"AnimClip","Name":"Skill","Animation":"sc3d/characters/knight/animation/chr_knight_skill | ec79f249-c9ab-7da8-09e0-863e96852c67","TransInTime":0.2,"TransOutTime":0.2},
+		{
+			"Type":"AnimClip",
+			"Name":"DizzyLoop",
+			"Loop":true,
+			"Animation":"sc3d/characters/knight/animation/chr_knight_dizzy | ec79f249-1238-b6dd-d2a2-19d6334e86fc",
+			"BaseSpeed":0.4,
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":13,
+			"EndFrame":30
+		},
+		{"Type":"AnimClip","Name":"IdleBreak","Animation":"sc3d/characters/knight/animation/chr_knight_idle_break | ec79f249-85d2-372f-25b7-e02ca311a494","TransInTime":0.1,"TransOutTime":0.1},
+		{"Type":"AnimClip","Name":"InAir","Loop":true,"Animation":"sc3d/characters/knight/animation/chr_knight_basic_idle | ec79f249-40d7-70bc-206b-7fec551c16c2","StartFrame":0,"EndFrame":0},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop",
+			"Animation":"sc3d/characters/knight/animation/chr_knight_drop | ec79f249-b965-6959-99c0-d819240278dd",
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/buy/vfx_general_buy | 28de9f14-8f86-6fe5-4f32-c48bf8deb2d8","NotLooped":true},{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_knight/unit_merge_tactics_knight_drop | 0e32651a-4bd3-2337-abff-39879f893f0d"}]
+		},
+		{"Type":"Random","Name":"Idle","Loop":true,"SubStates":["BasicIdle"]},
+		{"Type":"Random","Name":"Prepare","Loop":true,"SubStates":["BasicIdle","BasicIdle","BasicIdle","IdleBreak","BasicIdle","BasicIdle"]},
+		{"Type":"AnimClip","Name":"VictoryLoop","Loop":true,"Animation":"sc3d/characters/knight/animation/chr_knight_victory | ec79f249-be89-7519-be76-ee8ad16a7a29","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":70,"EndFrame":100},
+		{"Type":"AnimClip","Name":"Run","Loop":true,"Animation":"sc3d/characters/knight/animation/chr_knight_run | ec79f249-8336-7311-03a7-a2be3f695c9d","BaseSpeed":1.2,"TransInTime":0.2,"TransOutTime":0.2},
+		{"Type":"Sequence","Name":"Attack","SubStates":["AttackWaveup","AttackWavedown"]},
+		{"Type":"Sequence","Name":"Victory","SubStates":["VictoryStart","VictoryLoop"]},
+		{"Type":"Sequence","Name":"Dizzy","SubStates":["DizzyStart","DizzyLoop"]}
+	],
+	"DefaultState":"Prepare"
+}

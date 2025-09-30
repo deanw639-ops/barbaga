@@ -1,0 +1,82 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_ground_normal",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/undead/particles/ps_trait_undead_curse_ground_normal | 21fb952f-aac9-291f-ea9a-49893899ef25","Basis":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_ground_normal_start",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/undead/particles/ps_trait_undead_curse_ground_normal_start | 21fb952f-5e51-2907-3e3b-f310e6b81894","Basis":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_smoke",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/undead/particles/ps_trait_undead_curse_smoke | 21fb952f-1a57-7428-3afd-0bef9e9f5b56","Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_smoke_start",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/undead/particles/ps_trait_undead_curse_smoke_start | 21fb952f-ea0a-ff2b-4a1a-bda0f7690581","Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_glow_normal",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/undead/particles/ps_trait_undead_curse_glow_normal | 21fb952f-d789-ecf2-7742-c12cf297933e","Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_glow_normal_start",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/undead/particles/ps_trait_undead_curse_glow_normal_start | 21fb952f-969b-fc24-36d1-f1e36f4fdaa2","Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_soul",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/undead/particles/ps_trait_undead_curse_soul | 21fb952f-b874-7cd8-b88d-82f03bb4ac5f","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_soul_start",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/undead/particles/ps_trait_undead_curse_soul_start | 21fb952f-888a-a245-0857-fd8afb413edb","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_glow_add",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/undead/particles/ps_trait_undead_curse_glow_add | 21fb952f-134a-fe9c-53f6-b1dd8abe238d","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_glow_add_start",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/undead/particles/ps_trait_undead_curse_glow_add_start | 21fb952f-5b96-6299-3bce-9dcf420cbda1","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

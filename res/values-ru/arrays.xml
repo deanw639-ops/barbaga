@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="error_details">
+        <item>недоступен (80)</item>
+        <item>подпись данных недействительна (81)</item>
+        <item>возвращены некорректные данные (82)</item>
+        <item>доступ запрещен (83)</item>
+        <item>технический перерыв (84)</item>
+        <item>не найдено (85)</item>
+        <item>не удалось определить адрес хоста (5003)</item>
+    </string-array>
+    <string-array name="loading_sources">
+        <item>&lt;b>Основной сервер&lt;/b></item>
+        <item>&lt;b>Дополнительный сервер&lt;/b></item>
+        <item>&lt;b>Локальный кэш&lt;/b></item>
+    </string-array>
+</resources>

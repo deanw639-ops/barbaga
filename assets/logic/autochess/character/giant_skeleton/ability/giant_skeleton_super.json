@@ -1,0 +1,10 @@
+{
+	"description":"TID_SUPER_SET_1_GIANT_SKELETON_DES",
+	"GrowthTitles":["TID_AUTOCHESS_SUPER_ATTR_ABILITYDMG_TITLE","TID_AUTOCHESS_SUPER_ATTR_AREA_TITLE"],
+	"GrowthAttrNames":["damage","area"],
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/giant_skeleton/ability/giant_skeleton_super_flow | d88fcdc1-b7db-b08a-178c-06034aff1a79",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"Attributes":[{"Name":"area","Value":[1,1,2,4]}],
+	"AttributeOverrides":[{"Name":"damage","Value":[300,400,500,1000]},{"Name":"energycost","Value":[90]}]
+}

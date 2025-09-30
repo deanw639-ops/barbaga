@@ -1,0 +1,1 @@
+{"NameTID":"TID_AUGMENT_THORNWALL_TITLE","DescTID":"TID_AUGMENT_THORNWALL_DES","Icon":"sc/ui_autochess_icons/augment_icon_ouch | 49e9c85e-f68f-4ba2-8495-b3e9e197aa6b","Weight":20,"Rules":[{"RuleType":2,"FlowAsset":"logic/autochess/augments/augment_basic/thornwall/augment_thornwall_flow | 7c56ba3f-713d-2028-f189-6917226978db"}]}

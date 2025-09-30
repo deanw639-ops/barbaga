@@ -1,0 +1,33 @@
+{
+	"anims":{
+		"nodes":["bg_grp/bg_highlight","img_placeholder"],
+		"data":[
+			{
+				"anims":[
+					{
+						"prop":"hidden",
+						"value":{
+							"_v":{
+								"timelineValue":{"keys":[{"e":0.5,"c":1},{"s":0.5,"e":0.5}]}
+							}
+						}
+					}
+				]
+			},
+			{
+				"anims":[
+					{
+						"prop":"alpha",
+						"value":{
+							"_v":{
+								"timelineValue":{"keys":[{"e":0.5,"c":0.5},{"s":0.5,"e":0.5,"c":1}]}
+							}
+						}
+					}
+				]
+			}
+		]
+	},
+	"labels":[[0,"dark"],[0.5,"highlight"]],
+	"total_time":0.5
+}

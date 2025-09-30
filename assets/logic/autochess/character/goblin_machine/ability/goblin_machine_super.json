@@ -1,0 +1,16 @@
+{
+	"description":"TID_SUPER_SET_1_GOBLIN_MACHINE_DES",
+	"GrowthTitles":["TID_AUTOCHESS_SUPER_ATTR_ABILITYDMG_TITLE"],
+	"GrowthAttrNames":["TID_AUTOCHESS_SUPER_ATTR_TARGET_TITLE"],
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/goblin_machine/ability/goblin_machine_super_flow | d88fcdc1-b050-7dc9-90b7-cecbdcec3d2b",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"AttributeOverrides":[
+		{"Name":"damage","Value":[600,700,1000,3000]},
+		{"Name":"range","Value":[8]},
+		{"Name":"energycost","Value":[90]},
+		{"Name":"targetcount","Value":[1,1,1,6]}
+	],
+	"HitEffect":"sc3d/characters/goblinmachine/effect/prefabs/vfx_goblinmachine_def_super_hit | 28de9f14-d1ce-aa4d-3104-db20d871de58",
+	"TargetAlgorithm":1
+}

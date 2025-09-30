@@ -1,0 +1,31 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_ring",
+				"pos":[0,0,1],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/duo/particles/ps_trait_duo_buff_shield_end | 21fb952f-6883-bcc0-8826-227a8d994d4f","FollowScale":true,"Layer":1}]
+			},
+			{
+				"name":"vfx_chain",
+				"pos":[0,26113644e-13,1],
+				"rot":[0,0,-90],
+				"scl":[1,1,1],
+				"components":[
+					{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/effects/mesh/ring/sm_ring_03 | ec79f249-256b-b6dc-a5c7-59c1e3176ebf","Geometries":[{"Name":"sm_ring_03","MaterialOverride":"sc3d/effects/traits/duo/materials/mat_trait_duo_buff_chain | c0cd0c6d-0030-6637-a06d-9ca654f6e8bb"}]}
+				]
+			}
+		],
+		"components":[
+			{"objectType":5005},
+			{"objectType":5014,"timelines":[{"name":"vfx_trait_duo_buff_end_timeline","asset":"sc3d/effects/traits/duo/buff/vfx_trait_duo_buff_end_timeline | 0644802f-a8e1-f0a2-2811-621dcf5d3d41"}],"defaultTimeline":"vfx_trait_duo_buff_end_timeline"}
+		]
+	}
+}

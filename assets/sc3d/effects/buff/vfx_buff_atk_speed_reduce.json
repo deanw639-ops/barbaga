@@ -1,0 +1,19 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_drop",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/archer/effect/particles/ps_archer_def_super_debuff_drop | 21fb952f-571d-babb-9749-fbef2e2dadbd","Layer":1}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

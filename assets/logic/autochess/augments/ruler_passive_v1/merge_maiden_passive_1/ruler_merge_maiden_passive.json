@@ -1,0 +1,7 @@
+{
+	"NameTID":"TID_RULER_MERGE_MAIDEN_PASSIVE_TITLE",
+	"DescTID":"TID_RULER_MERGE_MAIDEN_PASSIVE_DES",
+	"Icon":"sc/ui_autochess_icons/ruler_ability_merge_maiden_in_game | 49e9c85e-15b8-46de-8723-7bba764207a3",
+	"IconLarge":"sc/ui_autochess_icons/ruler_ability_merge_maiden | 49e9c85e-8395-4977-adfa-9a4f9890b2a1",
+	"Rules":[{"AttributeName":"MergeBonusElixir","AttributeValue":{"Value":1,"IsBonus":true}}]
+}

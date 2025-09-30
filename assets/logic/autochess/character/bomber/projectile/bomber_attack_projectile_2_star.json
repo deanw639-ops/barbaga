@@ -1,0 +1,20 @@
+{
+	"components":[
+		{"_c":"Transform"},
+		{
+			"_c":"Projectile",
+			"ProjType":3,
+			"ProjFlowRef":"logic/autochess/character/bomber/projectile/bomber_attack_projectile_flow | d88fcdc1-0d65-b355-ad40-6c8d8078d602",
+			"MoveSpeed":400,
+			"Radius":5,
+			"Gravity":200,
+			"ArcHeight":2000,
+			"BounceCount":2,
+			"BounceDis":2000,
+			"BounceAttenuation":20,
+			"CheckCollision":true
+		},
+		{"_c":"Display","Prefab":"sc3d/characters/bomber/pjt_prefab_bomber | 28de9f14-7268-ba3d-52af-68d47bcd4fe8"},
+		{"_c":"CircleCollision","Radius":500}
+	]
+}

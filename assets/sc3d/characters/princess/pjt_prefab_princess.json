@@ -1,0 +1,57 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_headglow",
+				"pos":[0,-0.49211863,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/princess/effects/particles/ps_princess_def_atk_pjt_glow | 21fb952f-24a9-fee0-8429-0f81a5e84c58","Offset":[0,0,0]}]
+			},
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1.4,1.4000001,1.4000001],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/characters/princess/model/pjt_princess_rig | ec79f249-0ea7-6c5e-4e4b-8d9c599453cc"},{"objectType":5003,"AsmAsset":"sc3d/characters/princess/animation/asm_pjt_princess | defe63bc-7ee3-ef92-7eb6-3e69bc9c5872"}]
+			},
+			{
+				"name":"vfx_spark",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/princess/effects/particles/ps_princess_def_atk_pjt_spark | 21fb952f-dff6-3040-dfe1-4e1ac0c2c1d7","FollowAngle":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_fire_01",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/princess/effects/particles/ps_princess_def_atk_pjt_fire_01 | 21fb952f-74d4-b983-7465-abe080800cad","FollowAngle":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_fire_02",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/princess/effects/particles/ps_princess_def_atk_pjt_fire_02 | 21fb952f-1efc-684f-de38-ab5142ddc4ed","FollowAngle":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_headglow_add",
+				"pos":[0,-0.49211863,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/princess/effects/particles/ps_princess_def_atk_pjt_glow_add | 21fb952f-e16c-bc91-c1c3-f631590fabb2","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[
+			{"objectType":5005},
+			{"objectType":5013,"DelayEntries":[{"NodePath":"vfx_spark","DelayTime":0.4},{"NodePath":"vfx_fire_01","DelayTime":0.4},{"NodePath":"vfx_fireglow","DelayTime":0.4}]}
+		]
+	}
+}

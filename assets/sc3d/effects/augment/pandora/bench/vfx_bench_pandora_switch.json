@@ -1,0 +1,55 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_backglow",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/augment/pandora/bench/particles/ps_bench_pandora_switch_backglow | 21fb952f-00f0-a3b5-c056-080d0a9581e3","Offset":[0,0,0.7]}]
+			},
+			{
+				"name":"vfx_spark",
+				"pos":[0,0,0.7],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/effects/augment/pandora/bench/particles/ps_bench_pandora_switch_spark | 21fb952f-062a-3a40-26f6-83837cdd98df","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_impact",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/augment/pandora/bench/particles/ps_bench_pandora_switch_impact | 21fb952f-2ab4-e8c1-0a26-24b8ebe90d1a","Layer":1,"Offset":[0,0,0.7]}]
+			},
+			{
+				"name":"vfx_shockwave",
+				"pos":[0,0,0.7],
+				"rot":[0,0,0],
+				"scl":[1.3,1.3,4.5],
+				"components":[
+					{"objectType":5001,"MinDeviceCap":2,"ShadowVisible":true,"Model":"sc3d/effects/mesh/ring/sm_ring_cy_01 | ec79f249-c403-66cf-a421-a69826882084","Geometries":[{"Name":"sm_ring_cy_01","MaterialOverride":"sc3d/effects/augment/pandora/bench/materials/mat_bench_pandora_switch_shockwave | c0cd0c6d-0bdd-7512-4b0f-f7c7f29bf6d0"}]}
+				]
+			},
+			{
+				"name":"vfx_shockwave_add",
+				"pos":[0,0,0.7],
+				"rot":[0,0,0],
+				"scl":[1.3000168,1.2999325,4.5],
+				"components":[
+					{"objectType":5001,"MinDeviceCap":1,"ShadowVisible":true,"Model":"sc3d/effects/mesh/ring/sm_ring_cy_01 | ec79f249-c403-66cf-a421-a69826882084","Geometries":[{"Name":"sm_ring_cy_01","MaterialOverride":"sc3d/effects/augment/pandora/bench/materials/mat_bench_pandora_switch_shockwave_add | c0cd0c6d-ba1f-fa02-3a30-df41c2fd82a9"}]}
+				]
+			}
+		],
+		"components":[
+			{"objectType":5005},
+			{"objectType":5014,"timelines":[{"name":"vfx_bench_switch_timeline","asset":"sc3d/effects/augment/pandora/bench/vfx_bench_pandora_switch_timeline | 0644802f-5174-e76f-11ef-73849d853ac9"}]},
+			{"objectType":5016,"TimelineName":"vfx_bench_switch_timeline"}
+		]
+	}
+}

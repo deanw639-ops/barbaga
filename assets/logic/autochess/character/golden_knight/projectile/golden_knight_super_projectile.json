@@ -1,0 +1,1 @@
+{"components":[{"_c":"Projectile","ProjFlowRef":"logic/autochess/character/golden_knight/projectile/golden_knight_super_projectile_flow | d88fcdc1-2a23-3988-aa35-4dc349f236f1","MoveSpeed":1500,"Radius":1000,"MaxRange":-1,"CheckCollision":true,"CollideWithTargetOnly":true}]}

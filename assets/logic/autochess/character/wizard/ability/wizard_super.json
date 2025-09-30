@@ -1,0 +1,9 @@
+{
+	"description":"TID_SUPER_SET_1_WIZARD_DES",
+	"GrowthTitles":["TID_AUTOCHESS_SUPER_ATTR_ABILITYDMG_TITLE"],
+	"GrowthAttrNames":["damage"],
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/wizard/ability/wizard_attack_flow | d88fcdc1-e41d-f130-6424-a68a7673b318",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"AttributeOverrides":[{"Name":"damage","Value":[300,450,600,1000]},{"Name":"range","Value":[8]},{"Name":"energycost","Value":[60]}]
+}

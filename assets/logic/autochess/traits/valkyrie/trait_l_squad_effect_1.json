@@ -1,0 +1,33 @@
+{
+	"r":{
+		"name":"trait_valkyrie_effect_1",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[328,584],"m_nextNodeID":-1}},
+			{
+				"type":1,
+				"obj":{
+					"name":"Condition",
+					"id":1001,
+					"pos":[530,710],
+					"m_trueNodeID":1002,
+					"m_falseNodeID":-1,
+					"conditions":[
+						{"type":4,"obj":{"TraitReq":"logic/autochess/traits/valkyrie/trait_valkyrie | cac04ecf-882f-bb76-c8c3-fa3ed8f2aa9b","CustomTargetVar":{}}}
+					]
+				}
+			},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1002,
+					"pos":[690,710],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":4,"node_action_obj":{"m_duration":1000,"m_track":1,"BuffAsset":"logic/autochess/traits/valkyrie/val_healonkill_buff | f5fa09ea-55f9-fe0a-55dd-66a1076f5d1a","BuffDuration":1000,"CustomTargetVar":{}}}
+					]
+				}
+			},
+			{"type":8,"obj":{"name":"OnKill","id":6000,"pos":[350,710],"m_nextNodeID":1001}}
+		]
+	}
+}

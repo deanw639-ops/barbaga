@@ -1,0 +1,1 @@
+{"NameTID":"TID_AUGMENT_FIRST_FREE_TITLE","DescTID":"TID_AUGMENT_FIRST_FREE_DES","Icon":"sc/ui_autochess_icons/augment_icon_first_free | 49e9c85e-c025-4be0-b083-9f67cc321489","Weight":20,"Rules":[{"RuleType":2,"FlowAsset":"logic/autochess/augments/augment_basic/first_free/augment_first_free_flow | 7c56ba3f-0750-6fe9-27af-f00554ecdb2f"}]}

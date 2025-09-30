@@ -1,0 +1,16 @@
+{
+	"description":"TID_SUPER_SET_1_DART_GOBLIN_DES",
+	"GrowthTitles":["TID_AUTOCHESS_SUPER_ATTR_ABILITYDMG_TITLE","TID_AUTOCHESS_SUPER_ATTR_TARGET_TITLE"],
+	"GrowthAttrNames":["damage","targetcount"],
+	"InheritedTarget":true,
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/dart_goblin/ability/dart_goblin_super_flow | d88fcdc1-d54a-ba08-95f1-a5bd273ad47b",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"AttributeOverrides":[
+		{"Name":"damage","Value":[400,500,800,1200]},
+		{"Name":"range","Value":[4]},
+		{"Name":"energycost","Value":[50]},
+		{"Name":"targetcount","Value":[1,1,1,2]}
+	],
+	"HitEffect":"sc3d/characters/dartgoblin/effect/prefabs/vfx_dartgoblin_def_super_hit | 28de9f14-745d-aadf-3474-25690bec94f0"
+}

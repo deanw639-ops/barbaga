@@ -1,0 +1,18 @@
+{
+	"components":[
+		{"_c":"Ability","AbilityBaseRef":"logic/autochess/character/witch/ability/witch_attack | 9c17865c-b463-bbac-14f2-1ccec8684aff","AbilityBornRef":"logic/autochess/character/witch/ability/witch_born | 9c17865c-9d6c-35d6-bd1a-56841186b9ae","AttackEffect":" | 5819723e-9940-0844-d9e1-7d7aa0f728e9"},
+		{"_c":"AutoChessMovement"},
+		{"_c":"Behavior","FSMData":"logic/autochess/fsm/shared/normal_character | d81930b5-4f30-e469-af4a-636df46a895f"},
+		{"_c":"Hitpoint"},
+		{"_c":"Transform"},
+		{"_c":"AutoChessUnit","Tid":"TID_AUTOCHESS_SET_1_WITCH","Icon":"sc/ui_autochess_icons/ac_witch | 49e9c85e-6127-40c8-a5b7-3f699d04fb31","Traits":["logic/autochess/traits/undead/trait_undead | cac04ecf-d941-6f0a-790a-2207615ef3ff","logic/autochess/traits/violet/trait_violet | cac04ecf-c828-a5aa-e8cc-e8c9dfaebf4f"]},
+		{"_c":"Buff"},
+		{
+			"_c":"Attribute",
+			"AttributeSheet":"logic/autochess/battle_rule/autochess_unit_attributes | ca8ffa0e-668e-7a3b-2682-12f8d3ddf546",
+			"AttributeOverrides":[{"Name":"movespeed","Value":[3000]},{"Name":"curhp","Value":[545]},{"Name":"maxhp","Value":[545],"LevelUpFactor":180}]
+		},
+		{"_c":"CircleCollision","Radius":500},
+		{"_c":"Display","Prefab":"sc3d/characters/witch/chr_prefab_witch | 28de9f14-12aa-e8f2-b257-bd94e9215947"}
+	]
+}

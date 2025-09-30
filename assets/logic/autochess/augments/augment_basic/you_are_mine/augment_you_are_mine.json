@@ -1,0 +1,1 @@
+{"NameTID":"TID_AUGMENT_YOUAREMINE_TITLE","DescTID":"TID_AUGMENT_YOUAREMINE_DES","Icon":"sc/ui_autochess_icons/augment_icon_you_are_mine | 49e9c85e-1e06-4de3-beb6-d2699b985b66","Weight":20,"Rules":[{"RuleType":2,"FlowAsset":"logic/autochess/augments/augment_basic/you_are_mine/augment_you_are_mine_flow | 7c56ba3f-8140-7a6a-41bb-718c3b3fceb5"}]}

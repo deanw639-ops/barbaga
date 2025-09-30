@@ -1,0 +1,20 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_impact",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.8,0.8,0.8],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/pekka/effect/particles/ps_pekka_def_atk_hit_impact | 21fb952f-4951-e331-49cb-55d230b62561","FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{"name":"vfx_sparks","pos":[0,0,0],"rot":[0,0,0],"scl":[1,1,1]}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

@@ -1,0 +1,57 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"BasicIdle","Animation":"sc3d/characters/dartgoblin/animation/chr_dartgoblin_attack_idle | ec79f249-e714-afbf-0768-d12a5e70e48b","TransInTime":1,"TransOutTime":0.2},
+		{
+			"Type":"AnimClip",
+			"Name":"AttackWavedown",
+			"Animation":"sc3d/characters/dartgoblin/animation/chr_dartgoblin_attack | ec79f249-9841-644a-584c-44db9b6ca54a",
+			"TransOutTime":0.2,
+			"StartFrame":18,
+			"EndFrame":35,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_dart_goblin/unit_merge_tactics_dart_goblin_atk | 0e32651a-3433-32a5-f431-b3bc4be788e9"}]
+		},
+		{"Type":"AnimClip","Name":"AttackWaveup","Animation":"sc3d/characters/dartgoblin/animation/chr_dartgoblin_attack | ec79f249-9841-644a-584c-44db9b6ca54a","TransInTime":0.2,"StartFrame":0,"EndFrame":17},
+		{"Type":"AnimClip","Name":"DizzyStart","Animation":"sc3d/characters/dartgoblin/animation/chr_dartgoblin_dizzy | ec79f249-4439-276b-6417-b91db921199c","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":21},
+		{
+			"Type":"AnimClip",
+			"Name":"VictoryStart",
+			"Animation":"sc3d/characters/dartgoblin/animation/chr_dartgoblin_victory | ec79f249-1364-7682-53c0-6453d9c6eff9",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":0,
+			"EndFrame":59,
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/victory/vfx_general_victory | 28de9f14-4b74-b619-0b3e-9c56a51ba46d","NotLooped":true}]
+		},
+		{"Type":"AnimClip","Name":"VictoryLoop","Loop":true,"Animation":"sc3d/characters/dartgoblin/animation/chr_dartgoblin_victory | ec79f249-1364-7682-53c0-6453d9c6eff9","StartFrame":60,"EndFrame":100},
+		{"Type":"AnimClip","Name":"Walk","Loop":true,"Animation":"sc3d/characters/dartgoblin/animation/chr_dartgoblin_walk | ec79f249-ef9a-332b-af19-dc187127654e","BaseSpeed":1.4,"TransInTime":0.05,"TransOutTime":0.6},
+		{"Type":"Random","Name":"Idle","Loop":true,"SubStates":["BasicIdle"]},
+		{"Type":"Random","Name":"Prepare","Loop":true,"SubStates":["BasicIdle","BasicIdle","BasicIdle","IdleBreak","BasicIdle","BasicIdle","BasicIdle"]},
+		{
+			"Type":"AnimClip",
+			"Name":"DizzyLoop",
+			"Loop":true,
+			"Animation":"sc3d/characters/dartgoblin/animation/chr_dartgoblin_dizzy | ec79f249-4439-276b-6417-b91db921199c",
+			"BaseSpeed":0.7,
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":22,
+			"EndFrame":42
+		},
+		{"Type":"AnimClip","Name":"SkillWavedown","Animation":"sc3d/characters/dartgoblin/animation/chr_dartgoblin_attack | ec79f249-9841-644a-584c-44db9b6ca54a","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":18,"EndFrame":35},
+		{"Type":"AnimClip","Name":"SkillWaveup","Animation":"sc3d/characters/dartgoblin/animation/chr_dartgoblin_attack | ec79f249-9841-644a-584c-44db9b6ca54a","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":17},
+		{"Type":"AnimClip","Name":"IdleBreak","Animation":"sc3d/characters/dartgoblin/animation/chr_dartgoblin_idle_break | ec79f249-425c-f135-e2b6-cb414b9885a6","TransInTime":0.1,"TransOutTime":0.1},
+		{"Type":"AnimClip","Name":"InAir","Loop":true,"Animation":"sc3d/characters/dartgoblin/animation/chr_dartgoblin_drop | ec79f249-ecde-ebd8-6c59-7e9ae04f6d9c","StartFrame":0,"EndFrame":0},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop",
+			"Animation":"sc3d/characters/dartgoblin/animation/chr_dartgoblin_drop | ec79f249-ecde-ebd8-6c59-7e9ae04f6d9c",
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/buy/vfx_general_buy | 28de9f14-8f86-6fe5-4f32-c48bf8deb2d8","NotLooped":true},{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_dart_goblin/unit_merge_tactics_dart_goblin_drop | 0e32651a-17f6-a65d-97cb-124fc967b307"}]
+		},
+		{"Type":"Sequence","Name":"Attack","SubStates":["AttackWaveup","AttackWavedown"]},
+		{"Type":"Sequence","Name":"Skill","SubStates":["SkillWaveup","SkillWavedown"]},
+		{"Type":"Sequence","Name":"Dizzy","SubStates":["DizzyStart","DizzyLoop"]},
+		{"Type":"Sequence","Name":"Victory","SubStates":["VictoryStart","VictoryLoop"]},
+		{"Type":"AnimClip","Name":"AttackIdle","Animation":"sc3d/characters/dartgoblin/animation/chr_dartgoblin_attack_idle | ec79f249-e714-afbf-0768-d12a5e70e48b","TransInTime":1,"TransOutTime":0.2}
+	],
+	"DefaultState":"Prepare"
+}

@@ -1,0 +1,5 @@
+{
+	"SkinName":"mergemaiden_default",
+	"NameTID":"mergemaiden_default",
+	"Entries":[{"FeatureName":"model","Asset":"sc3d/rulers/mergemaiden/default/rul_prefab_mergemaiden | 28de9f14-7287-72d5-f261-b2eaecadecf4"},{"FeatureName":"collection","Asset":"sc3d/rulers/mergemaiden/default/rul_prefab_mergemaiden_collection | 28de9f14-c10e-e964-01cb-0867eb4ea5f0"},{"FeatureName":"ingame_icon","Asset":"sc/ui_autochess_icons/ac_ruler_ingame_merge_maiden | 49e9c85e-2464-4738-b0bc-0aed2a8cf4a6"}]
+}

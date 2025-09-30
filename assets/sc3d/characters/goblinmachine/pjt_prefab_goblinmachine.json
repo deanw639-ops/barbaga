@@ -1,0 +1,61 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1.2,1.2,1.2],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/characters/goblinmachine/model/pjt_battlemachine_rig | ec79f249-3df1-6609-5d48-b3b98727163a"}]
+			},
+			{
+				"name":"vfx_smoke",
+				"pos":[0,0.5292329,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5012,"BoneName":"pjt_tail"},{"objectType":5004,"Particle":"sc3d/characters/goblinmachine/effect/particles/ps_goblinmachine_def_super_smoke | 21fb952f-2daf-35ce-6d46-05c6138f3a61","FollowAngle":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_sparks",
+				"pos":[0,0.5292329,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[
+					{"objectType":5012,"BoneName":"pjt_tail"},
+					{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/goblinmachine/effect/particles/ps_goblinmachine_def_super_sparks | 21fb952f-79bd-2ee0-f9f4-d64c122b74f1","FollowAngle":true,"Layer":1,"Offset":[0,0,0]}
+				]
+			},
+			{
+				"name":"vfx_fire",
+				"pos":[0,0.5292329,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5012,"BoneName":"pjt_tail"},{"objectType":5004,"Particle":"sc3d/characters/goblinmachine/effect/particles/ps_goblinmachine_def_super_fire | 21fb952f-1064-eebe-70ae-bec8893d1262","FollowAngle":true,"Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"light",
+				"pos":[0,0,0],
+				"rot":[-35.399994,0,-54.399967],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":2,
+						"Color":{"r":255,"g":255,"b":255,"a":255},
+						"Ambient":{"r":25,"g":25,"b":25,"a":25}
+					}
+				]
+			}
+		],
+		"components":[
+			{"objectType":5005},
+			{"objectType":5013,"DelayEntries":[{"NodePath":"fire","DelayTime":4},{"NodePath":"vfx_smoke","DelayTime":4}]},
+			{"objectType":5002,"Sound":"soundbanks/unit_merge_tactics_goblin_machine/unit_merge_tactics_goblin_machine_skill_rocket | 0e32651a-10ce-7ebb-70a4-b66ce47fa8d1"}
+		]
+	}
+}

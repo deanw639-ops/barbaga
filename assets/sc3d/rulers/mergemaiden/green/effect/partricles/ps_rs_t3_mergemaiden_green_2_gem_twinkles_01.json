@@ -1,0 +1,36 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":8,
+		"lifetime":[0.37239584,0.11458334,0.6432292,0.8776042,0.7,1.35],
+		"lifetimeJitter":0.25,
+		"mass":1,
+		"spawnPointOffset":{"y":0.1,"z":0.05},
+		"components":[
+			{"__class":"SpawnRate","duration":0.5,"spawnRate":30,"spawnRateJitter":5},
+			{
+				"__class":"SpawnLocation",
+				"spawnShape":2,
+				"spawnMinSize":[0,0.47395834,0.5260417,0.9244792,0.03,0.06],
+				"spawnMaxSize":[0.044270843,0.49739584,0.5416667,0.9088542,0.06,0.09]
+			},
+			{"__class":"SpawnCone","direction":[0,1,0],"directionJitterAngle":20,"velocity":0.6,"velocityJitter":0.2},
+			{"__class":"Deceleration","deceleration":[0.5,0.5,0.5]}
+		]
+	},
+	"render":{
+		"globalScale":0.1,
+		"scale":0.04,
+		"scaleJitter":0.015,
+		"color":[1,1,1],
+		"alpha":[0.34895834,0.059895843,0.5494792,0.9401042,0.8,0.2],
+		"gradient":[{"a":1},{"offset":1,"r":1,"g":1,"b":1,"a":1}],
+		"angle":360,
+		"angleJitter":360,
+		"orientToDirection":true,
+		"trailDuration":1,
+		"trailWidth":1,
+		"blendMode":2
+	},
+	"movieclip":["sc/vfx_autochess/vmc_rs_t3_mergemaiden_green_twinkle | 49e9c85e-8125-4d11-bf26-7ee716a27080"]
+}

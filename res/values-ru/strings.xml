@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="crash_close">Закрыть и отправить</string>
+    <string name="crash_hint">Например: оно вылетает, когда я захожу в меню войн кланов…</string>
+    <string name="crash_message">Кажется, в прошлый раз %1$s неожиданно закрылся из-за ошибки. Вы можете написать подробности, которые бы помогли разработчикам её исправить:</string>
+    <string name="crash_title">Сообщение об ошибке</string>
+    <string name="error_basic">Не удалось запустить %1$s из-за неожиданной ошибки (%2$s). Попробуйте зайти позже.</string>
+    <string name="error_close">Закрыть и выйти</string>
+    <string name="error_detail_generic">неизвестная ошибка (%1$d)</string>
+    <string name="error_device">К сожалению, похоже, вы используете неподдерживаемое устройство или эмулятор. %1$s может работать некорректно. Продолжить?</string>
+    <string name="error_emulator">%1$s не может быть запущен: используемый бинарный транслятор не поддерживается. Если вы используете эмулятор, следуйте инструкциям: https://dnull.xyz/emulator/ru.html</string>
+    <string name="error_force_run">Всё равно запустить</string>
+    <string name="error_loading_failed_end">"Проверьте ваше интернет-соединение и попробуйте снова.
+Если с ним все в порядке, но вы по прежнему получаете эту ошибку, вы можете посетить https://error.nulls.gg для получения дополнительных сведений."</string>
+    <string name="error_loading_failed_start">Не удалось загрузить данные с сервера. Вот некоторые сведения об этой ошибке:</string>
+    <string name="error_maintenance">Технический перерыв. Пожалуйста, попробуй зайти через 15 минут.</string>
+    <string name="error_title">Ошибка</string>
+    <string name="intro"><b>Приватный сервер сделан <a href="#">"Null's Team"</a></b></string>
+    <string name="manage_space_cache">Некоторые файлы игры, подготовленные и оптимизированные для более быстрой загрузки и плавной работы.</string>
+    <string name="manage_space_cache_button">Удалить кэш игры</string>
+    <string name="manage_space_cache_title">Кэш игры</string>
+    <string name="manage_space_everything">Полная очистка данных приложения (в том числе и данных для входа в ваш аккаунт).</string>
+    <string name="manage_space_everything_button">Удалить всё</string>
+    <string name="manage_space_everything_title">Все данные</string>
+    <string name="manage_space_mods">Пользовательские модификации могут быть установлены пользователем и работают аналогично дополнительным патчам ресурсов игры.</string>
+    <string name="manage_space_mods_button">Удалить все модификации</string>
+    <string name="manage_space_mods_button_manage">Управление модификациями…</string>
+    <string name="manage_space_mods_title">Пользовательские модификации</string>
+    <string name="manage_space_patch">Патчи игровых файлов, необходимые для работы игры. При удалении будут скачаны снова при первом запуске.</string>
+    <string name="manage_space_patch_button">Удалить патч ресурсов</string>
+    <string name="manage_space_patch_title">Патч ресурсов игры</string>
+    <string name="manage_space_wildcat">Скрипты, ответственные за корректную работу клиента при подключении к нашему серверу. При удалении будут скачаны снова при первом запуске.</string>
+    <string name="manage_space_wildcat_button">Удалить данные Wildcat</string>
+    <string name="manage_space_wildcat_title">Данные Wildcat</string>
+    <string name="ntc_friend_not_available">Запросы в друзья недоступны на данный момент.</string>
+    <string name="ntc_profile_failure">Профиль игрока недоступен. Попробуйте позже.</string>
+    <string name="ntc_public_profile_cancel">Отмена</string>
+    <string name="ntc_public_profile_continue">Открыть</string>
+    <string name="ntc_public_profile_message">Игрок %s добавил ссылку на профиль в стороннем приложении. Вы хотите открыть его?</string>
+    <string name="ntc_public_profile_not_set">У этого игрока нет связанного профиля.</string>
+    <string name="ntc_qr_scan_close">Понятно</string>
+    <string name="ntc_qr_scan_message">К сожалению, сканирование QR-кодов в приложении пока недоступно. Вы можете использовать системное приложение камеры, либо сторонние приложения-сканеры.</string>
+    <string name="status_bar_notification_info_overflow">>999</string>
+</resources>

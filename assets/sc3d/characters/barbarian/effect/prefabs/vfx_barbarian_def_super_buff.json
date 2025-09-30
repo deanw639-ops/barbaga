@@ -1,0 +1,58 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"palm.02.L",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"children":[
+					{
+						"name":"vfx_aura_01",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"Particle":"sc3d/characters/barbarian/effect/particles/ps_barbarian_def_super_aura_01 | 21fb952f-d683-7811-56ba-0d17cf35260e","Layer":1,"SimulationSpace":1,"Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_glow_02",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/barbarian/effect/particles/ps_barbarian_def_super_aura_02 | 21fb952f-cb2b-782f-abf9-aabc25f69703","SimulationSpace":1,"Offset":[0,0,0]}]
+					}
+				],
+				"components":[{"objectType":5012,"BoneName":"palm.02.L"}]
+			},
+			{
+				"name":"palm.02.R",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"children":[
+					{
+						"name":"vfx_aura_03",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"Particle":"sc3d/characters/barbarian/effect/particles/ps_barbarian_def_super_aura_01 | 21fb952f-d683-7811-56ba-0d17cf35260e","Layer":1,"SimulationSpace":1,"Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_glow_04",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/barbarian/effect/particles/ps_barbarian_def_super_aura_02 | 21fb952f-cb2b-782f-abf9-aabc25f69703","SimulationSpace":1,"Offset":[0,0,0]}]
+					}
+				],
+				"components":[{"objectType":5012,"BoneName":"palm.02.R"}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

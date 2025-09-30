@@ -1,0 +1,3 @@
+{
+	"components":[{"_c":"Transform"},{"_c":"Projectile","ProjFlowRef":"logic/autochess/character/musketeer/projectile/musketeer_super_projectile_flow | d88fcdc1-e002-a302-4041-b69e88aa7ea9","MoveSpeed":1000,"Gravity":200,"ArcHeight":3},{"_c":"Display","Prefab":"sc3d/characters/musketeer/pjt_prefab_musketeer | 28de9f14-58cc-7587-18a3-f14f8cc96bbe"}]
+}

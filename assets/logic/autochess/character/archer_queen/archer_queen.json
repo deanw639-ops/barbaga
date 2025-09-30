@@ -1,0 +1,18 @@
+{
+	"components":[
+		{"_c":"Ability","AbilityBaseRef":"logic/autochess/character/archer_queen/ability/archer_queen_attack | 9c17865c-0df9-3d8a-ed43-eacec0b06b92","AbilityBornRef":"logic/autochess/character/archer_queen/ability/archer_queen_born | 9c17865c-5bee-31e4-fbe8-1bd81771a15b","AttackEffect":" | 5819723e-9940-0844-d9e1-7d7aa0f728e9"},
+		{"_c":"AutoChessMovement"},
+		{"_c":"Behavior","FSMData":"logic/autochess/fsm/shared/normal_character | d81930b5-4f30-e469-af4a-636df46a895f"},
+		{"_c":"Hitpoint"},
+		{"_c":"Transform"},
+		{"_c":"AutoChessUnit","Tid":"TID_AUTOCHESS_SET_1_ARCHER_QUEEN","Icon":"sc/ui_autochess_icons/ac_archer_queen | 49e9c85e-28c2-4dc1-ba46-2f0ca6f0d414","Traits":["logic/autochess/traits/clan/trait_clan | cac04ecf-b81f-ebd2-f8b7-d21665c82cb1","logic/autochess/traits/l_squad/trait_l_squad | cac04ecf-28ca-202f-88f8-8cc8c129ec55"]},
+		{"_c":"Buff"},
+		{
+			"_c":"Attribute",
+			"AttributeSheet":"logic/autochess/battle_rule/autochess_unit_attributes | ca8ffa0e-668e-7a3b-2682-12f8d3ddf546",
+			"AttributeOverrides":[{"Name":"movespeed","Value":[3000]},{"Name":"curhp","Value":[708]},{"Name":"maxhp","Value":[708],"LevelUpFactor":180}]
+		},
+		{"_c":"CircleCollision","Radius":500},
+		{"_c":"Display","Prefab":"sc3d/characters/archerqueen/chr_prefab_archerqueen | 28de9f14-500f-7ab7-10a4-ee3d75a3089e"}
+	]
+}

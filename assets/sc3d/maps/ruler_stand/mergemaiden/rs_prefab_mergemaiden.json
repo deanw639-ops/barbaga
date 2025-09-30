@@ -1,0 +1,64 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1.2,1.2,1.2],
+				"components":[
+					{
+						"objectType":5001,
+						"MatLODCap":-1,
+						"MinDeviceCap":-1,
+						"ShadowVisible":true,
+						"Model":"sc3d/maps/ruler_stand/mergemaiden/model/rs_mergemaiden_rig | ec79f249-5567-ad11-b536-8461b8535433",
+						"Geometries":[{"Name":"gem","MaterialOverride":"sc3d/maps/ruler_stand/mergemaiden/materials/mat_gem | c0cd0c6d-e48d-2728-24cf-08aa436a8ff7","GeomIndex":1}]
+					}
+				]
+			},
+			{"name":"ruler_base","pos":[0,0,1.715668],"rot":[0,0,-179.9999],"scl":[1,1,1]},
+			{
+				"name":"Node",
+				"pos":[0,0,0],
+				"rot":[-56.99994,0,141.99988],
+				"scl":[0.99999994,0.99999964,0],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":2.5,
+						"Color":{"r":150,"g":150,"b":150,"a":255},
+						"Ambient":{"r":87,"g":87,"b":87,"a":25}
+					}
+				]
+			},
+			{
+				"name":"spirit",
+				"pos":[0,0,0],
+				"rot":[0,0,-179.99991],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5001,
+						"MatLODCap":-1,
+						"MinDeviceCap":-1,
+						"ShadowVisible":true,
+						"Model":"sc3d/maps/ruler_stand/mergemaiden/model/rs_littlespirit_rig | ec79f249-ecc7-ab18-4cb4-65fb7743a74c",
+						"Geometries":[
+							{"Name":"LittleSpiritDragon__LOD1","MaterialOverride":"sc3d/maps/ruler_stand/mergemaiden/materials/mat_littlespirit | c0cd0c6d-a216-3021-028a-2ec73d2c58be","GeomIndex":2},
+							{"Name":"LittleSpiritDragon__LOD1.002","MaterialOverride":"sc3d/maps/ruler_stand/mergemaiden/materials/mat_littlespirit | c0cd0c6d-a216-3021-028a-2ec73d2c58be","GeomIndex":3},
+							{"Name":"Eyes_LOD1","MaterialOverride":"sc3d/maps/ruler_stand/mergemaiden/materials/mat_littlespirit_eye | c0cd0c6d-8d60-a48f-0df6-27a0ca7b422e"},
+							{"Name":"Eyes_LOD1.002","MaterialOverride":"sc3d/maps/ruler_stand/mergemaiden/materials/mat_littlespirit_eye | c0cd0c6d-8d60-a48f-0df6-27a0ca7b422e","GeomIndex":1}
+						]
+					},
+					{"objectType":5003,"AsmAsset":"sc3d/maps/ruler_stand/mergemaiden/animation/asm_littlespirit | defe63bc-2d06-a4a5-ede4-e663215d09a5"}
+				]
+			}
+		]
+	}
+}

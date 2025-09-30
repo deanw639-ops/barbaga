@@ -1,0 +1,15 @@
+{
+	"description":"TID_SKILL_SET_1_SPEAR_GOBLIN_DES",
+	"InheritedTarget":true,
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/spear_goblin/ability/spear_goblin_attack_flow | d88fcdc1-2022-21e1-e01f-86ae22e9c38b",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"AttributeOverrides":[
+		{"Name":"damage","Value":[130],"LevelUpFactor":160},
+		{"Name":"speed","Value":[60]},
+		{"Name":"range","Value":[3]},
+		{"Name":"criticalrate","Value":[15]},
+		{"Name":"criticalvalue","Value":[50]}
+	],
+	"HitEffect":"sc3d/characters/speargoblin/effects/prefabs/vfx_spear_goblin_def_super_hit | 28de9f14-c0c2-33e9-a008-97fb68ae4691"
+}

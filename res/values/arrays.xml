@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="error_details">
+        <item>unavailable (80)</item>
+        <item>signature verification failed (81)</item>
+        <item>unexpected or corrupted response (82)</item>
+        <item>forbidden (83)</item>
+        <item>maintenance (84)</item>
+        <item>not found (85)</item>
+        <item>hostname resolution failed (5003)</item>
+    </string-array>
+    <string-array name="loading_sources">
+        <item>&lt;b>Primary server&lt;/b></item>
+        <item>&lt;b>Secondary server&lt;/b></item>
+        <item>&lt;b>Local cache&lt;/b></item>
+    </string-array>
+</resources>

@@ -1,0 +1,32 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.9,0.9,0.9],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/characters/princess/model/chr_princess_rig_lod1 | ec79f249-0cc6-2935-ec88-9442a43f9542"},{"objectType":5003,"AsmAsset":"sc3d/characters/princess/animation/asm_princess | defe63bc-e769-be81-8780-d7469c544c1a"}]
+			},
+			{
+				"name":"Node",
+				"pos":[0,0,0],
+				"rot":[-44.799988,0,0],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":2,
+						"Color":{"r":255,"g":255,"b":255,"a":255},
+						"Ambient":{"r":25,"g":25,"b":25,"a":25}
+					}
+				]
+			}
+		]
+	}
+}

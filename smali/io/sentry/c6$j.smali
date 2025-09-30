@@ -1,0 +1,14 @@
+.class public interface abstract Lio/sentry/c6$j;
+.super Ljava/lang/Object;
+.source "SentryOptions.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lio/sentry/c6;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "j"
+.end annotation

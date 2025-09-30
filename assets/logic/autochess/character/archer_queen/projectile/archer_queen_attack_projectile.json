@@ -1,0 +1,3 @@
+{
+	"components":[{"_c":"Transform"},{"_c":"Projectile","ProjFlowRef":"logic/autochess/character/archer_queen/projectile/archer_queen_attack_projectile_flow | d88fcdc1-c21f-2609-a23e-36f777c4c671","MoveSpeed":1000,"Gravity":200,"ArcHeight":3},{"_c":"Display","Prefab":"sc3d/characters/archerqueen/pjt_prefab_archerqueen_super | 28de9f14-0900-fcdb-c931-7d6cda16c8e2"}]
+}

@@ -1,0 +1,4 @@
+{
+	"DefaultSkinName":"platform",
+	"Entries":[{"SkinName":"wooden","Asset":"logic/autochess/ruler_platform/wooden | b1b9cb87-92cd-b06c-5299-8ee024477c80"},{"SkinName":"sliver","Asset":"logic/autochess/ruler_platform/silver | b1b9cb87-8d3f-fe1c-2d53-b4ad5d5d05ea"},{"SkinName":"golden","Asset":"logic/autochess/ruler_platform/golden | b1b9cb87-8ca5-7517-4c54-5ab87b5fe4f6"},{"SkinName":"diamond","Asset":"logic/autochess/ruler_platform/diamond | b1b9cb87-51cd-224f-7151-892864a43a17"}]
+}

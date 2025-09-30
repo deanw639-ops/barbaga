@@ -1,0 +1,26 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_hit",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/dartgoblin/effect/particles/ps_dartgoblin_def_super_hit | 21fb952f-bd62-aed7-9dd3-d84ba6732a94","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_particle",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/dartgoblin/effect/particles/ps_dartgoblin_def_super_hit_particle | 21fb952f-2d45-2942-6d95-aee45a06c62a","FollowAngle":true,"Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005},{"objectType":5002,"Sound":"soundbanks/unit_merge_tactics_dart_goblin/unit_merge_tactics_dart_goblin_atk_hit | 0e32651a-6695-ad0d-a672-9a339c0371ab"}]
+	}
+}

@@ -1,0 +1,19 @@
+{
+	"r":{
+		"name":"pekka_passive_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[140,250],"m_nextNodeID":1001}},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1001,
+					"pos":[430,260],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":4,"node_action_obj":{"m_track":1,"BuffAsset":"logic/autochess/character/pekka/buff/pekka_onkill_buff | f5fa09ea-3e20-238a-fec4-5335f63db7d8","BuffDuration":30000,"CustomTargetVar":{}}}
+					]
+				}
+			}
+		]
+	}
+}

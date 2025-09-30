@@ -1,0 +1,33 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_shockwave",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1.35,1.3499057,1],
+				"components":[
+					{"objectType":5001,"MinDeviceCap":1,"ShadowVisible":true,"Model":"sc3d/effects/mesh/ring/sm_ring_01 | ec79f249-9a94-fb91-3a6e-ab4796607dae","Geometries":[{"Name":"sm_ring_01","MaterialOverride":"sc3d/effects/traits/violet/materials/mat_trait_violet_acitve_shockwave | c0cd0c6d-2ab7-36ab-6ab8-0ed3bdc6e86e"}]},
+					{"objectType":5015,"Lifetime":1}
+				]
+			},
+			{
+				"name":"vfx_explosion",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/violet/particles/ps_trait_violet_buff_explosion | 21fb952f-0bdd-2b1b-ebd1-1ad9572e83ab","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[
+			{"objectType":5005},
+			{"objectType":5014,"timelines":[{"name":"trait_violet_buff","asset":"sc3d/effects/traits/violet/buff/vfx_trait_violet_buff_timeline | 0644802f-463b-2b39-065a-28571a8496a8"}]},
+			{"objectType":5016,"TimelineName":"trait_violet_buff"}
+		]
+	}
+}

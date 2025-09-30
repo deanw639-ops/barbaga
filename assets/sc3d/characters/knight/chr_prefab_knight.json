@@ -1,0 +1,32 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.8,0.8,0.8],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/characters/knight/model/chr_knight_rig_lod1 | ec79f249-460f-2403-c610-91e6b949671b"},{"objectType":5003,"AsmAsset":"sc3d/characters/knight/animation/asm_knight | defe63bc-4538-a0bb-0520-f1ddf911ab81"}]
+			},
+			{
+				"name":"sun.000",
+				"pos":[0,0,0],
+				"rot":[-80.60001,0,-32.600033],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":3,
+						"Color":{"r":128,"g":128,"b":128},
+						"Ambient":{"r":111,"g":138,"b":114}
+					}
+				]
+			}
+		]
+	}
+}

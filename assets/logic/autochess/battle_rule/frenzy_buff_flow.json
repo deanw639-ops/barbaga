@@ -1,0 +1,34 @@
+{
+	"r":{
+		"name":"frenzy_buff_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[430,360],"m_nextNodeID":1001}},
+			{
+				"obj":{
+					"name":"dmgup",
+					"id":1001,
+					"pos":[620,360],
+					"m_nextNodeID":1002,
+					"node_actions":[
+						{"node_action_type":3,"node_action_obj":{"m_duration":1000,"m_track":1,"ModifyAttrName":"abi_attack_speed","modifyvalue":{"Value":100},"modifierId":{},"ModifyValueType":"BonusPercent"}},
+						{"node_action_type":3,"node_action_obj":{"m_duration":1000,"m_track":2,"ModifyAttrName":"abi_attack_damage","modifyvalue":{"Value":100},"modifierId":{},"ModifyValueType":"BonusPercent"}},
+						{"node_action_type":3,"node_action_obj":{"m_duration":1000,"m_track":3,"ModifyAttrName":"abi_death_damage","modifyvalue":{"Value":100},"modifierId":{},"ModifyValueType":"BonusPercent"}},
+						{"node_action_type":4,"node_action_obj":{"m_duration":100,"m_track":4,"BuffAsset":"logic/autochess/battle_rule/frenzy_buff_stun_speed_up_buff | f5fa09ea-8d0a-78e0-6dba-a0da18615269","BuffDuration":-1,"CustomTargetVar":{}}},
+						{"node_action_type":4,"node_action_obj":{"m_duration":100,"m_track":5,"BuffAsset":"logic/autochess/battle_rule/frenzy_buff_invisible_speed_up_buff | f5fa09ea-79b5-3976-b9b9-41e5f79bac91","BuffDuration":-1,"CustomTargetVar":{}}}
+					]
+				}
+			},
+			{
+				"obj":{
+					"name":"antiheal",
+					"id":1002,
+					"pos":[810,360],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":3,"node_action_obj":{"m_duration":1000,"m_track":1,"ModifyAttrName":"attr_healpct","modifyvalue":{"Value":-66},"modifierId":{},"ModifyValueType":"BonusValue"}}
+					]
+				}
+			}
+		]
+	}
+}

@@ -1,0 +1,71 @@
+{
+	"r":{
+		"name":"trait_duo_effect_1",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[110,170],"m_nextNodeID":-1}},
+			{
+				"type":1,
+				"obj":{
+					"name":"ConditionNode",
+					"id":1001,
+					"pos":[400,260],
+					"m_trueNodeID":1003,
+					"m_falseNodeID":-1,
+					"conditions":[
+						{"type":4,"obj":{"TraitReq":"logic/autochess/traits/duo/trait_duo | cac04ecf-8243-b1c3-4278-192b26027456","CustomTargetVar":{}}}
+					]
+				}
+			},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1002,
+					"pos":[1070,260],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":4,"node_action_obj":{"m_track":1,"BuffAsset":"logic/autochess/traits/duo/trait_duo_immune_buff | f5fa09ea-7d3a-b15b-fdaf-2f1405e96b54","BuffDuration":12000,"TargetType":2,"CustomTargetVar":{"VariableName":"unit"}}}
+					]
+				}
+			},
+			{
+				"type":6,
+				"obj":{
+					"name":"ForEachInRange",
+					"id":1003,
+					"pos":[620,260],
+					"ExecNodeID":1004,
+					"EndNodeID":-1,
+					"LoopVariable":"unit",
+					"Range":"logic/autochess/ranges/circle_1 | 39ddd5c6-e3e0-280c-6377-bf17b8189bb6",
+					"Filter":"logic/autochess/filter/ally_all | 3508bc9a-b252-aef3-12c2-73ec29ccda32",
+					"CenterVar":{}
+				}
+			},
+			{
+				"type":1,
+				"obj":{
+					"name":"Condition",
+					"id":1004,
+					"pos":[860,260],
+					"m_trueNodeID":1002,
+					"m_falseNodeID":1005,
+					"conditions":[
+						{"type":4,"obj":{"TraitReq":"logic/autochess/traits/duo/trait_duo | cac04ecf-8243-b1c3-4278-192b26027456","CheckCustomTarget":true,"CustomTargetVar":{"VariableName":"unit"}}}
+					]
+				}
+			},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1005,
+					"pos":[1090,340],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":4,"node_action_obj":{"m_track":1,"BuffAsset":"logic/autochess/traits/duo/trait_duo_immune_buff | f5fa09ea-7d3a-b15b-fdaf-2f1405e96b54","BuffDuration":6000,"TargetType":2,"CustomTargetVar":{"VariableName":"unit"}}}
+					]
+				}
+			},
+			{"type":4,"obj":{"name":"OnBattleStartNode","id":4000,"pos":[110,260],"m_nextNodeID":1001}}
+		]
+	}
+}

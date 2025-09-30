@@ -1,0 +1,27 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"root_vfx",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"children":[
+					{
+						"name":"vfx_clap",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"Particle":"sc3d/rulers/king/default/effect/particles/ps_rs_t4_king_def_clap | 21fb952f-2393-748e-835d-ac37fa827b7f","Layer":1,"Offset":[0.45,-1,1.4]}]
+					}
+				]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

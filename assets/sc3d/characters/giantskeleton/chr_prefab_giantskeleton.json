@@ -1,0 +1,32 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/characters/giantskeleton/model/chr_giantskeleton_rig_lod1 | ec79f249-382c-7d55-38a3-9840b9c4cfad"},{"objectType":5003,"AsmAsset":"sc3d/characters/giantskeleton/animation/asm_giantskeleton | defe63bc-4118-6de5-0142-df2c1a485215"}]
+			},
+			{
+				"name":"Node",
+				"pos":[0,0,0],
+				"rot":[-57.200043,0,70.799995],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":3,
+						"Color":{"r":137,"g":137,"b":137,"a":255},
+						"Ambient":{"r":26,"g":33,"b":63,"a":25}
+					}
+				]
+			}
+		]
+	}
+}

@@ -1,0 +1,6 @@
+{
+	"TID":"TID_TRAIT_BRAWLER",
+	"DescTID":"TID_TRAIT_BRAWLER_DES",
+	"Icon":"sc/ui_trait_icon/trait_icon_brawler | 49e9c85e-abd6-433d-afc8-1e985af37bee",
+	"Tiers":[{"DescTid":"TID_TRAIT_BRAWLER_DES_A","MinUnits":2,"UnitEffects":["logic/autochess/traits/brawler/trait_brawler_effect_1 | d88fcdc1-7682-2db4-f672-2da2ab9a56e5"],"ActivationVfx":"sc3d/effects/traits/brawler/activation/vfx_trait_brawler_active | 28de9f14-1406-ada6-3454-6db8f9334dff"},{"DescTid":"TID_TRAIT_BRAWLER_DES_B","MinUnits":4,"UnitEffects":["logic/autochess/traits/brawler/trait_brawler_effect_2 | d88fcdc1-888a-eef2-e872-03a36f6e8d9e"],"ActivationVfx":"sc3d/effects/traits/brawler/activation/vfx_trait_brawler_active | 28de9f14-1406-ada6-3454-6db8f9334dff"}]
+}

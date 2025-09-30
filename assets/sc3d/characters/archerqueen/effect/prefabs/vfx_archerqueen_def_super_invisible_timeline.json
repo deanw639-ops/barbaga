@@ -1,0 +1,27 @@
+{
+	"anims":{
+		"nodes":["vfx_aura"],
+		"data":[
+			{
+				"anims":[
+					{
+						"id":"Model.mat0.mainColor.w",
+						"value":{
+							"_v":{
+								"timelineValue":{
+									"keys":[
+										{"t":1,"e":0.24837413,"lt":1},
+										{"t":1,"s":0.24837413,"e":2,"lf":1,"lt":1},
+										{"t":1,"s":2,"e":2.5,"lf":1},
+										{"s":2.5,"e":2.5}
+									]
+								}
+							}
+						}
+					}
+				]
+			}
+		]
+	},
+	"total_time":2.6
+}

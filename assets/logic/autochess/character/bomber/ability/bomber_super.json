@@ -1,0 +1,16 @@
+{
+	"description":"TID_SUPER_SET_1_BOMBER_DES",
+	"GrowthTitles":["TID_AUTOCHESS_SUPER_ATTR_ABILITYDMG_TITLE"],
+	"GrowthAttrNames":["damage"],
+	"InheritedTarget":true,
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/bomber/ability/bomber_super_flow | d88fcdc1-0132-a1ed-a1a7-8183b711c254",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"AttributeOverrides":[
+		{"Name":"damage","Value":[250,350,500,1000]},
+		{"Name":"range","Value":[8]},
+		{"Name":"energycost","Value":[60]},
+		{"Name":"targetcount","Value":[1]}
+	],
+	"HitEffect":"sc3d/characters/bomber/effect/prefab/vfx_bomber_def_projectile_super_hit_01 | 28de9f14-4229-b83f-a27a-3d1ceaf2c745"
+}

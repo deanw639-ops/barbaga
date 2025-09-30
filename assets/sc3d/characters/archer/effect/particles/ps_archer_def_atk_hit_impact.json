@@ -1,0 +1,14 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":20,
+		"lifetime":0.125,
+		"mass":1,
+		"spawnPointOffset":{"z":0.5},
+		"components":[
+			{"__class":"SpawnBurst","bursts":[{"c":1}]}
+		]
+	},
+	"render":{"globalScale":0.1,"scale":0.15,"color":[1,1,1],"alpha":1,"angleJitter":360,"trailDuration":1,"trailWidth":1},
+	"movieclip":["sc/vfx_autochess/vmc_archer_def_atk_hit | 49e9c85e-b155-436a-b394-3ad77f06438c"]
+}

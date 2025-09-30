@@ -1,0 +1,9 @@
+{
+	"description":"TID_SUPER_SET_1_WITCH_DES",
+	"GrowthAttrNames":["skdmg","skcount"],
+	"Filter":"logic/autochess/filter/ally_self | 3508bc9a-ab1a-eedf-0bdb-8a56065cd76c",
+	"AbilityFlow":"logic/autochess/character/witch/ability/witch_born_flow | d88fcdc1-19df-3198-997c-86922254c104",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"Attributes":[{"Name":"skdmg","Value":[0],"Unit":10},{"Name":"skcount","Value":[1,1,2,4]}],
+	"AttributeOverrides":[{"Name":"range","Value":[4]}]
+}

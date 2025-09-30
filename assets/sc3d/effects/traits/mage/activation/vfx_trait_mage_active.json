@@ -1,0 +1,33 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"active",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_ground_impact",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Lifetime":1,"Particle":"sc3d/effects/traits/mage/particles/ps_trait_mage_active_ground_impact | 21fb952f-6d8b-a0b1-cd83-d885066e2919","Basis":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_impact",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Lifetime":1,"Particle":"sc3d/effects/traits/mage/particles/ps_trait_mage_active_impact | 21fb952f-57da-64ee-1752-1e8fd6e62a98","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_rune",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Lifetime":1,"Particle":"sc3d/effects/traits/mage/particles/ps_trait_mage_active_rune | 21fb952f-9b5a-b109-3b3e-37550e7a4631","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

@@ -1,0 +1,18 @@
+{
+	"components":[
+		{"_c":"Ability","AbilityBaseRef":"logic/autochess/character/pekka/ability/pekka_attack | 9c17865c-46ae-b4a9-062b-8580fcfc4b64","AttackEffect":" | 5819723e-9940-0844-d9e1-7d7aa0f728e9"},
+		{"_c":"AutoChessMovement"},
+		{"_c":"Behavior","FSMData":"logic/autochess/fsm/shared/normal_character | d81930b5-4f30-e469-af4a-636df46a895f"},
+		{"_c":"Hitpoint"},
+		{"_c":"Transform"},
+		{"_c":"AutoChessUnit","Tid":"TID_AUTOCHESS_SET_1_PEKKA","Icon":"sc/ui_autochess_icons/ac_pekka | 49e9c85e-ee8d-4ebe-9207-3d362d56f6ac","Traits":["logic/autochess/traits/ace/trait_ace | cac04ecf-9a75-baac-1ae5-06ca2e07fa55","logic/autochess/traits/juggernaut/trait_juggernaut | cac04ecf-c413-3f8c-44de-c700f205f44c"]},
+		{"_c":"Buff"},
+		{
+			"_c":"Attribute",
+			"AttributeSheet":"logic/autochess/battle_rule/autochess_unit_attributes | ca8ffa0e-668e-7a3b-2682-12f8d3ddf546",
+			"AttributeOverrides":[{"Name":"movespeed","Value":[2000]},{"Name":"curhp","Value":[1091]},{"Name":"maxhp","Value":[1091],"LevelUpFactor":200}]
+		},
+		{"_c":"CircleCollision","Radius":500},
+		{"_c":"Display","Prefab":"sc3d/characters/pekka/chr_prefab_pekka | 28de9f14-e98b-f482-e9db-b9f3088da790"}
+	]
+}

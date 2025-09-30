@@ -1,0 +1,12 @@
+{
+	"description":"TID_SUPER_SET_1_ELECTOR_GIANT_DES",
+	"GrowthTitles":["TID_AUTOCHESS_SUPER_ATTR_ABILITYDMG_TITLE","TID_AUTOCHESS_SUPER_ATTR_STUN_TITLE"],
+	"GrowthAttrNames":["damage","superstun"],
+	"TerminateOnTargetLost":false,
+	"Filter":"logic/autochess/filter/ally_self | 3508bc9a-ab1a-eedf-0bdb-8a56065cd76c",
+	"AbilityFlow":"logic/autochess/character/electro_giant/ability/electro_giant_born_flow | d88fcdc1-ef05-b22a-2f70-2f53adb8e26e",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"Attributes":[{"Name":"superstun","Value":[500,500,1000,1500],"Unit":1}],
+	"AttributeOverrides":[{"Name":"damage","Value":[80]}],
+	"HitEffect":"sc3d/characters/electrogiant/effect/prefabs/vfx_electrogiant_def_super_hit | 28de9f14-eb98-a1f9-0b21-71ad5d9ea2a0"
+}

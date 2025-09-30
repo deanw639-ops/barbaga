@@ -1,0 +1,28 @@
+{
+	"r":{
+		"name":"augment_first_pick_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[133,179],"m_nextNodeID":-1}},
+			{
+				"obj":{
+					"name":"ModifyShop",
+					"id":1001,
+					"pos":[310,280],
+					"m_nextNodeID":-1,
+					"node_actions":[{"node_action_type":12,"node_action_obj":{"m_duration":1000,"m_track":1,"ModiferType":2,"Param":2,"ResetOnRoundEnd":true}}]
+				}
+			},
+			{"type":9,"obj":{"name":"OnEvent","id":1002,"pos":[140,370],"m_nextNodeID":1003,"EventId":700869046}},
+			{
+				"obj":{
+					"name":"ResetShop",
+					"id":1003,
+					"pos":[300,370],
+					"m_nextNodeID":-1,
+					"node_actions":[{"node_action_type":12,"node_action_obj":{"m_duration":1000,"m_track":1,"ModiferType":2,"Reset":true}}]
+				}
+			},
+			{"type":3,"obj":{"name":"OnRoundStart","id":3000,"pos":[130,280],"m_nextNodeID":1001}}
+		]
+	}
+}

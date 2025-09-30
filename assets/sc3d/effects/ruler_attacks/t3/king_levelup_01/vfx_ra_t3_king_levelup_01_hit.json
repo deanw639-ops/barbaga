@@ -1,0 +1,81 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"pos",
+				"pos":[0,-0.4,0],
+				"rot":[0,0,0],
+				"scl":[0.82,0.82,0.82],
+				"children":[
+					{
+						"name":"vfx_wave_glow",
+						"pos":[0,-0.15,0],
+						"rot":[0,-90,90],
+						"scl":[3.4499938,3.4499938,5.4500036],
+						"components":[
+							{"objectType":5001,"MinDeviceCap":1,"ShadowVisible":true,"Model":"sc3d/effects/mesh/shockwave/sm_bowl_02 | ec79f249-cab1-a1a1-eac7-cf59255034f2","Geometries":[{"Name":"sm_bowl_02","MaterialOverride":"sc3d/effects/ruler_attacks/t3/king_levelup_01/materials/mat_ra_t3_king_levelup_01_hit_wave_glow | c0cd0c6d-3145-6c69-717c-229fd5608dfa"}]}
+						]
+					},
+					{
+						"name":"vfx_smoke",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"Particle":"sc3d/effects/ruler_attacks/t3/king_levelup_01/particles/ps_ra_t3_king_levelup_01_hit_smoke | 21fb952f-7d08-282a-dde5-ac1281835d5f","FollowAngle":true,"FollowScale":true,"SimulationSpace":1,"Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_wave",
+						"pos":[0,-0.15,0],
+						"rot":[-44.999992,-90,90],
+						"scl":[3.4500015,3.4499953,5.450002],
+						"components":[
+							{"objectType":5001,"MinDeviceCap":1,"ShadowVisible":true,"Model":"sc3d/effects/mesh/shockwave/sm_bowl_02 | ec79f249-cab1-a1a1-eac7-cf59255034f2","Geometries":[{"Name":"sm_bowl_02","MaterialOverride":"sc3d/effects/ruler_attacks/t3/king_levelup_01/materials/mat_ra_t3_king_levelup_01_hit_wave | c0cd0c6d-4def-7e97-0d9b-8269d99e5cdb"}]}
+						]
+					},
+					{
+						"name":"vfx_l_hit",
+						"pos":[0,0,0],
+						"rot":[0,0,-179.9999],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"Particle":"sc3d/effects/ruler_attacks/t3/king_levelup_01/particles/ps_ra_t3_king_levelup_01_hit | 21fb952f-74ac-e94e-5486-c0fbfd31de56","FollowScale":true,"Layer":1,"Basis":2,"SimulationSpace":1,"Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_wave_add",
+						"pos":[0,-0.15,0],
+						"rot":[-44.999973,-90,90],
+						"scl":[3.45,3.4500015,5.450002],
+						"components":[
+							{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/effects/mesh/shockwave/sm_bowl_02 | ec79f249-cab1-a1a1-eac7-cf59255034f2","Geometries":[{"Name":"sm_bowl_02","MaterialOverride":"sc3d/effects/ruler_attacks/t3/king_levelup_01/materials/mat_ra_t3_king_levelup_01_hit_wave_add | c0cd0c6d-3baf-7b50-1b71-bd1d3ae42ad9"}]}
+						]
+					},
+					{
+						"name":"vfx_wave_glow_add",
+						"pos":[0,-0.15,0],
+						"rot":[0,-90,90],
+						"scl":[3.4500062,3.4500113,5.450005],
+						"components":[
+							{"objectType":5001,"MinDeviceCap":1,"ShadowVisible":true,"Model":"sc3d/effects/mesh/shockwave/sm_bowl_02 | ec79f249-cab1-a1a1-eac7-cf59255034f2","Geometries":[{"Name":"sm_bowl_02","MaterialOverride":"sc3d/effects/ruler_attacks/t3/king_levelup_01/materials/mat_ra_t3_king_levelup_01_hit_wave_glow_add | c0cd0c6d-20fe-7186-c0c4-df815db0f0d5"}]}
+						]
+					},
+					{
+						"name":"vfx_particle",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/ruler_attacks/t3/king_levelup_01/particles/ps_ra_t3_king_levelup_01_hit_spark | 21fb952f-3fc2-6304-bf66-66d46091b2f9","FollowScale":true,"Layer":1,"SimulationSpace":1,"Offset":[0,0,0]}]
+					}
+				],
+				"components":[
+					{"objectType":5014,"timelines":[{"name":"vfx_ra_t3_king_levelup_01_hit_timeline","asset":"sc3d/effects/ruler_attacks/t3/king_levelup_01/vfx_ra_t3_king_levelup_01_hit_timeline | 0644802f-2658-abdb-66a2-82b31ca93386"}]},
+					{"objectType":5016,"TimelineName":"vfx_ra_t3_king_levelup_01_hit_timeline"}
+				]
+			}
+		],
+		"components":[{"objectType":5005},{"objectType":5002,"Sound":"soundbanks/ruler_common_atk_plasma_cannon/ruler_common_atk_plasma_cannon_hit | 0e32651a-06fb-33a1-c629-102bf8d45b98"}]
+	}
+}

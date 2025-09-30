@@ -1,0 +1,6 @@
+{
+	"TID":"TID_TRAIT_MOUNTAIN",
+	"DescTID":"TID_TRAIT_MOUNTAIN_DES",
+	"Icon":"sc/ui_trait_icon/trait_icon_mountain | 49e9c85e-fe00-4adc-8640-71afcff5b41f",
+	"Tiers":[{"DescTid":"TID_TRAIT_MOUNTAIN_DES_A","MinUnits":2,"UnitEffects":["logic/autochess/traits/mountain/trait_mountain_effect_1 | d88fcdc1-b85a-2d37-984c-527e49f12e34"]},{"DescTid":"TID_TRAIT_MOUNTAIN_DES_B","MinUnits":3,"UnitEffects":["logic/autochess/traits/mountain/trait_mountain_effect_2 | d88fcdc1-715f-2d3a-b151-527e49f42e34"]}]
+}

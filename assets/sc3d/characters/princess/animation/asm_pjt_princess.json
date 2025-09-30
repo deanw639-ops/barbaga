@@ -1,0 +1,6 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"Idle","Loop":true,"Animation":"sc3d/characters/princess/animation/pjt_princess_idle | ec79f249-79f0-acc9-9935-63c97f49150f","BaseSpeed":1.2,"Events":[{"Event":"Effect","Effect":"sc3d/characters/princess/vfx_pjt_princess | 28de9f14-3adf-3a71-1a6f-4aab96f05653"}]}
+	],
+	"DefaultState":"Idle"
+}

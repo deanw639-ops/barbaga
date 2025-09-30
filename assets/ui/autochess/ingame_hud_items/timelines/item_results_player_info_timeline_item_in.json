@@ -1,0 +1,33 @@
+{
+	"anims":{
+		"nodes":["container"],
+		"data":[
+			{
+				"anims":[
+					{
+						"prop":"Constraint.top.offset",
+						"value":{
+							"_v":{
+								"timelineValue":{
+									"keys":[
+										{"t":2,"s":0.00125,"e":0.33,"b":[0.45,0,0.55,1,40,0]},
+										{"s":0.33,"e":0.33}
+									]
+								}
+							}
+						}
+					},
+					{
+						"prop":"alpha",
+						"value":{
+							"_v":{
+								"timelineValue":{"keys":[{"t":1,"e":0.33,"lt":1},{"s":0.33,"e":0.33,"c":1}]}
+							}
+						}
+					}
+				]
+			}
+		]
+	},
+	"total_time":0.33
+}

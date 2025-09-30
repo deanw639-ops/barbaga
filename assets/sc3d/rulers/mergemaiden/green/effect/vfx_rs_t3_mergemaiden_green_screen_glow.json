@@ -1,0 +1,28 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"Weapon_02",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"children":[
+					{
+						"name":"vfx_gem_glow_loop",
+						"pos":[0,0,-0.03],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"Particle":"sc3d/rulers/mergemaiden/green/effect/partricles/ps_rs_t3_mergemaiden_green_0_gem_glow_loop | 21fb952f-9ded-72f4-9d08-0c674fe24bb0","FollowScale":true,"SimulationSpace":1,"Offset":[0,0,0]}]
+					}
+				],
+				"components":[{"objectType":5012,"BoneName":"Weapon_02"}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

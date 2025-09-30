@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:padding="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/manage_space_wildcat_title" style="@android:style/TextAppearance.DeviceDefault.Large" />
+        <TextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip" android:text="@string/manage_space_wildcat" style="@android:style/TextAppearance.DeviceDefault.Small" />
+        <Button android:enabled="false" android:id="@id/button_space_wildcat" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginBottom="4.0dip" android:text="@string/manage_space_wildcat_button" />
+        <TextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/manage_space_patch_title" style="@android:style/TextAppearance.DeviceDefault.Large" />
+        <TextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip" android:text="@string/manage_space_patch" style="@android:style/TextAppearance.DeviceDefault.Small" />
+        <Button android:enabled="false" android:id="@id/button_space_patch" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginBottom="4.0dip" android:text="@string/manage_space_patch_button" />
+        <LinearLayout android:orientation="vertical" android:id="@id/layout_space_mods" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/manage_space_mods_title" style="@android:style/TextAppearance.DeviceDefault.Large" />
+            <TextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip" android:text="@string/manage_space_mods" style="@android:style/TextAppearance.DeviceDefault.Small" />
+            <Button android:id="@id/button_space_mods_manage" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginBottom="4.0dip" android:text="@string/manage_space_mods_button_manage" />
+            <Button android:enabled="false" android:id="@id/button_space_mods" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/manage_space_mods_button" />
+        </LinearLayout>
+        <TextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/manage_space_cache_title" style="@android:style/TextAppearance.DeviceDefault.Large" />
+        <TextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip" android:text="@string/manage_space_cache" style="@android:style/TextAppearance.DeviceDefault.Small" />
+        <Button android:enabled="false" android:id="@id/button_space_cache" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginBottom="4.0dip" android:text="@string/manage_space_cache_button" />
+        <TextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/manage_space_everything_title" style="@android:style/TextAppearance.DeviceDefault.Large" />
+        <TextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip" android:text="@string/manage_space_everything" style="@android:style/TextAppearance.DeviceDefault.Small" />
+        <Button android:id="@id/button_space_everything" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginBottom="4.0dip" android:text="@string/manage_space_everything_button" />
+    </LinearLayout>
+</ScrollView>

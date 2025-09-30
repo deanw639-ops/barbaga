@@ -1,0 +1,30 @@
+{
+	"emitterDataVersion":6,
+	"emitter":{
+		"maxParticleCount":15,
+		"lifetime":[0.47395837,0.052083343,0.6197917,0.9244792,1,1.5],
+		"lifetimeJitter":0.2,
+		"mass":1,
+		"spawnPointOffset":{},
+		"components":[
+			{"__class":"SpawnRate","duration":0.9,"spawnRate":15},
+			{"__class":"SpawnCone","direction":[0,1,0],"velocity":0.001},
+			{"__class":"SpawnLocation","spawnShape":2,"spawnMinSize":0.9,"spawnMaxSize":1}
+		]
+	},
+	"render":{
+		"globalScale":0.1,
+		"scale":[0,0.30208334,0.0859375,0.99479175,0.04,0.2],
+		"scaleJitter":0.03,
+		"color":[0.42708337,0.0052083433,0.11197919,1.0104167,[0.5,0.8,1],[0,0,1]],
+		"alpha":1,
+		"gradient":[{"a":1},{"offset":1,"r":1,"g":1,"b":1,"a":1}],
+		"angle":-90,
+		"angleJitter":15,
+		"orientToDirection":true,
+		"trailDuration":1,
+		"trailWidth":1,
+		"blendMode":2
+	},
+	"movieclip":["sc/vfx_autochess/vmc_royalghost_def_super_particle | 49e9c85e-6130-4644-83c8-b23811610c7c"]
+}

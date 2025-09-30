@@ -1,0 +1,10 @@
+{
+	"description":"TID_SUPER_SET_1_KNIGHT_DES",
+	"GrowthTitles":["TID_AUTOCHESS_SUPER_ATTR_RD_TITLE"],
+	"GrowthAttrNames":["superreducedmg"],
+	"Filter":"logic/autochess/filter/ally_all | 3508bc9a-b252-aef3-12c2-73ec29ccda32",
+	"AbilityFlow":"logic/autochess/character/knight/ability/knight_super_flow | d88fcdc1-d816-742a-d832-f7039c9e35a0",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"Attributes":[{"Name":"superreducedmg","Value":[50,55,65,80],"Unit":10}],
+	"AttributeOverrides":[{"Name":"energycost","Value":[60]}]
+}

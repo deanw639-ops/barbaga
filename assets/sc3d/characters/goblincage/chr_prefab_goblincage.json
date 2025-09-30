@@ -1,0 +1,32 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/characters/goblincage/model/chr_goblincage_rig_lod1 | ec79f249-c460-6f08-e455-6770d131dec0"},{"objectType":5003,"AsmAsset":"sc3d/characters/goblincage/animation/asm_goblincage | defe63bc-9d46-ab1b-7d9a-47e3b7df8381"}]
+			},
+			{
+				"name":"Node",
+				"pos":[0,0,0],
+				"rot":[-68.399994,0,-77.6],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":2,
+						"Color":{"r":255,"g":255,"b":255,"a":255},
+						"Ambient":{"r":25,"g":25,"b":25,"a":25}
+					}
+				]
+			}
+		]
+	}
+}

@@ -1,0 +1,15 @@
+{
+	"description":"TID_SKILL_SET_1_SKELETON_SUMMON_DES",
+	"InheritedTarget":true,
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/skeleton_summon/ability/skeleton_ability_flow | d88fcdc1-c7be-6483-4781-3c0e0a48dfcd",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"AttributeOverrides":[
+		{"Name":"damage","Value":[60],"LevelUpFactor":150},
+		{"Name":"speed","Value":[70]},
+		{"Name":"criticalrate","Value":[15]},
+		{"Name":"criticalvalue","Value":[50]},
+		{"Name":"targetcount","Value":[1]}
+	],
+	"HitEffect":"sc3d/characters/skeleton/effect/vfx_skeleton_def_atk_hit | 28de9f14-ee37-ff86-4efc-b67ec21ea65b"
+}

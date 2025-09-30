@@ -1,0 +1,21 @@
+{
+	"r":{
+		"name":"trait_electrolord_player_effect_1",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[117,270],"m_nextNodeID":-1}},
+			{"obj":{"name":"7s","id":1001,"pos":[310,380],"m_duration":7000,"m_nextNodeID":1002}},
+			{
+				"obj":{
+					"name":"AOE",
+					"id":1002,
+					"pos":[450,450],
+					"m_nextNodeID":1001,
+					"node_actions":[
+						{"node_action_type":5,"node_action_obj":{"m_track":1,"AOEAsset":"logic/autochess/traits/electrolord/trait_electrolord_aoe | 4d60853b-f3b9-bc44-7378-3abb25618ca9","SpawnPosType":1,"AOEDuration":50,"PosVar":{}}}
+					]
+				}
+			},
+			{"type":4,"obj":{"name":"OnBattleStart","id":4000,"pos":[110,350],"m_nextNodeID":1001}}
+		]
+	}
+}

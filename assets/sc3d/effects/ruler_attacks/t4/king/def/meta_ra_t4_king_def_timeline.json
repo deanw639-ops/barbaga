@@ -1,0 +1,37 @@
+{
+	"anims":{
+		"nodes":["pos/hit","pos/pjt"],
+		"data":[
+			{"events":[{"_t":1857824372,"Time":0.57,"Effect":"sc3d/effects/ruler_attacks/t4/king/def/vfx_ra_t4_king_def_hit | 28de9f14-38f7-2e13-38d6-f303022ca42e"}]},
+			{
+				"anims":[
+					{
+						"id":"x",
+						"value":{
+							"_v":{
+								"timelineValue":{"keys":[{"t":1,"e":0.5975,"lf":5,"lt":-6},{"s":0.5975,"e":0.5975,"c":-6}]}
+							}
+						}
+					},
+					{
+						"id":"y",
+						"value":{
+							"_v":{
+								"timelineValue":{"keys":[{"e":0.5975,"c":4},{"s":0.5975,"e":0.5975,"c":2.6}]}
+							}
+						}
+					},
+					{
+						"id":"z",
+						"value":{
+							"_v":{
+								"timelineValue":{"keys":[{"t":1,"e":0.5975,"lf":13,"lt":-4.2},{"s":0.5975,"e":0.5975,"c":-4.2}]}
+							}
+						}
+					}
+				]
+			}
+		]
+	},
+	"total_time":0.65
+}

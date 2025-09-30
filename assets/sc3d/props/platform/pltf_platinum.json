@@ -1,0 +1,89 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"children":[
+					{
+						"name":"mid_noise",
+						"pos":[0,0,0],
+						"rot":[-90,180,-180],
+						"scl":[1.1,1.1,1.1],
+						"components":[
+							{"objectType":5001,"MatLODCap":-1,"MinDeviceCap":-1,"ShadowVisible":true,"Model":"sc3d/props/platform/platinum/effect/mesh/sm_platform_platinum_mid_01 | ec79f249-ed5f-a998-6d3d-c55f0c9a3da6","Geometries":[{"Name":"sm_platform_platinum_mid_01","MaterialOverride":"sc3d/props/platform/platinum/effect/materials/mat_platform_platinum_mid_noise | c0cd0c6d-4d6c-6ef0-2dcd-cb4c210e6cb5"}]}
+						]
+					},
+					{
+						"name":"side_noise",
+						"pos":[0,0.14969984,-0.06866466],
+						"rot":[-90,180,-180],
+						"scl":[1.2,1.1,0.9],
+						"components":[
+							{"objectType":5001,"MatLODCap":-1,"MinDeviceCap":-1,"ShadowVisible":true,"Model":"sc3d/props/platform/platinum/effect/mesh/sm_platform_platinum_side_01 | ec79f249-8d92-35ad-cd5c-dbf89c19298b","Geometries":[{"Name":"sm_platform_platinum_mid_01","MaterialOverride":"sc3d/props/platform/platinum/effect/materials/mat_platform_platinum_side_noise | c0cd0c6d-561d-7f7f-36e8-aa538eb8c61d"}]}
+						]
+					},
+					{
+						"name":"ps_dots",
+						"pos":[0,0.7295523,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"MinDeviceCap":-1,"Particle":"sc3d/props/platform/platinum/effect/particles/ps_platform_platinum_star_01 | 21fb952f-20b0-b775-e040-408f6cd88636","Offset":[0,0,0]}]
+					},
+					{
+						"name":"top_glow",
+						"pos":[0,27312501e-16,0.0624877],
+						"rot":[-90,0,0],
+						"scl":[1.5,1.5,1.5],
+						"components":[
+							{"objectType":5001,"MatLODCap":-1,"MinDeviceCap":-1,"ShadowVisible":true,"Model":"sc3d/props/platform/platinum/effect/mesh/sm_platform_platinum_top_01 | ec79f249-d9a3-341e-19ef-89a9c70a4ef2","Geometries":[{"Name":"Flag_Platinum_01_low.001","MaterialOverride":"sc3d/props/platform/platinum/effect/materials/mat_platform_platinum_top_glow | c0cd0c6d-67a5-bd27-87d0-a4ca575ad936"}]}
+						]
+					},
+					{
+						"name":"top_glow_02",
+						"pos":[0,-0.010840593,0.066144794],
+						"rot":[-90,180,-180],
+						"scl":[1.5,1.5,1.5],
+						"components":[
+							{"objectType":5001,"MatLODCap":-1,"MinDeviceCap":-1,"ShadowVisible":true,"Model":"sc3d/props/platform/platinum/effect/mesh/sm_platform_platinum_top_02 | ec79f249-d7c3-6402-1743-a59ae37a7666","Geometries":[{"Name":"sm_platform_platinum_top_02","MaterialOverride":"sc3d/props/platform/platinum/effect/materials/mat_platform_platinum_top_glow_02 | c0cd0c6d-8358-38b0-a321-e31135fa0115"}]}
+						]
+					}
+				],
+				"components":[
+					{"objectType":5014,"timelines":[{"name":"vfx_platform_platinum_timeline_01","asset":"sc3d/props/platform/platinum/effect/vfx_platform_platinum_timeline_01 | 0644802f-9e5e-e1cc-fed6-afea2b84cae7"}],"loop":true},
+					{"objectType":5016,"TimelineName":"vfx_platform_platinum_timeline_01","Loop":true}
+				]
+			},
+			{
+				"name":"pltf_wooden",
+				"pos":[0,0,0.06],
+				"rot":[0,0,0],
+				"scl":[1.5,1.5,1.5],
+				"components":[
+					{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/props/platform/model/pltf_platinum | ec79f249-5b36-eaa0-9b0f-dbe353bbcaac","Geometries":[{"Name":"Flag_Platinum_01_low.001","MaterialOverride":"sc3d/props/platform/platinum/materials/mat_pltf_platinum | c0cd0c6d-5087-ab75-90a3-b8c92d28be60"}]}
+				]
+			},
+			{
+				"name":"light",
+				"pos":[0,0,0.08],
+				"rot":[-54.799995,0,30.799982],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":2,
+						"Color":{"r":255,"g":255,"b":255,"a":255},
+						"Ambient":{"r":25,"g":25,"b":25,"a":25}
+					}
+				]
+			}
+		]
+	}
+}

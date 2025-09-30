@@ -1,0 +1,56 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_backglow",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/traits/ace/particles/ps_trait_ace_healing_backglow | 21fb952f-72c0-abdc-9254-8933359fbbac","FollowScale":true,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_trail_pivot",
+				"pos":[0,0,0.15],
+				"rot":[0,0,0],
+				"scl":[0.75,2,1.0942714],
+				"children":[
+					{
+						"name":"vfx_trail",
+						"pos":[0,-6523054e-13,1.5],
+						"rot":[90,180,-180],
+						"scl":[1.6,2,1],
+						"components":[
+							{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/traits/ace/materials/mat_trait_ace_healing_trail | c0cd0c6d-abca-ef02-cb1e-31fd1cd2df6d"}]}
+						]
+					},
+					{
+						"name":"vfx_trail_add",
+						"pos":[-56908925e-21,-37273034e-14,1.5],
+						"rot":[90,180,-180],
+						"scl":[1.3,1.6,1],
+						"components":[
+							{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_01 | ec79f249-7396-f8c5-f325-711d8383c13a","Geometries":[{"Name":"sm_plane_01","MaterialOverride":"sc3d/effects/traits/ace/materials/mat_trait_ace_healing_trail_add | c0cd0c6d-7896-f54d-18fe-7d40ca37edb8"}]}
+						]
+					}
+				]
+			},
+			{
+				"name":"vfx_glow",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/traits/ace/particles/ps_trait_ace_healing_glow | 21fb952f-934c-a653-335b-3cc63156fb80","FollowScale":true,"Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[
+			{"objectType":5005},
+			{"objectType":5014,"timelines":[{"name":"vfx_trait_ace_healing_timeline","asset":"sc3d/effects/traits/ace/healing/vfx_trait_ace_healing_timeline | 0644802f-2949-355c-89d3-a249cdaf2573"}]},
+			{"objectType":5016,"TimelineName":"vfx_trait_ace_healing_timeline"}
+		]
+	}
+}

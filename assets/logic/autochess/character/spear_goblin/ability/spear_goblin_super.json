@@ -1,0 +1,11 @@
+{
+	"description":"TID_SUPER_SET_1_SPEAR_GOBLIN_DES",
+	"GrowthTitles":["TID_AUTOCHESS_SUPER_ATTR_ABILITYDMG_TITLE"],
+	"GrowthAttrNames":["damage"],
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/spear_goblin/ability/spear_goblin_super_flow | d88fcdc1-4b5b-3f5b-0bf3-53cd3c3fcd19",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"AttributeOverrides":[{"Name":"damage","Value":[350,500,700,1400]},{"Name":"range","Value":[8]},{"Name":"energycost","Value":[70]}],
+	"HitEffect":"sc3d/characters/speargoblin/effects/prefabs/vfx_spear_goblin_def_atk_hit | 28de9f14-ceee-ebee-4edd-51ed39dce7be",
+	"TargetAlgorithm":1
+}

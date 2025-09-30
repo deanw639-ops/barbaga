@@ -1,0 +1,67 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"AttackWaveup",
+			"Animation":"sc3d/characters/wizard/animation/chr_wizard_attack | ec79f249-6f8f-6132-8f13-968b7d06ae1f",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":0,
+			"EndFrame":18,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_wizard/unit_merge_tactics_wizard_atk_cast | 0e32651a-0804-6727-083c-568b569858ed","Frame":5}]
+		},
+		{"Type":"AnimClip","Name":"AttackWavedown","Animation":"sc3d/characters/wizard/animation/chr_wizard_attack | ec79f249-6f8f-6132-8f13-968b7d06ae1f","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":19,"EndFrame":47},
+		{"Type":"AnimClip","Name":"BasicIdle","Animation":"sc3d/characters/wizard/animation/chr_wizard_basic_idle | ec79f249-821f-7928-42eb-7063a5b58f51","TransInTime":0.2,"TransOutTime":0.2},
+		{"Type":"AnimClip","Name":"DizzyStart","Animation":"sc3d/characters/wizard/animation/chr_wizard_dizzy | ec79f249-1277-a89e-72c7-dc8e0d9e2fbd","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":15},
+		{
+			"Type":"AnimClip",
+			"Name":"VictoryStart",
+			"Animation":"sc3d/characters/wizard/animation/chr_wizard_victory | ec79f249-f703-b1ba-5796-b76d32426ac0",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":0,
+			"EndFrame":50,
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/victory/vfx_general_victory | 28de9f14-4b74-b619-0b3e-9c56a51ba46d","NotLooped":true}]
+		},
+		{"Type":"AnimClip","Name":"Walk","Loop":true,"Animation":"sc3d/characters/wizard/animation/chr_wizard_walk | ec79f249-e1a4-e7c6-c104-5ceeb7e75857","BaseSpeed":1.5,"TransInTime":0.2,"TransOutTime":0.8},
+		{
+			"Type":"AnimClip",
+			"Name":"SkillWaveup",
+			"Animation":"sc3d/characters/wizard/animation/chr_wizard_skill | ec79f249-0a78-f003-4a3e-9ccb9381db33",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":0,
+			"EndFrame":21,
+			"Events":[{"Event":"Effect","Effect":"sc3d/characters/wizard/effect/prefabs/vfx_wizard_def_atk | 28de9f14-9f62-a0a4-7ffb-a92e56b23612"}]
+		},
+		{"Type":"AnimClip","Name":"SkillWavedown","Animation":"sc3d/characters/wizard/animation/chr_wizard_skill | ec79f249-0a78-f003-4a3e-9ccb9381db33","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":22,"EndFrame":55},
+		{"Type":"AnimClip","Name":"IdleBreak","Animation":"sc3d/characters/wizard/animation/chr_wizard_idle_break | ec79f249-d2ce-a17a-b260-4b25cb0e8fac","TransInTime":0.1,"TransOutTime":0.1},
+		{"Type":"AnimClip","Name":"InAir","Loop":true,"Animation":"sc3d/characters/wizard/animation/chr_wizard_drop | ec79f249-e859-7a28-a8cb-b7eec12fac2a","StartFrame":0,"EndFrame":0},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop",
+			"Animation":"sc3d/characters/wizard/animation/chr_wizard_drop | ec79f249-e859-7a28-a8cb-b7eec12fac2a",
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/buy/vfx_general_buy | 28de9f14-8f86-6fe5-4f32-c48bf8deb2d8","NotLooped":true},{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_wizard/unit_merge_tactics_wizard_drop | 0e32651a-7592-20dc-3588-d94614289edf"}]
+		},
+		{"Type":"Random","Name":"Idle","Loop":true,"SubStates":["BasicIdle"]},
+		{"Type":"Random","Name":"Prepare","Loop":true,"SubStates":["BasicIdle","BasicIdle","BasicIdle","IdleBreak","BasicIdle","BasicIdle","BasicIdle","BasicIdle"]},
+		{"Type":"Sequence","Name":"Attack","Loop":true,"SubStates":["AttackWaveup","AttackWavedown"]},
+		{
+			"Type":"AnimClip",
+			"Name":"DizzyLoop",
+			"Loop":true,
+			"Animation":"sc3d/characters/wizard/animation/chr_wizard_dizzy | ec79f249-1277-a89e-72c7-dc8e0d9e2fbd",
+			"BaseSpeed":0.5,
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":16,
+			"EndFrame":32
+		},
+		{"Type":"Sequence","Name":"Dizzy","SubStates":["DizzyStart","DizzyLoop"]},
+		{"Type":"AnimClip","Name":"Run","Loop":true,"Animation":"sc3d/characters/wizard/animation/chr_wizard_run | ec79f249-d68e-a474-d68f-105fcf5e4b27","BaseSpeed":1.3,"TransInTime":0.2,"TransOutTime":0.2},
+		{"Type":"Sequence","Name":"Skill","SubStates":["SkillWaveup","SkillWavedown"]},
+		{"Type":"AnimClip","Name":"VictoryLoop","Loop":true,"Animation":"sc3d/characters/wizard/animation/chr_wizard_victory | ec79f249-f703-b1ba-5796-b76d32426ac0","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":51,"EndFrame":96},
+		{"Type":"Sequence","Name":"Victory","SubStates":["VictoryStart","VictoryLoop"]}
+	],
+	"DefaultState":"Prepare"
+}

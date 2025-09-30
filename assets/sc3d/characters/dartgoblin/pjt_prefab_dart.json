@@ -1,0 +1,35 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[2,2,2],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/characters/dartgoblin/model/pjt_dart_rig | ec79f249-95d6-6baf-f5da-5a8ba9208908"}]
+			},
+			{
+				"name":"vfx_trail",
+				"pos":[0,0,0],
+				"rot":[0,0,-90],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/dartgoblin/effect/particles/ps_dartgoblin_def_atk_pjt_trail | 21fb952f-acff-67f5-ccb7-a0d94ca31e39","Layer":1,"Basis":2,"SimulationSpace":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_particle",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/dartgoblin/effect/particles/ps_dartgoblin_def_atk_pjt_trail_particle_01 | 21fb952f-73a3-31e8-f378-7de26ff133f5","Layer":1,"Basis":2,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[
+			{"objectType":5013,"DelayEntries":[{"NodePath":"vfx_particle","DelayTime":0.7}]}
+		]
+	}
+}

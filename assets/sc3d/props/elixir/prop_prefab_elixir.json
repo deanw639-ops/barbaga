@@ -1,0 +1,10 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"components":[{"objectType":5004,"Particle":"sc3d/effects/particles/test_aoe_cell_unit_emitter | 21fb952f-b9c7-fa0c-1963-61dd4ad4b239"},{"objectType":5005,"Loop":true}]
+	}
+}

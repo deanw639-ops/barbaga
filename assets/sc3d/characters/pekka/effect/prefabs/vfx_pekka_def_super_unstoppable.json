@@ -1,0 +1,33 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_ground_impact",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/pekka/effect/particles/ps_pekka_def_super_unstoppable_ground_impact | 21fb952f-8c62-b72d-2cf7-465404690ef3","Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_aura",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/pekka/effect/particles/ps_pekka_def_super_unstoppable_aura | 21fb952f-e3ff-f282-c342-2c587111ab4f","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_elec",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/pekka/effect/particles/ps_pekka_def_super_unstoppable_elec | 21fb952f-61ee-6b36-8163-e2405dea32e3","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

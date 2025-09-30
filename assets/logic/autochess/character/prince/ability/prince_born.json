@@ -1,0 +1,18 @@
+{
+	"description":"TID_SUPER_SET_1_PRINCE_DES",
+	"GrowthTitles":["TID_AUTOCHESS_SUPER_ATTR_ABILITYDMG_TITLE"],
+	"GrowthAttrNames":["damage"],
+	"TerminateOnTargetLost":false,
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/prince/ability/prince_born_flow | d88fcdc1-d4ae-b971-b46a-5a4cc55faa1d",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"Attributes":[{"Name":"stun","Value":[1000,1500,2000],"Unit":1}],
+	"AttributeOverrides":[
+		{"Name":"damage","Value":[100,200,400,800]},
+		{"Name":"speed","Value":[80]},
+		{"Name":"range","Value":[10]},
+		{"Name":"criticalrate","Value":[15]},
+		{"Name":"criticalvalue","Value":[50]}
+	],
+	"HitEffect":"sc3d/characters/prince/effect/prefabs/vfx_prince_def_super_hit | 28de9f14-0732-68a6-c758-57dcc68f6747"
+}

@@ -1,0 +1,33 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"dots",
+				"pos":[0,0,0],
+				"rot":[0,0,0.6999999],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/effects/buff/particles/ps_buff_unstoppable_glow | 21fb952f-cb1a-65a9-ab2e-5c551395a4ad","Basis":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"glow",
+				"pos":[0,0,0],
+				"rot":[0,0,0.99999994],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/buff/particles/ps_buff_unstoppable_glow_2 | 21fb952f-c2bf-7b0f-2293-5b50fd030ab9","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"wave",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/buff/particles/ps_buff_unstoppable_wave | 21fb952f-eaa2-2587-8a8a-549640bfee69","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

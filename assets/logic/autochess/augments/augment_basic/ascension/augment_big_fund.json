@@ -1,0 +1,9 @@
+{
+	"NameTID":"TID_AUGMENT_BIG_FUND_TITLE",
+	"DescTID":"TID_AUGMENT_BIG_FUND_DES",
+	"Icon":"sc/ui_autochess_ingame/augment_icon_placeholder | 49e9c85e-decf-41b6-9778-95b35a9b1ecb",
+	"Weight":1,
+	"Rules":[
+		{"AttributeName":"BasicElixirs","AttributeValueType":1,"AttributeValue":{"Value":[10]}}
+	]
+}

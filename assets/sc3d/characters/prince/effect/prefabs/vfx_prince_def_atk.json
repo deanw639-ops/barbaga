@@ -1,0 +1,19 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_spear",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/prince/effect/particles/ps_prince_def_atk_spear | 21fb952f-34f2-3c80-1458-c65a91505237","GroundBasis":true,"FollowAngle":true,"Layer":1}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

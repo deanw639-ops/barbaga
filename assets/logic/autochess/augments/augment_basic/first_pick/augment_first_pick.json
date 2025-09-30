@@ -1,0 +1,1 @@
+{"NameTID":"TID_AUGMENT_FIRST_PICK_TITLE","DescTID":"TID_AUGMENT_FIRST_PICK_DES","Icon":"sc/ui_autochess_icons/augment_icon_first_choice | 49e9c85e-4ae7-4a23-9e76-b49121d55b89","Weight":15,"Rules":[{"RuleType":2,"FlowAsset":"logic/autochess/augments/augment_basic/first_pick/augment_first_pick_flow | 7c56ba3f-ee5a-ed04-eea7-c98b5fbf54c7"}]}

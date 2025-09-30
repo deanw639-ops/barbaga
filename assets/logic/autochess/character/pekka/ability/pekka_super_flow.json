@@ -1,0 +1,24 @@
+{
+	"r":{
+		"name":"pekka_super_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[140,250],"m_nextNodeID":1001}},
+			{
+				"obj":{
+					"name":"WindUp",
+					"id":1001,
+					"pos":[420,250],
+					"m_duration":800,
+					"m_nextNodeID":1003,
+					"node_actions":[
+						{"node_action_type":2,"node_action_obj":{"m_duration":800,"m_track":1,"AnimName":"SkillStart"}},
+						{"node_action_type":4,"node_action_obj":{"m_startTime":800,"m_track":3,"BuffAsset":"logic/autochess/character/pekka/buff/pekka_dmg_buff | f5fa09ea-b6f0-32d4-f6a9-3e63a545e18a","BuffDuration":5000,"CustomTargetVar":{}}},
+						{"node_action_type":4,"node_action_obj":{"m_startTime":800,"m_track":2,"BuffAsset":"logic/autochess/character/pekka/buff/pekka_unstoppable_buff | f5fa09ea-6d5c-3e2c-2d9d-065cbfa666cc","BuffDuration":5000,"CustomTargetVar":{}}},
+						{"node_action_type":39,"node_action_obj":{"m_track":4,"ability_phase":"PHASE_WINDUP"}}
+					]
+				}
+			},
+			{"obj":{"name":"CoolDown","id":1003,"pos":[720,250],"m_nextNodeID":-1}}
+		]
+	}
+}

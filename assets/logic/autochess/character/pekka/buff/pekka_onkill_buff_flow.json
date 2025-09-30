@@ -1,0 +1,20 @@
+{
+	"r":{
+		"name":"pekka_onkill_buff",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[290,540],"m_nextNodeID":-1}},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1001,
+					"pos":[610,710],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":4,"node_action_obj":{"m_duration":1000,"m_track":1,"BuffAsset":"logic/autochess/character/pekka/buff/pekka_healonkill_buff | f5fa09ea-0e59-758e-0e25-ca90da257106","BuffDuration":2000,"CustomTargetVar":{}}}
+					]
+				}
+			},
+			{"type":8,"obj":{"name":"OnKill","id":6000,"pos":[390,650],"m_nextNodeID":1001}}
+		]
+	}
+}

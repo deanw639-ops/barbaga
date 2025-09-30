@@ -1,0 +1,7 @@
+{
+	"InheritedTarget":true,
+	"Filter":"logic/autochess/filter/ally_self | 3508bc9a-ab1a-eedf-0bdb-8a56065cd76c",
+	"AbilityFlow":"logic/autochess/character/golden_knight/ability/golden_knight_born_flow | d88fcdc1-4549-b957-6538-cd6903d3f716",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"AttributeOverrides":[{"Name":"damage","Value":[90]}]
+}

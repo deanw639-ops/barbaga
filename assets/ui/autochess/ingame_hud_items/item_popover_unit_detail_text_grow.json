@@ -1,0 +1,41 @@
+{
+	"root":{
+		"uuid":"a8423414-28fb-40cc-bc44-f6eff775d7d5",
+		"comps":[
+			{"_t":"Canvas","code_class":"AutoChessGUIUnitDetailGrowth","size":{"x":290,"y":32},"pivot":{},"aspect_ratio_limit":{},"padding_horizontal":{},"padding_vertical":{}},
+			{"_t":"StackPanel","direction":2,"child_spacing":5,"fill_type":2,"wrap_direction":2},
+			{"_t":"Constraint","rules":[{"_t":"Settings","fit_content_height":true}]}
+		],
+		"children":[
+			{
+				"name":"txt_title",
+				"uuid":"f4000824-ce65-934f-d442-a8d77ae91428",
+				"comps":[
+					{
+						"_t":"TextField",
+						"size":{},
+						"use_content_size":true,
+						"text":"DMG:",
+						"properties":{"font":"SC CCBackBeat","font_size":16,"text_color":-1,"h_align":0,"v_align":1,"outline":true}
+					},
+					{"_t":"Constraint","rules":[{"_t":"Settings","fit_content_width":true,"fit_content_height":true}]}
+				]
+			},
+			{
+				"name":"txt_value",
+				"uuid":"27f1ff85-b7d9-d239-242f-1211a971f744",
+				"comps":[
+					{
+						"_t":"TextField",
+						"size":{},
+						"use_content_size":true,
+						"text":"10/12/20",
+						"properties":{"font":"SC CCBackBeat","font_size":16,"text_color":-4610659,"h_align":0,"v_align":1,"outline":true,"color_code":true}
+					},
+					{"_t":"Constraint","rules":[{"_t":"Settings","fit_content_width":true,"fit_content_height":true}]}
+				]
+			}
+		]
+	},
+	"version":2
+}

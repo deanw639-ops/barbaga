@@ -1,0 +1,47 @@
+{
+	"r":{
+		"name":"augment_less_is_more_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[138,180],"m_nextNodeID":-1}},
+			{
+				"obj":{
+					"name":"CountUnits",
+					"id":1001,
+					"pos":[440,290],
+					"m_nextNodeID":1002,
+					"node_actions":[
+						{"node_action_type":7,"node_action_obj":{"m_track":1,"Range":"logic/autochess/ranges/circle_all | 39ddd5c6-eec5-60db-4e86-2bc5e80dcd55","Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef","CenterType":2,"OutputVar":"enemy_count","CenterVar":{}}},
+						{"node_action_type":7,"node_action_obj":{"m_track":2,"Range":"logic/autochess/ranges/circle_all | 39ddd5c6-eec5-60db-4e86-2bc5e80dcd55","Filter":"logic/autochess/filter/ally_all | 3508bc9a-b252-aef3-12c2-73ec29ccda32","CenterType":2,"OutputVar":"ally_count","CenterVar":{}}}
+					]
+				}
+			},
+			{
+				"type":1,
+				"obj":{
+					"name":"Condition",
+					"id":1002,
+					"pos":[670,280],
+					"m_trueNodeID":1003,
+					"m_falseNodeID":-1,
+					"conditions":[{"type":3,"obj":{"key":"ally_count","op":2,"compareKey":"enemy_count"}}]
+				}
+			},
+			{
+				"type":8,
+				"obj":{"name":"ForEachUnit","id":1003,"pos":[930,290],"ExecNodeID":1004,"EndNodeID":-1,"LoopVariable":"unit","Filter":"logic/autochess/filter/ally_all | 3508bc9a-b252-aef3-12c2-73ec29ccda32"}
+			},
+			{
+				"obj":{
+					"name":"ApplyBuff",
+					"id":1004,
+					"pos":[1210,290],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":6,"node_action_obj":{"m_duration":1000,"m_track":1,"BuffAsset":"logic/autochess/augments/augment_basic/less_is_more/augment_less_is_more_buff | f5fa09ea-7b71-2305-7b7f-d674883b3440","BuffDuration":-1,"TargetType":2,"CustomTargetVar":{"VariableName":"unit"}}}
+					]
+				}
+			},
+			{"type":4,"obj":{"name":"OnBattleStart","id":4000,"pos":[130,290],"m_nextNodeID":1001}}
+		]
+	}
+}

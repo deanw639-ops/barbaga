@@ -1,0 +1,12 @@
+{
+	"description":"TID_SUPER_SET_1_VALKYRIE_DES",
+	"GrowthTitles":["TID_AUTOCHESS_SUPER_ATTR_DMG_TITLE"],
+	"GrowthAttrNames":["addmgpercent"],
+	"TerminateOnTargetLost":false,
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/valkyrie/ability/valkyrie_super_flow | d88fcdc1-4e6d-2212-4e3d-73e6ac31ab20",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"Attributes":[{"Name":"addmgpercent","FormatTID":"TID_AUTOCHESS_CUSTOMFORMAT_AD_TITLE","Value":[100,120,150,200],"Unit":10}],
+	"AttributeOverrides":[{"Name":"energycost","Value":[90]},{"Name":"targetcount","Value":[1]}],
+	"HitEffect":"sc3d/characters/valkyrie/effect/prefabs/vfx_valkyrie_def_super_hit | 28de9f14-fb39-64ce-5b94-0a569ca2aef3"
+}

@@ -1,0 +1,26 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"CollectionIntro","Animation":"sc3d/rulers/king/default/animation/rul_king_collection_intro02 | ec79f249-2612-6f16-6687-693a433c302b"},
+		{"Type":"AnimClip","Name":"CollectionIdle","Animation":"sc3d/rulers/king/default/animation/rul_king_collection_idle | ec79f249-c987-aee9-c96c-a7765be59c70"},
+		{
+			"Type":"Random",
+			"Name":"Collection",
+			"SubStates":["CollectionIdle","CollectionIdle","CollectionIdle","CollectionIdle","CollectionIdle","CollectionIdle","CollectionIdleBreak01","CollectionIdleBreak02","CollectionIdleBreak03","CollectionIdle",
+				"CollectionIdle","CollectionIdle","CollectionIdle","CollectionIdle","CollectionIdle","CollectionIdle"]
+		},
+		{"Type":"AnimClip","Name":"CollectionIdleBreak01","Animation":"sc3d/rulers/king/default/animation/rul_king_collection_idlebreak01 | ec79f249-03f9-396b-43d4-5a21b75b3f75"},
+		{
+			"Type":"AnimClip",
+			"Name":"CollectionIdleBreak02",
+			"Animation":"sc3d/rulers/king/default/animation/rul_king_collection_idlebreak02 | ec79f249-1a23-6271-9a73-9b38290b5245",
+			"Events":[{"Event":"Effect","Effect":"sc3d/rulers/king/effect/vfx_rs_t4_king_def_screen_dust | 28de9f14-e41f-72d7-e438-4bd8ed1bf065","Frame":25},{"Event":"Effect","Effect":"sc3d/rulers/king/effect/vfx_rs_t4_king_def_screen_shine_01 | 28de9f14-93b7-ff38-93b8-48c1793cbe17","Frame":55}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"CollectionIdleBreak03",
+			"Animation":"sc3d/rulers/king/default/animation/rul_king_collection_idlebreak03 | ec79f249-817a-b7e5-e1da-a7308f258ce3",
+			"Events":[{"Event":"Effect","Effect":"sc3d/rulers/king/white/effect/vfx_rs_t3_king_white_screen_clap | 28de9f14-ef33-f607-ef3f-e7094d23283d","Frame":70},{"Event":"Effect","Effect":"sc3d/rulers/king/effect/vfx_rs_t4_king_def_screen_shine_02 | 28de9f14-49af-7f64-e9b9-39cfc73eeef5","Frame":130}]
+		}
+	],
+	"DefaultState":"Collection"
+}

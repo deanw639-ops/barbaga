@@ -1,0 +1,19 @@
+{
+	"r":{
+		"name":"trait_dummy_born_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[230,120],"m_nextNodeID":1001}},
+			{
+				"obj":{
+					"name":"DurationNode",
+					"id":1001,
+					"pos":[730,160],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":4,"node_action_obj":{"m_duration":1000,"m_track":1,"BuffAsset":"source_assets/logic/autochess/character/trait_dummy/buff/trait_dummy_born_buff | f5fa09ea-838b-4844-2336-d66b7da6b691","BuffDuration":-1,"CustomTargetVar":{}}}
+					]
+				}
+			}
+		]
+	}
+}

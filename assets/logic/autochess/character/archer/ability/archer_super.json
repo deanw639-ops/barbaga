@@ -1,0 +1,12 @@
+{
+	"Tags":["logic/autochess/ability_tag/slow | b520a106-b4b6-340b-94d9-d4a3efee9bc5"],
+	"description":"TID_SUPER_SET_1_ARCHER_DES",
+	"GrowthTitles":["TID_AUTOCHESS_SUPER_ATTR_AS_TITLE"],
+	"GrowthAttrNames":["superbonusas"],
+	"Filter":"logic/autochess/filter/ally_all | 3508bc9a-b252-aef3-12c2-73ec29ccda32",
+	"AbilityFlow":"logic/autochess/character/archer/ability/archer_super_flow | d88fcdc1-f48d-f83f-d445-de6d99a1770c",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"Attributes":[{"Name":"superbonusas","Value":[70,100,150,300],"Unit":10}],
+	"AttributeOverrides":[{"Name":"range","Value":[4]},{"Name":"energycost","Value":[60]}],
+	"HitEffect":"sc3d/characters/archer/effect/prefabs/vfx_archer_def_atk_hit | 28de9f14-5663-ac38-b69a-2c1c8822923a"
+}

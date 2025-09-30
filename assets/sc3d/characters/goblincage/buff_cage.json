@@ -1,0 +1,54 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.8,0.8,0.8],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/characters/goblincage/model/pjt_cage_rig | ec79f249-e53c-7829-e51b-d39941e011e0"},{"objectType":5003,"AsmAsset":"sc3d/characters/goblincage/animation/asm_cage | defe63bc-5b12-7235-dbee-c83b48fa5910"}]
+			},
+			{
+				"name":"Node",
+				"pos":[0,0,0],
+				"rot":[-72.8,0,0],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":2,
+						"Color":{"r":255,"g":255,"b":255,"a":255},
+						"Ambient":{"r":25,"g":25,"b":25,"a":25}
+					}
+				]
+			},
+			{
+				"name":"vfx_smoke_loop_01",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":-1,"Particle":"sc3d/characters/goblincage/effect/particles/ps_goblincage_def_super_shake_smoke_01 | 21fb952f-1c29-3bf9-fc47-0d479d127400","Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_smoke_loop_02",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/goblincage/effect/particles/ps_goblincage_def_super_shake_smoke_02 | 21fb952f-55f3-2b10-159a-34ed4b70c930","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_smoke_explod",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":-1,"Particle":"sc3d/characters/goblincage/effect/particles/ps_goblincage_def_super_explode_smoke | 21fb952f-a3dc-bb04-e3e2-9a6b6fb9d5e4","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

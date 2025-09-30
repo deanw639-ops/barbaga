@@ -1,0 +1,10 @@
+{
+	"Tags":["logic/autochess/ability_tag/invisible | b520a106-942c-31a1-9481-56be5c470706"],
+	"description":"TID_SUPER_SET_1_ARCHER_QUEEN_DES",
+	"GrowthTitles":["TID_AUTOCHESS_SUPER_ATTR_ARROWS_TITLE","TID_AUTOCHESS_SUPER_ATTR_TARGET_TITLE"],
+	"GrowthAttrNames":["dmgpercent","arrow","targetcount"],
+	"Filter":"logic/autochess/filter/ally_all | 3508bc9a-b252-aef3-12c2-73ec29ccda32",
+	"AbilityFlow":"logic/autochess/character/archer_queen/ability/archer_queen_born_flow | d88fcdc1-bc37-f357-7c4e-0dfcdac6b818",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"AttributeOverrides":[{"Name":"speed","Value":[0]},{"Name":"range","Value":[0]}]
+}

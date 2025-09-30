@@ -1,0 +1,32 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"model",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5001,"ShadowVisible":true,"Model":"sc3d/characters/goldenknight/model/chr_goldenknight_rig_lod1 | ec79f249-f1bf-a9d7-316b-3a632ed9238c"},{"objectType":5003,"AsmAsset":"sc3d/characters/goldenknight/animation/asm_goldenknight | defe63bc-d99b-2b13-5953-7da6a64c66f8"}]
+			},
+			{
+				"name":"sun.000",
+				"pos":[0,0,0],
+				"rot":[-66.200005,0,-118.8],
+				"scl":[1,1,1],
+				"components":[
+					{
+						"objectType":5007,
+						"Intensity":2,
+						"Color":{"r":237,"g":222,"b":204},
+						"Ambient":{"r":126,"g":120,"b":158}
+					}
+				]
+			}
+		]
+	}
+}

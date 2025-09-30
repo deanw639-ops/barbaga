@@ -1,0 +1,16 @@
+{
+	"components":[
+		{"_c":"Behavior","FSMData":"logic/autochess/fsm/shared/normal_character | d81930b5-4f30-e469-af4a-636df46a895f"},
+		{"_c":"Transform"},
+		{
+			"_c":"Attribute",
+			"AttributeSheet":"logic/autochess/battle_rule/autochess_unit_attributes | ca8ffa0e-668e-7a3b-2682-12f8d3ddf546",
+			"AttributeOverrides":[{"Name":"curhp","Value":[100]},{"Name":"maxhp","Value":[100]}]
+		},
+		{"_c":"Display","Prefab":"sc3d/props/elixir_pump/prop_elixir_pump_prefab | 28de9f14-121e-f01a-b252-69a5b51920af"},
+		{"_c":"PiggyChest","GrowEffect":"sc3d/effects/prefabs/temp_autochess_merge | 28de9f14-9099-6f79-701d-4cee3d81b7f2","PiggyConfig":"logic/autochess/augments/augment_basic/golden_chest/golden_chest_piggy_config | a03301b1-ac8a-bbd2-2cfd-4cd5ae36b5d5"},
+		{"_c":"Ability"},
+		{"_c":"AutoChessMovement"},
+		{"_c":"AutoChessUnit","Tid":"piggy_chest","Icon":"sc/ui_spells/archer | 49e9c85e-fe40-40ee-928e-33ac1fb9c06d"}
+	]
+}

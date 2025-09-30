@@ -1,0 +1,47 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"ground",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/general/death/particles/ps_general_dead_ground | 21fb952f-a43a-b780-04be-385006e40cd1","BlendMode":1,"Basis":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"smoke",
+				"pos":[0,0,0.3],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/general/death/particles/ps_general_death_smoke | 21fb952f-071c-e50c-a777-78c08e4d1f46","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"glow",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/effects/general/death/particles/ps_general_death_glow | 21fb952f-614e-f3ed-41cb-79a8ce566576","Basis":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"dots",
+				"pos":[0,0,1.6],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/general/death/particles/ps_general_death_elixir | 21fb952f-b2c1-ec09-d2a2-4b2f8571d6ca","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"dots.000",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/general/death/particles/ps_general_death_elixir | 21fb952f-b2c1-ec09-d2a2-4b2f8571d6ca","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005},{"objectType":5002,"Sound":"soundbanks/merge_tactics_ui/ui_merge_tactics_unit_die | 0e32651a-e755-f958-675e-f41c3d936249"}]
+	}
+}

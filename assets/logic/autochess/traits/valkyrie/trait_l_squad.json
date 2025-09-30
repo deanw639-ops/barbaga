@@ -1,0 +1,6 @@
+{
+	"TID":"TID_TRAIT_L_SQUAD",
+	"DescTID":"TID_TRAIT_L_SQUAD_DES",
+	"Icon":"sc/ui_trait_icon/trait_icon_rogue | 49e9c85e-2e6d-41bb-9e3d-b78186f076bb",
+	"Tiers":[{"DescTid":"TID_TRAIT_L_SQUAD_DES_A","MinUnits":3,"UnitEffects":["logic/autochess/traits/valkyrie/trait_valkyrie_effect_1 | d88fcdc1-307b-69a5-1049-3c316405851e"],"ActivationVfx":"sc3d/effects/traits/brawler/activation/vfx_trait_brawler_active | 28de9f14-f350-b68c-f34d-54891ee0c7ed"}]
+}

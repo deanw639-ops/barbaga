@@ -1,0 +1,18 @@
+{
+	"description":"TID_SKILL_SET_1_WITCH_DES",
+	"GrowthTitles":["TID_AUTOCHESS_SKILL_ATTR_SKCOUNT_TITLE"],
+	"GrowthAttrNames":["skcount"],
+	"InheritedTarget":true,
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/witch/ability/witch_attack_override_flow | d88fcdc1-b825-2ece-b848-ade3486c6775",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"Attributes":[{"Name":"skcount","Value":[1,2,3,4]}],
+	"AttributeOverrides":[
+		{"Name":"damage","Value":[55],"LevelUpFactor":140},
+		{"Name":"speed","Value":[90]},
+		{"Name":"range","Value":[4]},
+		{"Name":"criticalrate","Value":[15]},
+		{"Name":"criticalvalue","Value":[50]}
+	],
+	"HitEffect":"sc3d/characters/witch/effect/prefabs/vfx_witch_def_atk_hit | 28de9f14-767f-b3c7-b6ea-5f4660e1a8c1"
+}

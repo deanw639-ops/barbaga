@@ -1,0 +1,27 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"pos",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"children":[
+					{
+						"name":"00",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5008,"MovieClip":"sc/vfx_autochess/vmc_trait_violet_buff_symbol_00 | 49e9c85e-630f-4fb7-9b2e-d1ed632a2877","GroundBasis":true,"Loop":true,"ShadowScaleX":1,"ShadowScaleY":0.6,"ShadowSkew":0.13}]
+					}
+				]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

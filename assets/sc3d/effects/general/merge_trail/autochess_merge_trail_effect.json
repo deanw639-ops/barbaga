@@ -1,0 +1,33 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"trail",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/general/merge_trail/particles/ps_merge_trail_trail | 21fb952f-db6e-3ee2-1b69-8b8de2b5e031","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"glow",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[0.6,0.6,0.6],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/general/merge_trail/particles/ps_merge_trail_glow | 21fb952f-4e22-35a7-0e31-5da89136e0f9","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"sparks",
+				"pos":[0,0,0.5],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/effects/general/merge_trail/particles/ps_merge_trail_sparks | 21fb952f-3b5b-f812-3bf6-c9460fa8dcde","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005},{"objectType":5010,"LifeTime":0.4,"Movement":1},{"objectType":5002,"Sound":"soundbanks/ui_menu_general/ui_menu_general_tier_level_sparkle | 0e32651a-1478-2b3c-f43c-d967301df58d"}]
+	}
+}

@@ -1,0 +1,97 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_groundglow",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/augment/general/bench/showup/particles/ps_bench_showup_groundglow | 21fb952f-8673-397d-a65e-f518260c0921","Basis":1,"SimulationSpace":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_backlglow",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/augment/general/bench/showup/particles/ps_bench_showup_backglow | 21fb952f-3905-f0cd-79dc-13772ebf30bf","Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_spark",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/effects/augment/general/bench/showup/particles/ps_bench_showup_spark | 21fb952f-bfd0-254c-1f29-29b376fe62bc","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_start_spark",
+				"pos":[0,0,1.8],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/effects/augment/general/bench/showup/particles/ps_bench_showup_start_spark | 21fb952f-de56-a2a5-1e14-099afa29957e","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_impact",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/augment/general/bench/showup/particles/ps_bench_showup_impact | 21fb952f-5b82-25d5-fb4b-c669ed78cf37","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_helix_01",
+				"pos":[0,0,0],
+				"rot":[0,0,39.999985],
+				"scl":[0.8,0.8,1.1],
+				"components":[
+					{"objectType":5001,"MinDeviceCap":1,"ShadowVisible":true,"Model":"sc3d/effects/mesh/trail/sm_trail_01 | ec79f249-f10e-ae45-713f-e778849e5f3c","Geometries":[{"Name":"BezierCurve.002","MaterialOverride":"sc3d/effects/augment/general/bench/showup/materials/mat_bench_showup_helix | c0cd0c6d-d14e-2850-714b-83537d73fd3a"}]}
+				]
+			},
+			{
+				"name":"vfx_helix_02",
+				"pos":[0,0,0],
+				"rot":[0,0,-109.99996],
+				"scl":[0.9,0.90001625,1.925],
+				"components":[
+					{"objectType":5001,"MinDeviceCap":1,"ShadowVisible":true,"Model":"sc3d/effects/mesh/trail/sm_trail_01 | ec79f249-f10e-ae45-713f-e778849e5f3c","Geometries":[{"Name":"BezierCurve.002","MaterialOverride":"sc3d/effects/augment/general/bench/showup/materials/mat_bench_showup_helix | c0cd0c6d-d14e-2850-714b-83537d73fd3a"}]}
+				]
+			},
+			{
+				"name":"vfx_helix_01_add",
+				"pos":[0,0,0],
+				"rot":[0,0,39.999985],
+				"scl":[0.8,0.8,1.1],
+				"components":[
+					{"objectType":5001,"MinDeviceCap":1,"ShadowVisible":true,"Model":"sc3d/effects/mesh/trail/sm_trail_01 | ec79f249-f10e-ae45-713f-e778849e5f3c","Geometries":[{"Name":"BezierCurve.002","MaterialOverride":"sc3d/effects/augment/general/bench/showup/materials/mat_bench_showup_helix_add | c0cd0c6d-58cb-bcbe-f815-14173f475861"}]}
+				]
+			},
+			{
+				"name":"vfx_helix_02_add",
+				"pos":[0,0,0],
+				"rot":[0,0,-109.99996],
+				"scl":[0.9,0.9000125,1.9249501],
+				"components":[
+					{"objectType":5001,"MinDeviceCap":1,"ShadowVisible":true,"Model":"sc3d/effects/mesh/trail/sm_trail_01 | ec79f249-f10e-ae45-713f-e778849e5f3c","Geometries":[{"Name":"BezierCurve.002","MaterialOverride":"sc3d/effects/augment/general/bench/showup/materials/mat_bench_showup_helix_add | c0cd0c6d-58cb-bcbe-f815-14173f475861"}]}
+				]
+			},
+			{
+				"name":"vfx_trail",
+				"pos":[0,0,2.5],
+				"rot":[0,-90.00014,-90],
+				"scl":[2,0.45,1],
+				"components":[
+					{"objectType":5001,"MatLODCap":-1,"Layer":2,"ShadowVisible":true,"Model":"sc3d/effects/mesh/plane/sm_plane_02 | ec79f249-6d2c-fb21-0d41-dd61ff59b1c6","Geometries":[{"Name":"sm_plane_02","MaterialOverride":"sc3d/effects/augment/general/bench/showup/materials/mat_bench_showup_trail | c0cd0c6d-dbe4-aa2c-dbbd-154e2b4bb8ab"}]}
+				]
+			}
+		],
+		"components":[
+			{"objectType":5005},
+			{"objectType":5014,"timelines":[{"name":"vfx_bench_showup_timeline","asset":"sc3d/effects/augment/general/bench/showup/vfx_bench_showup_timeline | 0644802f-1431-732f-b4fc-dc24acf78a33"}]},
+			{"objectType":5016,"TimelineName":"vfx_bench_showup_timeline"},
+			{"objectType":5002,"Sound":"soundbanks/merge_tactics_ui/ui_merge_tactics_augement_pandora_cast | 0e32651a-349b-a052-f404-a5227d01bde1"}
+		]
+	}
+}

@@ -1,0 +1,37 @@
+{
+	"r":{
+		"name":"mark_buff_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[220,150],"m_nextNodeID":-1}},
+			{
+				"type":1,
+				"obj":{
+					"name":"Condition",
+					"id":1001,
+					"pos":[610,270],
+					"m_trueNodeID":1002,
+					"m_falseNodeID":-1,
+					"conditions":[
+						{"type":4,"obj":{"TraitReq":"logic/autochess/traits/undead/trait_undead | cac04ecf-d941-6f0a-790a-2207615ef3ff","CheckCustomTarget":true,"CustomTargetVar":{"VariableName":"unit"}}}
+					]
+				}
+			},
+			{
+				"obj":{
+					"name":"ApplyBuff",
+					"id":1002,
+					"pos":[760,270],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":4,"node_action_obj":{"m_duration":1000,"m_track":1,"BuffAsset":"logic/autochess/traits/undead/buff/undead_damage_up_buff_1 | f5fa09ea-29f6-3a15-0964-c9eb4d9bb138","BuffDuration":-1,"TargetType":2,"CustomTargetVar":{"VariableName":"unit"}}}
+					]
+				}
+			},
+			{
+				"type":20,
+				"obj":{"name":"ForEachUnit","id":1004,"pos":[450,270],"ExecNodeID":1001,"EndNodeID":-1,"LoopVariable":"unit","Filter":"logic/autochess/filter/enemy_true_all | 3508bc9a-175e-a639-17a1-4afb7ffbd01e"}
+			},
+			{"type":19,"obj":{"name":"OnDeath","id":7000,"pos":[310,270],"m_nextNodeID":1004}}
+		]
+	}
+}

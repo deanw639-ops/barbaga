@@ -1,0 +1,38 @@
+{
+	"root":{
+		"uuid":"c3646ac7-583b-5947-3814-1e6f0b341d8e",
+		"comps":[
+			{"_t":"Canvas","size":{"x":120,"y":20},"pivot":{},"aspect_ratio_limit":{},"padding_horizontal":{},"padding_vertical":{}},
+			{"_t":"TimelineManager","timelines":[{"name":"text_in","asset":"ui/autochess/ingame_hud_items/timelines/item_lock_text_timeline_text_in | ea16ff43-5a9b-bb62-7a76-29bbe5a29ebb"}]}
+		],
+		"children":[
+			{
+				"name":"text_container",
+				"uuid":"2224e636-1fb5-09c8-3ced-8d582b18211d",
+				"comps":[
+					{"_t":"Canvas","size":{"x":64,"y":20},"pivot":{},"aspect_ratio_limit":{},"padding_horizontal":{},"padding_vertical":{}},
+					{
+						"_t":"Constraint",
+						"rules":[{"_t":"EdgeAlignment"},{"_t":"EdgeAlignment","edge":3,"anchor":0.5,"pivot":0.5},{"_t":"Settings","fit_content_width":true,"fit_content_height":true}]
+					}
+				],
+				"children":[
+					{
+						"name":"text",
+						"uuid":"f2e4acbe-d4b9-9438-47be-20fcf59c0982",
+						"comps":[
+							{
+								"_t":"TextField",
+								"size":{"x":10,"y":10},
+								"text":"TID_AUTOCHESS_SHOP_REROLL_LOCK_TITLE",
+								"properties":{"font":"Supercell-Magic","font_size":15,"text_color":-1,"outline":true,"h_align":1,"v_align":1}
+							},
+							{"_t":"Constraint","rules":[{"_t":"Settings","fit_content_width":true,"fit_content_height":true}]}
+						]
+					}
+				]
+			}
+		]
+	},
+	"version":2
+}

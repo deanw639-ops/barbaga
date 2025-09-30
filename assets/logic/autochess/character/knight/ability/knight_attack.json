@@ -1,0 +1,14 @@
+{
+	"description":"TID_SKILL_SET_1_KNIGHT_DES",
+	"InheritedTarget":true,
+	"Filter":"logic/autochess/filter/enemy_all | 3508bc9a-0f82-622f-2fda-a8aba282f0ef",
+	"AbilityFlow":"logic/autochess/character/knight/ability/knight_attack_flow | d88fcdc1-dbd5-f208-9b07-513e2c712445",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"AttributeOverrides":[
+		{"Name":"damage","Value":[50],"LevelUpFactor":160},
+		{"Name":"speed","Value":[60]},
+		{"Name":"criticalrate","Value":[15]},
+		{"Name":"criticalvalue","Value":[50]}
+	],
+	"HitEffect":"sc3d/characters/knight/effect/prefabs/vfx_knight_def_atk_hit | 28de9f14-1d0f-ef3a-9da8-2411753fdd1a"
+}

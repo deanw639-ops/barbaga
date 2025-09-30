@@ -1,0 +1,1 @@
+{"NameTID":"TID_AUGMENT_LUCKY_DISCOUNT_TITLE","DescTID":"TID_AUGMENT_LUCKY_DISCOUNT_DES","Icon":"sc/ui_autochess_icons/augment_icon_luck_discount | 49e9c85e-a8ef-4159-a2f5-defb443416ef","Weight":40,"Rules":[{"RuleType":2,"FlowAsset":"logic/autochess/augments/augment_basic/lucky_discount/augment_lucky_discount_flow | 7c56ba3f-5b58-b4ef-5b97-0467a03e0fc9"}]}

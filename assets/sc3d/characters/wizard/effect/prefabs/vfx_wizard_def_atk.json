@@ -1,0 +1,72 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"palm.01.R",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"children":[
+					{
+						"name":"vfx_backglow_hand_R",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/wizard/effect/particles/ps_wizard_def_atk_muzzle_backglow | 21fb952f-e957-728b-692f-2beb157dbddf","SimulationSpace":1,"Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_fire_hand_01_R",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/wizard/effect/particles/ps_wizard_def_atk_muzzle_fire | 21fb952f-3cac-fa81-dcec-a18680cefe26","SimulationSpace":1,"Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_glow_hand_R",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"Particle":"sc3d/characters/wizard/effect/particles/ps_wizard_def_atk_muzzle_glow | 21fb952f-b385-a760-939e-4a7034e57967","Layer":1,"SimulationSpace":1,"Offset":[0,0,0]}]
+					}
+				],
+				"components":[{"objectType":5012,"BoneName":"palm.01.R"}]
+			},
+			{
+				"name":"palm.01.L",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"children":[
+					{
+						"name":"vfx_backglow_hand_L",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/characters/wizard/effect/particles/ps_wizard_def_atk_muzzle_backglow | 21fb952f-e957-728b-692f-2beb157dbddf","SimulationSpace":1,"Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_fire_hand_01_L",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/characters/wizard/effect/particles/ps_wizard_def_atk_muzzle_fire | 21fb952f-3cac-fa81-dcec-a18680cefe26","SimulationSpace":1,"Offset":[0,0,0]}]
+					},
+					{
+						"name":"vfx_glow_hand_R",
+						"pos":[0,0,0],
+						"rot":[0,0,0],
+						"scl":[1,1,1],
+						"components":[{"objectType":5004,"Particle":"sc3d/characters/wizard/effect/particles/ps_wizard_def_atk_muzzle_glow | 21fb952f-b385-a760-939e-4a7034e57967","Layer":1,"SimulationSpace":1,"Offset":[0,0,0]}]
+					}
+				],
+				"components":[{"objectType":5012,"BoneName":"palm.01.L"}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

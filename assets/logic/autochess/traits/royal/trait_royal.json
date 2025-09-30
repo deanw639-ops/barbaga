@@ -1,0 +1,6 @@
+{
+	"TID":"TID_TRAIT_ROYAL",
+	"DescTID":"TID_TRAIT_ROYAL_DES",
+	"Icon":"sc/ui_trait_icon/trait_icon_noble | 49e9c85e-2d73-4d03-bfe1-9906f58791f8",
+	"Tiers":[{"DescTid":"TID_TRAIT_ROYAL_DES_A","MinUnits":2,"PlayerEffects":["logic/autochess/traits/royal/trait_royal_player_effect_1 | 7c56ba3f-558f-bb2b-5556-3f29298d5fce"],"ActivationVfx":"sc3d/effects/traits/royal/activation/vfx_trait_royal_active | 28de9f14-1500-60ad-1539-0584ef7e2ee0"},{"DescTid":"TID_TRAIT_ROYAL_DES_B","MinUnits":4,"PlayerEffects":["logic/autochess/traits/royal/trait_royal_player_effect_2 | 7c56ba3f-aa3a-b31e-8a89-040979a0b99b"],"ActivationVfx":"sc3d/effects/traits/royal/activation/vfx_trait_royal_active | 28de9f14-1500-60ad-1539-0584ef7e2ee0"}]
+}

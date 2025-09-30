@@ -1,0 +1,19 @@
+{
+	"r":{
+		"name":"dart_goblin_super_projectile_flow",
+		"nodes":[
+			{"type":-1,"obj":{"name":"StartNode","id":1000,"pos":[410,540],"m_nextNodeID":1001}},
+			{
+				"obj":{
+					"name":"debuff",
+					"id":1001,
+					"pos":[650,570],
+					"m_nextNodeID":-1,
+					"node_actions":[
+						{"node_action_type":4,"node_action_obj":{"m_duration":1000,"m_track":1,"BuffAsset":"logic/autochess/character/dart_goblin/buff/dart_goblin_super_debuff | f5fa09ea-91b9-fd96-d180-e1af8e849cfb","BuffDuration":6000,"TargetType":1,"CustomTargetVar":{}}}
+					]
+				}
+			}
+		]
+	}
+}

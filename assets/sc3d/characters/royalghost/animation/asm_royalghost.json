@@ -1,0 +1,54 @@
+{
+	"States":[
+		{
+			"Type":"AnimClip",
+			"Name":"AttackWaveup",
+			"Animation":"sc3d/characters/royalghost/animation/chr_royalghost_attack01 | ec79f249-86a5-eadd-46d7-a4f5110b25c9",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":0,
+			"EndFrame":17,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_royal_ghost/unit_merge_tactics_royal_ghost_atk_cast | 0e32651a-348e-3b60-9439-8ebd6727abb3"}]
+		},
+		{
+			"Type":"AnimClip",
+			"Name":"AttackWavedown",
+			"Animation":"sc3d/characters/royalghost/animation/chr_royalghost_attack01 | ec79f249-86a5-eadd-46d7-a4f5110b25c9",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"StartFrame":18,
+			"EndFrame":62,
+			"Events":[{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_royal_ghost/unit_merge_tactics_royal_ghost_atk_hit | 0e32651a-3c7a-66c0-dc27-6b427fa50940"}]
+		},
+		{"Type":"AnimClip","Name":"BasicIdle","Animation":"sc3d/characters/royalghost/animation/chr_royalghost_basic_idle | ec79f249-a598-e5c4-4577-4c8d649c5bb6","TransInTime":0.2,"TransOutTime":0.2},
+		{"Type":"AnimClip","Name":"Walk","Loop":true,"Animation":"sc3d/characters/royalghost/animation/chr_royalghost_basic_idle | ec79f249-a598-e5c4-4577-4c8d649c5bb6","TransInTime":0.2,"TransOutTime":1},
+		{"Type":"AnimClip","Name":"DizzyStart","Animation":"sc3d/characters/royalghost/animation/chr_royalghost_dizzy | ec79f249-f251-6af4-323e-9e3abc81bceb","TransInTime":0.2,"TransOutTime":0.2},
+		{
+			"Type":"AnimClip",
+			"Name":"VictoryStart",
+			"Animation":"sc3d/characters/royalghost/animation/chr_royalghost_victory | ec79f249-4f26-abdd-6f94-7ff5836c99c1",
+			"TransInTime":0.2,
+			"TransOutTime":0.2,
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/victory/vfx_general_victory | 28de9f14-4b74-b619-0b3e-9c56a51ba46d","NotLooped":true}]
+		},
+		{"Type":"AnimClip","Name":"DizzyLoop","Loop":true,"Animation":"sc3d/characters/royalghost/animation/chr_royalghost_dizzy | ec79f249-f251-6af4-323e-9e3abc81bceb","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":19,"EndFrame":19},
+		{"Type":"AnimClip","Name":"SkillWaveup","Animation":"sc3d/characters/royalghost/animation/chr_royalghost_skill | ec79f249-4c12-2e86-6c73-6ae850a67418","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":0,"EndFrame":26},
+		{"Type":"AnimClip","Name":"SkillWavedown","Animation":"sc3d/characters/royalghost/animation/chr_royalghost_skill | ec79f249-4c12-2e86-6c73-6ae850a67418","TransInTime":0.2,"TransOutTime":0.2,"StartFrame":26,"EndFrame":65},
+		{"Type":"AnimClip","Name":"IdleBreak","Animation":"sc3d/characters/royalghost/animation/chr_royalghost_idle_break | ec79f249-1dd0-32da-5ddb-9c37ee523505","TransInTime":0.1,"TransOutTime":0.1},
+		{"Type":"AnimClip","Name":"InAir","Loop":true,"Animation":"sc3d/characters/royalghost/animation/chr_royalghost_drop | ec79f249-e081-b23c-e06d-57455ff4b53a","StartFrame":0,"EndFrame":0},
+		{
+			"Type":"AnimClip",
+			"Name":"Drop",
+			"Animation":"sc3d/characters/royalghost/animation/chr_royalghost_drop | ec79f249-e081-b23c-e06d-57455ff4b53a",
+			"Events":[{"Event":"Effect","Effect":"sc3d/effects/general/buy/vfx_general_buy | 28de9f14-8f86-6fe5-4f32-c48bf8deb2d8","NotLooped":true},{"Event":"Audio","Sound":"soundbanks/unit_merge_tactics_royal_ghost/unit_merge_tactics_royal_ghost_drop | 0e32651a-5934-6e1e-b9db-f84f6f71bedf"}]
+		},
+		{"Type":"Random","Name":"Idle","Loop":true,"SubStates":["BasicIdle"]},
+		{"Type":"Random","Name":"Prepare","Loop":true,"SubStates":["BasicIdle","BasicIdle","BasicIdle","IdleBreak","BasicIdle","BasicIdle"]},
+		{"Type":"Sequence","Name":"Attack","SubStates":["AttackWaveup","AttackWavedown"]},
+		{"Type":"Sequence","Name":"Skill","SubStates":["SkillWaveup","SkillWavedown"]},
+		{"Type":"Sequence","Name":"Dizzy","SubStates":["DizzyStart","DizzyLoop"]},
+		{"Type":"Sequence","Name":"Victory","SubStates":["VictoryStart","VictoryLoop"]},
+		{"Type":"AnimClip","Name":"VictoryLoop","Loop":true,"Animation":"sc3d/characters/royalghost/animation/chr_royalghost_victory | ec79f249-4f26-abdd-6f94-7ff5836c99c1","TransInTime":0.2,"TransOutTime":0.2}
+	],
+	"DefaultState":"Prepare"
+}

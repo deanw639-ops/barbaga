@@ -1,0 +1,19 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_death_01",
+				"pos":[0,0,0.2],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/characters/skeletonking/effects/particles/ps_skeletonking_def_death_death_01 | 21fb952f-9568-f82a-d562-9c133706d533","Layer":1}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

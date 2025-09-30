@@ -1,0 +1,47 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_glow_normal",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/traits/royal/particles/ps_trait_royal_active_glow_normal | 21fb952f-4d2c-e88a-2d22-50474db07d83","Basis":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_backglow",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/traits/royal/particles/ps_trait_royal_active_backglow | 21fb952f-3ac2-3e2e-da6e-e943a54a7445","Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_spotlight",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/royal/particles/ps_trait_royal_active_spotlight | 21fb952f-76f8-3eb2-b614-42cb60e49560","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_flare",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/traits/royal/particles/ps_trait_royal_active_flare | 21fb952f-8c52-b7b3-0c8f-3ebd1274e8f1","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_particle",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":2,"Particle":"sc3d/effects/traits/royal/particles/ps_trait_royal_active_particle | 21fb952f-5c89-79f8-1c0e-6c252947311f","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

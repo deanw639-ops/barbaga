@@ -1,0 +1,9 @@
+{
+	"States":[
+		{"Type":"AnimClip","Name":"DeathStart","Animation":"sc3d/characters/goblincage/animation/pjt_cage_death | ec79f249-7b16-66e7-db93-f9a0d45fb921"},
+		{"Type":"AnimClip","Name":"Idle","Animation":"sc3d/characters/goblincage/animation/pjt_cage_loop | ec79f249-433a-7ef2-230b-e1835dfd5267"},
+		{"Type":"AnimClip","Name":"DeathLoop","Animation":"sc3d/characters/goblincage/animation/pjt_cage_death | ec79f249-7b16-66e7-db93-f9a0d45fb921","StartFrame":40,"EndFrame":40},
+		{"Type":"Sequence","Name":"Death","Loop":true,"SubStates":["DeathStart","DeathLoop"]}
+	],
+	"DefaultState":"Death"
+}

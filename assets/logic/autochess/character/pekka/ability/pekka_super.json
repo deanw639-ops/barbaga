@@ -1,0 +1,11 @@
+{
+	"Tags":["logic/autochess/ability_tag/unstoppable | b520a106-ee5d-ebb7-ae91-b972d36d470d"],
+	"description":"TID_SUPER_SET_1_PEKKA_DES",
+	"GrowthTitles":["TID_AUTOCHESS_SUPER_ATTR_DMG_TITLE"],
+	"GrowthAttrNames":["dmgpercent"],
+	"Filter":"logic/autochess/filter/ally_all | 3508bc9a-b252-aef3-12c2-73ec29ccda32",
+	"AbilityFlow":"logic/autochess/character/pekka/ability/pekka_super_flow | d88fcdc1-7452-f6a7-1435-10b84c4022d8",
+	"BaseAttributes":"logic/autochess/battle_rule/autochess_ability_attributes | ca8ffa0e-e8d4-abfc-8839-6e764972e07e",
+	"Attributes":[{"Name":"dmgpercent","FormatTID":"TID_AUTOCHESS_CUSTOMFORMAT_AD_TITLE","Value":[150,250,500,900],"Unit":10}],
+	"AttributeOverrides":[{"Name":"damage","Value":[100]},{"Name":"energycost","Value":[50]}]
+}

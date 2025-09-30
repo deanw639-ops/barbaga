@@ -1,0 +1,40 @@
+{
+	"data":{
+		"objectType":5000,
+		"name":"root",
+		"pos":[0,0,0],
+		"rot":[0,0,0],
+		"scl":[1,1,1],
+		"children":[
+			{
+				"name":"vfx_smoke",
+				"pos":[0,0,0.4],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/general/buy/particles/ps_general_buy_smoke | 21fb952f-c4c3-fea1-e433-4b650cd6cff2","Layer":1,"Offset":[0,0,0]}]
+			},
+			{
+				"name":"vfx_twinkle_01",
+				"pos":[0,0,0],
+				"rot":[-0.0065956297,-0.013187462,-0.013187462],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/general/buy/particles/ps_general_buy_twinkle | 21fb952f-a6a5-3db5-86b9-ba76fe9bf77e","Layer":1,"Offset":[0.4,0,0.75]}]
+			},
+			{
+				"name":"vfx_twinkle_02",
+				"pos":[0,0,0],
+				"rot":[-0.0065956297,-0.013187462,-0.013187462],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"MinDeviceCap":1,"Particle":"sc3d/effects/general/buy/particles/ps_general_buy_twinkle | 21fb952f-a6a5-3db5-86b9-ba76fe9bf77e","Layer":1,"Offset":[-0.4,0,0.75]}]
+			},
+			{
+				"name":"vfx_pillar",
+				"pos":[0,0,0],
+				"rot":[0,0,0],
+				"scl":[1,1,1],
+				"components":[{"objectType":5004,"Particle":"sc3d/effects/general/buy/particles/ps_general_buy_pillar | 21fb952f-5af3-fe9f-fa44-a209cb771dd9","Layer":1,"Offset":[0,0,0]}]
+			}
+		],
+		"components":[{"objectType":5005}]
+	}
+}

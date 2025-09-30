@@ -1,0 +1,6 @@
+{
+	"TID":"TID_TRAIT_L_SQUAD",
+	"DescTID":"TID_TRAIT_L_SQUAD_DES",
+	"Icon":"sc/ui_trait_icon/trait_icon_avenger | 49e9c85e-08ad-4155-b0de-2aa327c1dcb8",
+	"Tiers":[{"DescTid":"TID_TRAIT_L_SQUAD_DES_A","MinUnits":3,"UnitEffects":["logic/autochess/traits/l_squad/trait_l_squad_effect_1 | d88fcdc1-de06-f9f3-de60-d629fab5a5fb"],"ActivationVfx":"sc3d/effects/traits/lsquad/activation/vfx_trait_lsquad_active | 28de9f14-70bc-ffb0-d0c2-43c69c547106"}]
+}

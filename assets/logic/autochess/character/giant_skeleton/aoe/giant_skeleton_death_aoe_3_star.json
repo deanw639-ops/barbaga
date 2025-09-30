@@ -1,0 +1,6 @@
+{
+	"components":[
+		{"_c":"AOE","AoeFlowRef":"logic/autochess/character/giant_skeleton/aoe/giant_skeleton_death_aoe_flow | d88fcdc1-7b44-2420-3b5c-aeb29520ba71","AoeCellVfxPrefab":"sc3d/shared/cell_indicator/prefab_cell_indicator_area_giant_skeleton | 28de9f14-2418-fe55-24a7-0415af116987","Range":"logic/autochess/ranges/circle_3 | 39ddd5c6-7369-fcf4-337f-4ba5255bc398","RefreshTargetInterval":200,"TargetFilter":"logic/autochess/filter/enemy_with_invisible | 3508bc9a-9e58-a5f6-5e4b-8e7dcaf3da2c","DestroyDelay":800,"TargetCount":-1},
+		{"_c":"Display","Prefab":"sc3d/characters/giantskeleton/vfx_prefab_deathbomb_lv3 | 28de9f14-3fa7-2e51-df17-81f879d5955b"}
+	]
+}
